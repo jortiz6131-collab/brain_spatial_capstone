@@ -1,0 +1,36 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and settings
+.venv/
+venv/
+.env
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Large bioinformatics data files
+data/raw/
+data/interim/
+data/processed/
+*.h5ad
+*.h5
+*.loom
+*.zarr/
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.rds
+*.RData
+
+# Downloaded archives
+*.zip
+*.tar
+*.tar.gz
