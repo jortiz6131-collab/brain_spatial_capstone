@@ -1,0 +1,107 @@
+donor_id,n_cells,developmental_stage,sex,tissue,assay,n_cell_types
+GW18-6-14-19,42104,fifth LMP month stage,male,caudal ganglionic eminence | cingulate cortex | frontal cortex | lateral ganglionic eminence | medial ganglionic eminence | temporal cortex,10x 3' v2,5
+GW20-11-28-18,23098,fifth LMP month stage,female,cingulate cortex | frontal cortex | temporal cortex,10x 3' v2,5
+62,16968,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+5900,16837,eighth LMP month stage,female,cingulate cortex | frontal cortex | insular cortex | temporal cortex,10x 3' v2,6
+64,16632,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+60,15786,eighth LMP month stage,female,frontal cortex,10x 3' v3,6
+9,14312,fourth LMP month stage,female,frontal cortex,10x 3' v3,5
+24,13657,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+34,13539,fifth LMP month stage,male,frontal cortex,10x 3' v3,6
+6,13073,ninth LMP month stage,female,frontal cortex,10x 3' v3,6
+4396,12758,1-month-old stage,male,cingulate cortex | frontal cortex | insular cortex | temporal cortex,10x 3' v2,6
+11,12344,fifth LMP month stage,female,frontal cortex,10x 3' v3,5
+4942,12004,sixth LMP month stage,female,frontal cortex | insular cortex | temporal cortex,10x 3' v2,5
+GW30-11-6-18,10861,seventh LMP month stage,female,cingulate cortex | frontal cortex | temporal cortex,10x 3' v2,5
+63,10814,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+23,10621,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+RL2103,10466,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+RL2108,10272,5-month-old stage,male,frontal cortex,10x 3' v3,6
+30,10212,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+SM11-C22,9686,fifth LMP month stage,female,cerebral cortex,10x 3' v2,5
+10,9528,eighth LMP month stage,male,frontal cortex,10x 3' v3,6
+RL2107,9376,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+RL1777,9369,newborn stage (0-28 days),female,frontal cortex,10x 3' v3,5
+26,9210,fifth LMP month stage,male,frontal cortex,10x 3' v3,5
+hft_ctx_w21,8981,fifth LMP month stage,female,cerebral cortex,10x multiome,6
+GW16-2-2-20,8897,fourth LMP month stage,male,frontal cortex | temporal cortex,10x 3' v2,4
+3,8516,sixth LMP month stage,female,frontal cortex,10x 3' v3,6
+SM5-C19,8492,fifth LMP month stage,male,cerebral cortex,10x 3' v2,5
+RL2100,8168,3-month-old stage,male,frontal cortex,10x 3' v3,5
+SM4-C20,8058,fifth LMP month stage,female,cerebral cortex,10x 3' v2,5
+RL2106,7980,6-year-old stage,male,frontal cortex,10x 3' v3,6
+A15-44,7909,ninth LMP month stage,female,cingulate cortex | frontal cortex,10x 3' v2,6
+1798,7776,1-year-old stage,female,cingulate cortex | frontal cortex | insular cortex,10x 3' v2,6
+872,7665,seventh LMP month stage,male,insular cortex | temporal cortex,10x 3' v2,5
+GW20-12-7-18,7439,fifth LMP month stage,female,cingulate cortex | frontal cortex,10x 3' v2,5
+4341,7355,13-year-old stage,male,cingulate cortex | frontal cortex,10x 3' v2,6
+4369,7350,2-year-old stage,female,cingulate cortex | frontal cortex | insular cortex | temporal cortex,10x 3' v2,6
+SM10-C23,7348,fifth LMP month stage,male,cerebral cortex,10x 3' v2,5
+RL2128,7317,20-year-old stage,female,frontal cortex,10x 3' v3,6
+GW27-2-7-18,6886,seventh LMP month stage,male,cingulate cortex | frontal cortex | temporal cortex,10x 3' v2,5
+5387,6771,12-year-old stage,male,frontal cortex,10x 3' v2,6
+RL2121,6738,eighth LMP month stage,female,frontal cortex,10x 3' v3,5
+5242,6691,15-year-old stage,male,cingulate cortex | insular cortex,10x 3' v2,6
+4389,6540,2-month-old stage,female,cingulate cortex | frontal cortex,10x 3' v2,6
+RL1612,6533,1-month-old stage,male,frontal cortex,10x 3' v2,5
+5408,6510,6-year-old stage,male,frontal cortex | insular cortex,10x 3' v2,6
+RL2127,6490,12-year-old stage,male,frontal cortex,10x 3' v3,6
+RL2131,6430,17-year-old stage,female,frontal cortex,10x 3' v3,6
+GW16-2-12-20,6380,fourth LMP month stage,male,caudal ganglionic eminence | lateral ganglionic eminence | medial ganglionic eminence,10x 3' v2,5
+663,5949,ninth LMP month stage,male,temporal cortex,10x 3' v2,5
+4426,5933,2-year-old stage,male,cingulate cortex | frontal cortex,10x 3' v2,6
+RL2124,5894,40-year-old stage,male,frontal cortex,10x 3' v3,6
+5893,5792,19-year-old stage,male,cingulate cortex | frontal cortex,10x 3' v2,6
+A14-103,5788,ninth LMP month stage,female,cingulate cortex | frontal cortex,10x 3' v2,5
+RL2132,5781,25-year-old stage,female,frontal cortex,10x 3' v3,6
+4350,5671,infant stage,male,cingulate cortex | frontal cortex,10x 3' v2,6
+RL2102,5612,16-year-old stage,female,frontal cortex,10x 3' v3,6
+RL2123,5598,20-year-old stage,female,frontal cortex,10x 3' v3,6
+RL2105,5419,1-year-old stage,male,frontal cortex,10x 3' v3,6
+GW25-11-17-17,5325,sixth LMP month stage,male,frontal cortex,10x 3' v2,5
+RL2125,5249,1-year-old stage,female,frontal cortex,10x 3' v3,6
+RL2122,5202,infant stage,male,frontal cortex,10x 3' v3,6
+5958,4802,22-year-old stage,male,cingulate cortex | frontal cortex,10x 3' v2,6
+4283,4700,seventh LMP month stage,female,frontal cortex | insular cortex | temporal cortex,10x 3' v2,5
+RL2109,4683,4-year-old stage,male,frontal cortex,10x 3' v3,6
+5608,4558,3-year-old stage,male,cingulate cortex | frontal cortex | insular cortex,10x 3' v2,6
+RL2104,4277,4-month-old stage,female,frontal cortex,10x 3' v3,5
+GW19-1-17-20,4126,fifth LMP month stage,male,ganglionic eminence,10x 3' v2,4
+4670,3879,4-year-old stage,male,cingulate cortex | temporal cortex,10x 3' v2,6
+RL1614,3651,8-year-old stage,male,frontal cortex,10x 3' v2,6
+5577,3607,21-year-old stage,male,frontal cortex,10x 3' v2,6
+RL2126,3500,10-year-old stage,female,frontal cortex,10x 3' v3,6
+56,3368,fifth LMP month stage,female,frontal cortex,10x 3' v3,5
+31,3213,28-year-old stage,male,primary motor cortex,10x 3' v3,6
+RL1613,3179,2-year-old stage,male,frontal cortex,10x 3' v2,6
+5538,3138,19-year-old stage,female,frontal cortex,10x 3' v2,6
+5554,3015,13-year-old stage,female,cingulate cortex,10x 3' v2,6
+SM12-C20,2995,fifth LMP month stage,female,cerebral cortex,10x 3' v2,5
+1791,2930,2-year-old stage,female,cingulate cortex | temporal cortex,10x 3' v2,6
+GW18-3-22-17,2907,fifth LMP month stage,male,caudal ganglionic eminence | lateral ganglionic eminence,10x 3' v2,5
+5391,2906,8-year-old stage,male,cingulate cortex,10x 3' v2,6
+814,2762,1-year-old stage,male,temporal cortex,10x 3' v2,6
+4332,2726,5-year-old stage,male,temporal cortex,10x 3' v2,6
+SM6-C19,2677,fifth LMP month stage,male,cerebral cortex,10x 3' v2,5
+2,2624,45-year-old stage,female,primary motor cortex,10x 3' v3,6
+20,2563,53-year-old stage,male,primary motor cortex,10x 3' v3,6
+RL2129,2339,3-year-old stage,female,frontal cortex,10x 3' v3,6
+1547,2329,1-year-old stage,male,cingulate cortex,10x 3' v2,4
+RL2130,2292,14-year-old stage,female,frontal cortex,10x 3' v3,6
+1738,2220,3-month-old stage,female,temporal cortex,10x 3' v2,6
+5936,2097,14-year-old stage,female,frontal cortex,10x 3' v2,6
+5546,2084,34-year-old stage,female,frontal cortex,10x 3' v2,6
+RL1786,1979,2-year-old stage,male,frontal cortex,10x 3' v3,6
+1443,1969,infant stage,female,temporal cortex,10x 3' v2,5
+5981,1947,44-year-old stage,female,frontal cortex,10x 3' v2,6
+5879,1944,15-year-old stage,male,frontal cortex,10x 3' v2,6
+5163,1798,14-year-old stage,male,cingulate cortex,10x 3' v2,6
+1158,1631,16-year-old stage,male,temporal cortex,10x 3' v2,6
+1453,1602,1-year-old stage,male,cingulate cortex | insular cortex,10x 3' v2,6
+779,1573,ninth LMP month stage,male,frontal cortex | temporal cortex,10x 3' v2,6
+5787,1547,39-year-old stage,male,frontal cortex,10x 3' v2,6
+5976,1301,4-year-old stage,female,frontal cortex,10x 3' v2,6
+1864,1105,2-year-old stage,female,temporal cortex,10x 3' v2,6
+5609,966,54-year-old stage,female,frontal cortex,10x 3' v2,6
+RL2110,954,10-year-old stage,male,frontal cortex,10x 3' v3,6
+1823,949,15-year-old stage,male,cingulate cortex,10x 3' v2,6

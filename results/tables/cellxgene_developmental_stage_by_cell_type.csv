@@ -1,0 +1,237 @@
+development_stage,cell_type,n_cells,n_donors,percent_within_stage
+1-month-old stage,neural cell,13660,2,70.81
+1-month-old stage,astrocyte,2903,2,15.048
+1-month-old stage,oligodendrocyte precursor cell,1460,2,7.568
+1-month-old stage,unknown,649,2,3.364
+1-month-old stage,microglial cell,473,2,2.452
+1-month-old stage,oligodendrocyte,146,1,0.757
+1-year-old stage,neural cell,17945,6,71.389
+1-year-old stage,astrocyte,3373,6,13.418
+1-year-old stage,oligodendrocyte precursor cell,2073,5,8.247
+1-year-old stage,microglial cell,924,5,3.676
+1-year-old stage,unknown,626,6,2.49
+1-year-old stage,oligodendrocyte,196,6,0.78
+10-year-old stage,oligodendrocyte,1962,2,44.05
+10-year-old stage,neural cell,1034,2,23.215
+10-year-old stage,astrocyte,661,2,14.841
+10-year-old stage,oligodendrocyte precursor cell,442,2,9.924
+10-year-old stage,microglial cell,292,2,6.556
+10-year-old stage,unknown,63,2,1.414
+12-year-old stage,neural cell,4717,2,35.57
+12-year-old stage,oligodendrocyte,3615,2,27.26
+12-year-old stage,astrocyte,1853,2,13.973
+12-year-old stage,oligodendrocyte precursor cell,1634,2,12.322
+12-year-old stage,microglial cell,776,2,5.852
+12-year-old stage,unknown,666,2,5.022
+13-year-old stage,neural cell,5274,2,50.858
+13-year-old stage,oligodendrocyte,1981,2,19.103
+13-year-old stage,astrocyte,958,2,9.238
+13-year-old stage,oligodendrocyte precursor cell,925,2,8.92
+13-year-old stage,unknown,783,2,7.551
+13-year-old stage,microglial cell,449,2,4.33
+14-year-old stage,neural cell,2336,3,37.757
+14-year-old stage,oligodendrocyte,1310,3,21.173
+14-year-old stage,astrocyte,1011,3,16.341
+14-year-old stage,oligodendrocyte precursor cell,742,3,11.993
+14-year-old stage,microglial cell,582,3,9.407
+14-year-old stage,unknown,206,3,3.33
+15-year-old stage,neural cell,3923,3,40.933
+15-year-old stage,oligodendrocyte,2461,3,25.678
+15-year-old stage,astrocyte,1127,3,11.759
+15-year-old stage,microglial cell,740,3,7.721
+15-year-old stage,oligodendrocyte precursor cell,711,3,7.419
+15-year-old stage,unknown,622,3,6.49
+16-year-old stage,neural cell,4126,2,56.965
+16-year-old stage,oligodendrocyte precursor cell,716,2,9.885
+16-year-old stage,oligodendrocyte,680,2,9.388
+16-year-old stage,astrocyte,649,2,8.96
+16-year-old stage,unknown,559,2,7.718
+16-year-old stage,microglial cell,513,2,7.083
+17-year-old stage,oligodendrocyte,3082,1,47.932
+17-year-old stage,neural cell,1875,1,29.16
+17-year-old stage,oligodendrocyte precursor cell,474,1,7.372
+17-year-old stage,microglial cell,457,1,7.107
+17-year-old stage,astrocyte,452,1,7.03
+17-year-old stage,unknown,90,1,1.4
+19-year-old stage,neural cell,3851,2,43.124
+19-year-old stage,oligodendrocyte,2563,2,28.701
+19-year-old stage,astrocyte,931,2,10.426
+19-year-old stage,oligodendrocyte precursor cell,657,2,7.357
+19-year-old stage,microglial cell,518,2,5.801
+19-year-old stage,unknown,410,2,4.591
+2-month-old stage,neural cell,3771,1,57.661
+2-month-old stage,astrocyte,1494,1,22.844
+2-month-old stage,oligodendrocyte precursor cell,669,1,10.229
+2-month-old stage,microglial cell,309,1,4.725
+2-month-old stage,unknown,266,1,4.067
+2-month-old stage,oligodendrocyte,31,1,0.474
+2-year-old stage,neural cell,12609,6,56.1
+2-year-old stage,astrocyte,3877,6,17.25
+2-year-old stage,oligodendrocyte precursor cell,2240,6,9.966
+2-year-old stage,oligodendrocyte,1621,6,7.212
+2-year-old stage,unknown,1129,6,5.023
+2-year-old stage,microglial cell,1000,6,4.449
+20-year-old stage,oligodendrocyte,8519,2,65.962
+20-year-old stage,neural cell,1586,2,12.28
+20-year-old stage,oligodendrocyte precursor cell,1003,2,7.766
+20-year-old stage,astrocyte,816,2,6.318
+20-year-old stage,microglial cell,768,2,5.947
+20-year-old stage,unknown,223,2,1.727
+21-year-old stage,neural cell,1483,1,41.114
+21-year-old stage,oligodendrocyte,1053,1,29.193
+21-year-old stage,astrocyte,500,1,13.862
+21-year-old stage,oligodendrocyte precursor cell,250,1,6.931
+21-year-old stage,microglial cell,204,1,5.656
+21-year-old stage,unknown,117,1,3.244
+22-year-old stage,neural cell,2541,1,52.915
+22-year-old stage,oligodendrocyte,1305,1,27.176
+22-year-old stage,oligodendrocyte precursor cell,449,1,9.35
+22-year-old stage,astrocyte,212,1,4.415
+22-year-old stage,microglial cell,192,1,3.998
+22-year-old stage,unknown,103,1,2.145
+25-year-old stage,neural cell,2781,1,48.106
+25-year-old stage,astrocyte,1817,1,31.431
+25-year-old stage,microglial cell,464,1,8.026
+25-year-old stage,oligodendrocyte precursor cell,451,1,7.801
+25-year-old stage,oligodendrocyte,222,1,3.84
+25-year-old stage,unknown,46,1,0.796
+28-year-old stage,neural cell,1446,1,45.005
+28-year-old stage,oligodendrocyte,1054,1,32.804
+28-year-old stage,microglial cell,296,1,9.213
+28-year-old stage,astrocyte,222,1,6.909
+28-year-old stage,oligodendrocyte precursor cell,159,1,4.949
+28-year-old stage,unknown,36,1,1.12
+3-month-old stage,neural cell,6320,2,60.839
+3-month-old stage,astrocyte,2196,2,21.14
+3-month-old stage,oligodendrocyte precursor cell,1069,2,10.291
+3-month-old stage,unknown,352,2,3.389
+3-month-old stage,microglial cell,338,2,3.254
+3-month-old stage,oligodendrocyte,113,1,1.088
+3-year-old stage,neural cell,4084,2,59.214
+3-year-old stage,astrocyte,1027,2,14.891
+3-year-old stage,oligodendrocyte,952,2,13.803
+3-year-old stage,oligodendrocyte precursor cell,406,2,5.887
+3-year-old stage,unknown,324,2,4.698
+3-year-old stage,microglial cell,104,2,1.508
+34-year-old stage,neural cell,1341,1,64.347
+34-year-old stage,astrocyte,392,1,18.81
+34-year-old stage,oligodendrocyte precursor cell,182,1,8.733
+34-year-old stage,oligodendrocyte,82,1,3.935
+34-year-old stage,unknown,70,1,3.359
+34-year-old stage,microglial cell,17,1,0.816
+39-year-old stage,neural cell,1131,1,73.109
+39-year-old stage,oligodendrocyte,136,1,8.791
+39-year-old stage,oligodendrocyte precursor cell,129,1,8.339
+39-year-old stage,unknown,57,1,3.685
+39-year-old stage,astrocyte,56,1,3.62
+39-year-old stage,microglial cell,38,1,2.456
+4-month-old stage,neural cell,2963,1,69.278
+4-month-old stage,astrocyte,471,1,11.012
+4-month-old stage,unknown,386,1,9.025
+4-month-old stage,oligodendrocyte precursor cell,252,1,5.892
+4-month-old stage,microglial cell,205,1,4.793
+4-year-old stage,neural cell,5307,3,53.807
+4-year-old stage,astrocyte,1652,3,16.749
+4-year-old stage,oligodendrocyte precursor cell,1062,3,10.768
+4-year-old stage,oligodendrocyte,822,3,8.334
+4-year-old stage,microglial cell,651,3,6.6
+4-year-old stage,unknown,369,3,3.741
+40-year-old stage,neural cell,3688,1,62.572
+40-year-old stage,oligodendrocyte,1213,1,20.58
+40-year-old stage,astrocyte,670,1,11.367
+40-year-old stage,oligodendrocyte precursor cell,232,1,3.936
+40-year-old stage,unknown,52,1,0.882
+40-year-old stage,microglial cell,39,1,0.662
+44-year-old stage,neural cell,1216,1,62.455
+44-year-old stage,astrocyte,252,1,12.943
+44-year-old stage,oligodendrocyte,237,1,12.173
+44-year-old stage,oligodendrocyte precursor cell,161,1,8.269
+44-year-old stage,unknown,75,1,3.852
+44-year-old stage,microglial cell,6,1,0.308
+45-year-old stage,neural cell,1206,1,45.96
+45-year-old stage,oligodendrocyte,695,1,26.486
+45-year-old stage,astrocyte,360,1,13.72
+45-year-old stage,oligodendrocyte precursor cell,282,1,10.747
+45-year-old stage,microglial cell,67,1,2.553
+45-year-old stage,unknown,14,1,0.534
+5-month-old stage,astrocyte,5049,1,49.153
+5-month-old stage,neural cell,4605,1,44.831
+5-month-old stage,oligodendrocyte precursor cell,430,1,4.186
+5-month-old stage,oligodendrocyte,102,1,0.993
+5-month-old stage,unknown,62,1,0.604
+5-month-old stage,microglial cell,24,1,0.234
+5-year-old stage,neural cell,1837,1,67.388
+5-year-old stage,astrocyte,285,1,10.455
+5-year-old stage,oligodendrocyte precursor cell,172,1,6.31
+5-year-old stage,unknown,172,1,6.31
+5-year-old stage,oligodendrocyte,131,1,4.806
+5-year-old stage,microglial cell,129,1,4.732
+53-year-old stage,neural cell,1673,1,65.275
+53-year-old stage,oligodendrocyte,449,1,17.519
+53-year-old stage,oligodendrocyte precursor cell,198,1,7.725
+53-year-old stage,unknown,91,1,3.551
+53-year-old stage,microglial cell,87,1,3.394
+53-year-old stage,astrocyte,65,1,2.536
+54-year-old stage,oligodendrocyte,505,1,52.277
+54-year-old stage,neural cell,280,1,28.986
+54-year-old stage,astrocyte,82,1,8.489
+54-year-old stage,oligodendrocyte precursor cell,64,1,6.625
+54-year-old stage,unknown,32,1,3.313
+54-year-old stage,microglial cell,3,1,0.311
+6-year-old stage,neural cell,7364,2,50.821
+6-year-old stage,oligodendrocyte,2724,2,18.799
+6-year-old stage,astrocyte,1654,2,11.415
+6-year-old stage,oligodendrocyte precursor cell,1493,2,10.304
+6-year-old stage,microglial cell,859,2,5.928
+6-year-old stage,unknown,396,2,2.733
+8-year-old stage,neural cell,4764,2,72.655
+8-year-old stage,oligodendrocyte,793,2,12.094
+8-year-old stage,oligodendrocyte precursor cell,423,2,6.451
+8-year-old stage,astrocyte,329,2,5.018
+8-year-old stage,unknown,230,2,3.508
+8-year-old stage,microglial cell,18,2,0.275
+eighth LMP month stage,neural cell,39121,4,80.02
+eighth LMP month stage,astrocyte,5085,4,10.401
+eighth LMP month stage,oligodendrocyte precursor cell,2182,4,4.463
+eighth LMP month stage,unknown,1275,4,2.608
+eighth LMP month stage,microglial cell,1220,4,2.495
+eighth LMP month stage,oligodendrocyte,6,3,0.012
+fifth LMP month stage,neural cell,252022,24,95.06
+fifth LMP month stage,astrocyte,7217,24,2.722
+fifth LMP month stage,oligodendrocyte precursor cell,2862,23,1.08
+fifth LMP month stage,unknown,1681,24,0.634
+fifth LMP month stage,microglial cell,1318,24,0.497
+fifth LMP month stage,oligodendrocyte,18,2,0.007
+fourth LMP month stage,neural cell,29197,3,98.675
+fourth LMP month stage,oligodendrocyte precursor cell,178,3,0.602
+fourth LMP month stage,unknown,81,3,0.274
+fourth LMP month stage,astrocyte,75,2,0.253
+fourth LMP month stage,microglial cell,58,3,0.196
+infant stage,neural cell,9575,3,74.56
+infant stage,astrocyte,1263,3,9.835
+infant stage,oligodendrocyte precursor cell,909,3,7.078
+infant stage,unknown,553,3,4.306
+infant stage,microglial cell,455,3,3.543
+infant stage,oligodendrocyte,87,2,0.677
+newborn stage (0-28 days),neural cell,5401,1,57.648
+newborn stage (0-28 days),astrocyte,2564,1,27.367
+newborn stage (0-28 days),oligodendrocyte precursor cell,1107,1,11.816
+newborn stage (0-28 days),microglial cell,220,1,2.348
+newborn stage (0-28 days),unknown,77,1,0.822
+ninth LMP month stage,neural cell,20448,5,59.629
+ninth LMP month stage,astrocyte,9531,5,27.794
+ninth LMP month stage,unknown,1917,5,5.59
+ninth LMP month stage,oligodendrocyte precursor cell,1590,5,4.637
+ninth LMP month stage,microglial cell,798,5,2.327
+ninth LMP month stage,oligodendrocyte,8,3,0.023
+seventh LMP month stage,neural cell,25204,4,83.701
+seventh LMP month stage,astrocyte,3456,4,11.477
+seventh LMP month stage,unknown,704,4,2.338
+seventh LMP month stage,oligodendrocyte precursor cell,479,4,1.591
+seventh LMP month stage,microglial cell,269,4,0.893
+sixth LMP month stage,neural cell,23747,3,91.882
+sixth LMP month stage,astrocyte,1281,3,4.956
+sixth LMP month stage,oligodendrocyte precursor cell,475,3,1.838
+sixth LMP month stage,unknown,264,3,1.021
+sixth LMP month stage,microglial cell,77,3,0.298
+sixth LMP month stage,oligodendrocyte,1,1,0.004

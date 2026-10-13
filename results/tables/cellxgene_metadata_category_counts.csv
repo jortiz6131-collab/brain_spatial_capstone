@@ -1,0 +1,69 @@
+variable,category,n_cells,n_donors,percent_cells
+development_stage,fifth LMP month stage,265118,24,37.374
+development_stage,eighth LMP month stage,48889,4,6.892
+development_stage,ninth LMP month stage,34292,5,4.834
+development_stage,seventh LMP month stage,30112,4,4.245
+development_stage,fourth LMP month stage,29589,3,4.171
+development_stage,sixth LMP month stage,25845,3,3.643
+development_stage,1-year-old stage,25137,6,3.544
+development_stage,2-year-old stage,22476,6,3.168
+development_stage,1-month-old stage,19291,2,2.719
+development_stage,6-year-old stage,14490,2,2.043
+development_stage,12-year-old stage,13261,2,1.869
+development_stage,20-year-old stage,12915,2,1.821
+development_stage,infant stage,12842,3,1.81
+development_stage,3-month-old stage,10388,2,1.464
+development_stage,13-year-old stage,10370,2,1.462
+development_stage,5-month-old stage,10272,1,1.448
+development_stage,4-year-old stage,9863,3,1.39
+development_stage,15-year-old stage,9584,3,1.351
+development_stage,newborn stage (0-28 days),9369,1,1.321
+development_stage,19-year-old stage,8930,2,1.259
+development_stage,16-year-old stage,7243,2,1.021
+development_stage,3-year-old stage,6897,2,0.972
+development_stage,8-year-old stage,6557,2,0.924
+development_stage,2-month-old stage,6540,1,0.922
+development_stage,17-year-old stage,6430,1,0.906
+development_stage,14-year-old stage,6187,3,0.872
+development_stage,40-year-old stage,5894,1,0.831
+development_stage,25-year-old stage,5781,1,0.815
+development_stage,22-year-old stage,4802,1,0.677
+development_stage,10-year-old stage,4454,2,0.628
+development_stage,4-month-old stage,4277,1,0.603
+development_stage,21-year-old stage,3607,1,0.508
+development_stage,28-year-old stage,3213,1,0.453
+development_stage,5-year-old stage,2726,1,0.384
+development_stage,45-year-old stage,2624,1,0.37
+development_stage,53-year-old stage,2563,1,0.361
+development_stage,34-year-old stage,2084,1,0.294
+development_stage,44-year-old stage,1947,1,0.274
+development_stage,39-year-old stage,1547,1,0.218
+development_stage,54-year-old stage,966,1,0.136
+cell_type,neural cell,537452,106,75.764
+cell_type,astrocyte,67868,105,9.567
+cell_type,oligodendrocyte,40875,67,5.762
+cell_type,oligodendrocyte precursor cell,31392,104,4.425
+cell_type,microglial cell,15957,105,2.249
+cell_type,unknown,15828,106,2.231
+tissue,frontal cortex,457164,76,64.446
+tissue,cingulate cortex,75807,27,10.686
+tissue,temporal cortex,66902,21,9.431
+tissue,cerebral cortex,48237,7,6.8
+tissue,insular cortex,34153,11,4.815
+tissue,primary motor cortex,8400,3,1.184
+tissue,lateral ganglionic eminence,6448,3,0.909
+tissue,caudal ganglionic eminence,4698,3,0.662
+tissue,ganglionic eminence,4126,1,0.582
+tissue,medial ganglionic eminence,3437,2,0.485
+tissue_general,brain,690663,103,97.363
+tissue_general,embryo,18709,4,2.637
+tissue_type,tissue,709372,106,100.0
+sex,male,412053,61,58.087
+sex,female,297319,45,41.913
+self_reported_ethnicity,unknown,709372,106,100.0
+assay,10x 3' v2,372026,63,52.444
+assay,10x 3' v3,328365,42,46.29
+assay,10x multiome,8981,1,1.266
+suspension_type,nucleus,709372,106,100.0
+disease,normal,709372,106,100.0
+is_primary_data,True,709372,106,100.0

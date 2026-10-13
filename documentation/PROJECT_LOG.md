@@ -66,3 +66,95 @@ observations.
 This information will support the Methods sections describing computational
 environment, data sources, software reproducibility, and initial dataset
 selection.
+
+
+---
+
+## Major Step 2: CELLxGENE Metadata Characterization
+
+**Date:** October 13, 2026
+
+### Objective
+
+Characterize the developmental-stage, donor, cell-type, anatomical, sex, and
+assay composition of the CELLxGENE cortical-development reference dataset
+before downloading or analyzing its expression matrix.
+
+### Methods
+
+Observation metadata for CELLxGENE dataset
+`1a38e762-2465-418f-b81c-6a4bce261c34` were retrieved from Census release
+`2025-11-08` using cellxgene-census version 1.18.0. Metadata included donor,
+developmental stage, cell type, tissue, sex, assay, disease, suspension type,
+and primary-data status. Counts were summarized at both the observation and
+donor levels. No gene-expression matrix was downloaded during this step.
+
+### Results
+
+The dataset contained 709,372 primary single-nucleus observations from 106
+donors. These observations represented 40 developmental-stage labels, six
+standardized cell types, ten anatomical tissue labels, and three assay types.
+All observations were derived from normal tissue and were marked as primary
+data.
+
+Developmental representation was uneven. Seventeen exact stages were
+represented by only one donor, and 28 stages had no more than two donors.
+The fifth LMP month contributed 265,118 observations from 24 donors, or
+37.37% of the dataset. Consequently, exact-age differential analysis would
+not be adequately replicated for many stages.
+
+The standardized cell-type labels were broad. Neural cells represented
+75.76% of observations, followed by astrocytes at 9.57%, oligodendrocytes at
+5.76%, oligodendrocyte precursor cells at 4.43%, microglial cells at 2.25%,
+and unknown cell type at 2.23%. Finer author-provided annotations will be
+needed for neuronal-subtype analysis.
+
+### Provisional Developmental Groups
+
+- Prenatal: fourth through ninth LMP month
+- Neonatal and infancy: newborn, general infant stage, and one through five months
+- Early childhood: one through five years
+- Middle childhood: six through twelve years
+- Adolescence: thirteen through nineteen years
+- Young adulthood: twenty through twenty-nine years
+- Adult: thirty through fifty-four years
+
+These groups remain provisional until tissue and assay representation is
+evaluated within each group.
+
+### Statistical Design Implications
+
+The donor, rather than the individual cell, will be treated as the biological
+unit of replication. Expression analyses should use donor-level pseudobulk
+profiles or models that account for repeated observations within donors.
+Assay version, sex, developmental period, anatomical region, and cell type
+will be evaluated as potential covariates.
+
+The single 10x Multiome donor should be excluded from the primary analysis
+and assessed separately. Ganglionic-eminence samples should also be analyzed
+separately because they are anatomically distinct and occur only during the
+prenatal period.
+
+### Limitations
+
+The CELLxGENE standardized metadata contain only six broad cell-type labels,
+with most observations classified as neural cells. Self-reported ethnicity
+is unavailable. Several exact developmental stages have only one or two
+donors, and cell counts vary substantially among donors. Raw cell counts
+therefore cannot be treated as independent biological replicates.
+
+### Files Produced
+
+- `scripts/02_cellxgene_metadata_summary.py`
+- `results/tables/cellxgene_dataset_overview.csv`
+- `results/tables/cellxgene_metadata_category_counts.csv`
+- `results/tables/cellxgene_donor_overview.csv`
+- `results/tables/cellxgene_developmental_stage_by_cell_type.csv`
+- `data/interim/cellxgene_developmental_obs.parquet`
+
+### Report Placement
+
+These findings support the Methods sections covering dataset characterization,
+eligibility criteria, developmental grouping, covariate selection, and
+statistical unit of replication. They also provide preliminary descriptive
+results and limitations for the final report.

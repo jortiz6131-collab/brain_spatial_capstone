@@ -1,0 +1,8 @@
+metric,value
+total_observations,709372
+primary_observations,709372
+unique_donors,106
+unique_developmental_stages,40
+unique_cell_types,6
+unique_tissues,10
+unique_assays,3
