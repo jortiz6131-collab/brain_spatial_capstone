@@ -1,0 +1,30 @@
+developmental_group,region_class,tissue,n_cells,n_donors
+Prenatal,Cortical region,cerebral cortex,48237,7
+Prenatal,Cortical region,cingulate cortex,32982,8
+Prenatal,Cortical region,frontal cortex,267699,31
+Prenatal,Cortical region,insular cortex,19633,4
+Prenatal,Cortical region,temporal cortex,46585,11
+Prenatal,Ganglionic eminence,caudal ganglionic eminence,4698,3
+Prenatal,Ganglionic eminence,ganglionic eminence,4126,1
+Prenatal,Ganglionic eminence,lateral ganglionic eminence,6448,3
+Prenatal,Ganglionic eminence,medial ganglionic eminence,3437,2
+Neonatal and infancy,Cortical region,cingulate cortex,10233,3
+Neonatal and infancy,Cortical region,frontal cortex,53888,9
+Neonatal and infancy,Cortical region,insular cortex,2265,1
+Neonatal and infancy,Cortical region,temporal cortex,6593,3
+Early childhood,Cortical region,cingulate cortex,12526,8
+Early childhood,Cortical region,frontal cortex,38507,11
+Early childhood,Cortical region,insular cortex,3973,4
+Early childhood,Cortical region,temporal cortex,12093,6
+Middle childhood,Cortical region,cingulate cortex,2906,1
+Middle childhood,Cortical region,frontal cortex,31455,7
+Middle childhood,Cortical region,insular cortex,4401,1
+Adolescence,Cortical region,cingulate cortex,14414,6
+Adolescence,Cortical region,frontal cortex,28818,8
+Adolescence,Cortical region,insular cortex,3881,1
+Adolescence,Cortical region,temporal cortex,1631,1
+Young adulthood,Cortical region,cingulate cortex,2746,1
+Young adulthood,Cortical region,frontal cortex,24359,5
+Young adulthood,Cortical region,primary motor cortex,3213,1
+Adult,Cortical region,frontal cortex,12438,5
+Adult,Cortical region,primary motor cortex,5187,2

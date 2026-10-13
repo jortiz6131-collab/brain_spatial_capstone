@@ -1,0 +1,106 @@
+minimum_cells_per_stratum,developmental_group,cell_type,n_eligible_donor_tissue_strata,n_eligible_donors,n_cells
+20,Prenatal,astrocyte,53,37,25742
+20,Prenatal,microglial cell,39,29,3448
+20,Prenatal,neural cell,60,39,363398
+20,Prenatal,oligodendrocyte,0,0,0
+20,Prenatal,oligodendrocyte precursor cell,50,37,7439
+20,Neonatal and infancy,astrocyte,16,11,15940
+20,Neonatal and infancy,microglial cell,15,10,2007
+20,Neonatal and infancy,neural cell,16,11,46295
+20,Neonatal and infancy,oligodendrocyte,5,5,456
+20,Neonatal and infancy,oligodendrocyte precursor cell,16,11,5896
+20,Early childhood,astrocyte,26,17,10200
+20,Early childhood,microglial cell,18,12,2728
+20,Early childhood,neural cell,29,18,41782
+20,Early childhood,oligodendrocyte,18,12,3654
+20,Early childhood,oligodendrocyte precursor cell,25,17,5928
+20,Middle childhood,astrocyte,9,8,4497
+20,Middle childhood,microglial cell,7,6,1927
+20,Middle childhood,neural cell,9,8,17879
+20,Middle childhood,oligodendrocyte,9,8,9094
+20,Middle childhood,oligodendrocyte precursor cell,9,8,3992
+20,Adolescence,astrocyte,16,13,5128
+20,Adolescence,microglial cell,16,13,3259
+20,Adolescence,neural cell,16,13,21385
+20,Adolescence,oligodendrocyte,16,13,12077
+20,Adolescence,oligodendrocyte precursor cell,16,13,4225
+20,Young adulthood,astrocyte,7,6,3567
+20,Young adulthood,microglial cell,7,6,1924
+20,Young adulthood,neural cell,7,6,9837
+20,Young adulthood,oligodendrocyte,7,6,12153
+20,Young adulthood,oligodendrocyte precursor cell,7,6,2312
+20,Adult,astrocyte,7,7,1877
+20,Adult,microglial cell,4,4,231
+20,Adult,neural cell,7,7,10535
+20,Adult,oligodendrocyte,7,7,3317
+20,Adult,oligodendrocyte precursor cell,7,7,1248
+50,Prenatal,astrocyte,49,36,25612
+50,Prenatal,microglial cell,17,16,2686
+50,Prenatal,neural cell,60,39,363398
+50,Prenatal,oligodendrocyte,0,0,0
+50,Prenatal,oligodendrocyte precursor cell,40,31,7131
+50,Neonatal and infancy,astrocyte,16,11,15940
+50,Neonatal and infancy,microglial cell,14,9,1983
+50,Neonatal and infancy,neural cell,16,11,46295
+50,Neonatal and infancy,oligodendrocyte,4,4,428
+50,Neonatal and infancy,oligodendrocyte precursor cell,16,11,5896
+50,Early childhood,astrocyte,25,17,10153
+50,Early childhood,microglial cell,14,11,2610
+50,Early childhood,neural cell,29,18,41782
+50,Early childhood,oligodendrocyte,14,9,3517
+50,Early childhood,oligodendrocyte precursor cell,24,17,5882
+50,Middle childhood,astrocyte,8,7,4451
+50,Middle childhood,microglial cell,7,6,1927
+50,Middle childhood,neural cell,9,8,17879
+50,Middle childhood,oligodendrocyte,9,8,9094
+50,Middle childhood,oligodendrocyte precursor cell,9,8,3992
+50,Adolescence,astrocyte,16,13,5128
+50,Adolescence,microglial cell,15,12,3231
+50,Adolescence,neural cell,16,13,21385
+50,Adolescence,oligodendrocyte,15,12,12028
+50,Adolescence,oligodendrocyte precursor cell,16,13,4225
+50,Young adulthood,astrocyte,7,6,3567
+50,Young adulthood,microglial cell,7,6,1924
+50,Young adulthood,neural cell,7,6,9837
+50,Young adulthood,oligodendrocyte,7,6,12153
+50,Young adulthood,oligodendrocyte precursor cell,7,6,2312
+50,Adult,astrocyte,7,7,1877
+50,Adult,microglial cell,2,2,154
+50,Adult,neural cell,7,7,10535
+50,Adult,oligodendrocyte,7,7,3317
+50,Adult,oligodendrocyte precursor cell,7,7,1248
+100,Prenatal,astrocyte,42,30,25138
+100,Prenatal,microglial cell,12,11,2364
+100,Prenatal,neural cell,60,39,363398
+100,Prenatal,oligodendrocyte,0,0,0
+100,Prenatal,oligodendrocyte precursor cell,25,21,6020
+100,Neonatal and infancy,astrocyte,16,11,15940
+100,Neonatal and infancy,microglial cell,9,7,1602
+100,Neonatal and infancy,neural cell,16,11,46295
+100,Neonatal and infancy,oligodendrocyte,3,3,352
+100,Neonatal and infancy,oligodendrocyte precursor cell,16,11,5896
+100,Early childhood,astrocyte,24,17,10062
+100,Early childhood,microglial cell,9,8,2237
+100,Early childhood,neural cell,28,18,41692
+100,Early childhood,oligodendrocyte,11,8,3285
+100,Early childhood,oligodendrocyte precursor cell,22,17,5744
+100,Middle childhood,astrocyte,7,6,4381
+100,Middle childhood,microglial cell,6,5,1877
+100,Middle childhood,neural cell,9,8,17879
+100,Middle childhood,oligodendrocyte,9,8,9094
+100,Middle childhood,oligodendrocyte precursor cell,8,7,3925
+100,Adolescence,astrocyte,15,12,5050
+100,Adolescence,microglial cell,12,10,2991
+100,Adolescence,neural cell,16,13,21385
+100,Adolescence,oligodendrocyte,15,12,12028
+100,Adolescence,oligodendrocyte precursor cell,16,13,4225
+100,Young adulthood,astrocyte,6,6,3474
+100,Young adulthood,microglial cell,6,6,1836
+100,Young adulthood,neural cell,7,6,9837
+100,Young adulthood,oligodendrocyte,7,6,12153
+100,Young adulthood,oligodendrocyte precursor cell,7,6,2312
+100,Adult,astrocyte,4,4,1674
+100,Adult,microglial cell,0,0,0
+100,Adult,neural cell,7,7,10535
+100,Adult,oligodendrocyte,6,6,3235
+100,Adult,oligodendrocyte precursor cell,6,6,1184

@@ -1,0 +1,16 @@
+developmental_group,assay,n_cells,n_donors
+Prenatal,10x 3' v2,219704,24
+Prenatal,10x 3' v3,205160,18
+Prenatal,10x multiome,8981,1
+Neonatal and infancy,10x 3' v2,35691,6
+Neonatal and infancy,10x 3' v3,37288,5
+Early childhood,10x 3' v2,47430,13
+Early childhood,10x 3' v3,19669,5
+Middle childhood,10x 3' v2,19838,4
+Middle childhood,10x 3' v3,18924,4
+Adolescence,10x 3' v2,34410,10
+Adolescence,10x 3' v3,14334,3
+Young adulthood,10x 3' v2,8409,2
+Young adulthood,10x 3' v3,21909,4
+Adult,10x 3' v2,6544,4
+Adult,10x 3' v3,11081,3

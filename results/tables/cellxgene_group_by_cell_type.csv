@@ -1,0 +1,43 @@
+developmental_group,cell_type,n_cells,n_donors,percent_within_group
+Prenatal,astrocyte,26645,42,6.142
+Prenatal,microglial cell,3740,43,0.862
+Prenatal,neural cell,389739,43,89.834
+Prenatal,oligodendrocyte,33,9,0.008
+Prenatal,oligodendrocyte precursor cell,7766,42,1.79
+Prenatal,unknown,5922,43,1.365
+Neonatal and infancy,astrocyte,15940,11,21.842
+Neonatal and infancy,microglial cell,2024,11,2.773
+Neonatal and infancy,neural cell,46295,11,63.436
+Neonatal and infancy,oligodendrocyte,479,6,0.656
+Neonatal and infancy,oligodendrocyte precursor cell,5896,11,8.079
+Neonatal and infancy,unknown,2345,11,3.213
+Early childhood,astrocyte,10214,18,15.222
+Early childhood,microglial cell,2808,17,4.185
+Early childhood,neural cell,41782,18,62.269
+Early childhood,oligodendrocyte,3722,18,5.547
+Early childhood,oligodendrocyte precursor cell,5953,17,8.872
+Early childhood,unknown,2620,18,3.905
+Middle childhood,astrocyte,4497,8,11.602
+Middle childhood,microglial cell,1945,8,5.018
+Middle childhood,neural cell,17879,8,46.125
+Middle childhood,oligodendrocyte,9094,8,23.461
+Middle childhood,oligodendrocyte precursor cell,3992,8,10.299
+Middle childhood,unknown,1355,8,3.496
+Adolescence,astrocyte,5128,13,10.52
+Adolescence,microglial cell,3259,13,6.686
+Adolescence,neural cell,21385,13,43.872
+Adolescence,oligodendrocyte,12077,13,24.776
+Adolescence,oligodendrocyte precursor cell,4225,13,8.668
+Adolescence,unknown,2670,13,5.478
+Young adulthood,astrocyte,3567,6,11.765
+Young adulthood,microglial cell,1924,6,6.346
+Young adulthood,neural cell,9837,6,32.446
+Young adulthood,oligodendrocyte,12153,6,40.085
+Young adulthood,oligodendrocyte precursor cell,2312,6,7.626
+Young adulthood,unknown,525,6,1.732
+Adult,astrocyte,1877,7,10.65
+Adult,microglial cell,257,7,1.458
+Adult,neural cell,10535,7,59.773
+Adult,oligodendrocyte,3317,7,18.82
+Adult,oligodendrocyte precursor cell,1248,7,7.081
+Adult,unknown,391,7,2.218

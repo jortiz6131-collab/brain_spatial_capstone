@@ -158,3 +158,73 @@ These findings support the Methods sections covering dataset characterization,
 eligibility criteria, developmental grouping, covariate selection, and
 statistical unit of replication. They also provide preliminary descriptive
 results and limitations for the final report.
+
+
+## Major Step 3: CELLxGENE Statistical-Design Assessment
+
+### Objective
+Evaluate whether the selected CELLxGENE developmental brain dataset contains
+sufficient independent donors and cells for donor-level, cell-type-stratified
+differential-expression analysis.
+
+### Methods
+The metadata were restricted to frontal cortex, known broad cell types, and
+10x Genomics 3' v2 or v3 assays. Potential pseudobulk samples were defined by
+donor, developmental group, tissue, and cell type. Eligibility was assessed at
+minimum thresholds of 20, 50, and 100 cells per pseudobulk sample. The donor,
+rather than the individual cell, was treated as the independent statistical unit.
+
+Seven developmental groups were retained for descriptive summaries. For
+inferential analyses, early and middle childhood were combined into Childhood,
+and young adulthood and adulthood were combined into Adulthood.
+
+### Results
+The frontal-cortex primary-analysis subset contained 76 unique donors. At the
+primary threshold of at least 50 cells, the eligible donor counts across
+Prenatal, Neonatal/infancy, Childhood, Adolescence, and Adulthood were:
+
+- Neural cells: 31, 9, 18, 8, and 10 donors
+- Astrocytes: 26, 9, 16, 8, and 10 donors
+- Oligodendrocyte precursor cells: 23, 9, 17, 8, and 10 donors
+- Microglia: 12, 7, 12, 8, and 5 donors
+- Oligodendrocytes: 0, 2, 12, 8, and 10 donors
+
+There were no duplicate donor-developmental-group-cell-type records in the
+frontal-cortex analysis subset.
+
+### Analysis Decisions
+1. Use five developmental groups for primary inferential analysis:
+   Prenatal, Neonatal/infancy, Childhood, Adolescence, and Adulthood.
+2. Use neural cells, astrocytes, and OPCs for full developmental-trajectory
+   analyses.
+3. Restrict primary microglial analysis to prenatal through adolescence;
+   treat adulthood as exploratory.
+4. Restrict oligodendrocyte analysis to childhood through adulthood.
+5. Use a 50-cell eligibility threshold for primary analysis and 20- and
+   100-cell thresholds for sensitivity analyses.
+6. Use donor-level pseudobulk expression as the independent statistical unit.
+7. Restrict the primary analysis to frontal cortex and 10x 3' v2/v3 data.
+8. Include sequencing assay and sex as covariates when estimable.
+9. Analyze all cortical regions only as a secondary analysis with region
+   adjustment. Analyze ganglionic eminence separately.
+10. Exclude unknown cell types and the single multiome donor from primary
+    analyses.
+
+### Interpretation
+The five-group design provides adequate donor representation for examining
+developmental expression programs in neural cells, astrocytes, and OPCs.
+Microglial and oligodendrocyte analyses require restricted developmental
+windows because some age groups lack sufficient eligible donors. These
+restrictions prevent individual cells from being treated as independent
+replicates and reduce the risk of pseudoreplication.
+
+### Limitations
+Developmental group, assay, tissue region, sex, and donor representation are
+not perfectly balanced. Broad CELLxGENE ontology labels may also obscure
+biologically important neuronal and glial subtypes. Author-provided fine-grained
+annotations should therefore be inspected before expression testing.
+
+### Report Placement
+These findings will support the Methods sections describing cohort selection,
+sample eligibility, developmental-group construction, statistical units,
+covariates, sensitivity analyses, and study limitations.

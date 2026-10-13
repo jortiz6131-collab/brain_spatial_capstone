@@ -1,0 +1,845 @@
+donor_id,developmental_group,development_stage,sex,assay,tissue,region_class,cell_type,primary_analysis_candidate,n_cells,eligible_min_20_cells,eligible_min_50_cells,eligible_min_100_cells
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,837,True,True,True
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,183,True,True,True
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,8141,True,True,True
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,303,True,True,True
+10,Prenatal,eighth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,63,True,True,False
+11,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,157,True,True,True
+11,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,64,True,True,False
+11,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,11976,True,True,True
+11,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,128,True,True,True
+11,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,19,False,False,False
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,168,True,True,True
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,87,True,True,False
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,795,True,True,True
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,364,True,True,True
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,125,True,True,True
+1158,Adolescence,16-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,92,True,True,False
+1443,Neonatal and infancy,infant stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,340,True,True,True
+1443,Neonatal and infancy,infant stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,120,True,True,True
+1443,Neonatal and infancy,infant stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1204,True,True,True
+1443,Neonatal and infancy,infant stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,182,True,True,True
+1443,Neonatal and infancy,infant stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,123,True,True,True
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,140,True,True,True
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,14,False,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,921,True,True,True
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,17,False,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,105,True,True,True
+1453,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,33,True,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,1,False,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,1,False,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,361,True,True,True
+1453,Early childhood,1-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,7,False,False,False
+1453,Early childhood,1-year-old stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,2,False,False,False
+1547,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,3,False,False,False
+1547,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,2320,True,True,True
+1547,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+1547,Early childhood,1-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,5,False,False,False
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,366,True,True,True
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,72,True,True,False
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1351,True,True,True
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,113,True,True,True
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,179,True,True,True
+1738,Neonatal and infancy,3-month-old stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,139,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,91,True,True,False
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,13,False,False,False
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,815,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,124,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,132,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,69,True,True,False
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,180,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,72,True,True,False
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,796,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,389,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,173,True,True,True
+1791,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,76,True,True,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,10,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,4,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,90,True,True,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,6,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,15,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,15,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,121,True,True,True
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,12,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,6256,True,True,True
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,3,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,56,True,True,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,97,True,True,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,astrocyte,True,204,True,True,True
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,microglial cell,True,14,False,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,neural cell,True,645,True,True,True
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,27,True,False,False
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,144,True,True,True
+1798,Early childhood,1-year-old stage,female,10x 3' v2,insular cortex,Cortical region,unknown,False,57,True,True,False
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,78,True,True,False
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,69,True,True,False
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,367,True,True,True
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,278,True,True,True
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,104,True,True,True
+1823,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,53,True,True,False
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,175,True,True,True
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,32,True,False,False
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,692,True,True,True
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,12,False,False,False
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,130,True,True,True
+1864,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,64,True,True,False
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,astrocyte,True,360,True,True,True
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,microglial cell,True,67,True,True,False
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,neural cell,True,1206,True,True,True
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte,True,695,True,True,True
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte precursor cell,True,282,True,True,True
+2,Adult,45-year-old stage,female,10x 3' v3,primary motor cortex,Cortical region,unknown,False,14,False,False,False
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,astrocyte,True,65,True,True,False
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,microglial cell,True,87,True,True,False
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,neural cell,True,1673,True,True,True
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte,True,449,True,True,True
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte precursor cell,True,198,True,True,True
+20,Adult,53-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,unknown,False,91,True,True,False
+23,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,415,True,True,True
+23,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,107,True,True,True
+23,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,9927,True,True,True
+23,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,124,True,True,True
+23,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,48,True,False,False
+24,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,54,True,True,False
+24,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,48,True,False,False
+24,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,13403,True,True,True
+24,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,50,True,True,False
+24,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,102,True,True,True
+26,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,150,True,True,True
+26,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,49,True,False,False
+26,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,8888,True,True,True
+26,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,99,True,True,False
+26,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,24,True,False,False
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,361,True,True,True
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,27,True,False,False
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,7897,True,True,True
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,218,True,True,True
+3,Prenatal,sixth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,12,False,False,False
+30,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,467,True,True,True
+30,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,55,True,True,False
+30,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,9451,True,True,True
+30,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,169,True,True,True
+30,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,70,True,True,False
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,astrocyte,True,222,True,True,True
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,microglial cell,True,296,True,True,True
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,neural cell,True,1446,True,True,True
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte,True,1054,True,True,True
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,oligodendrocyte precursor cell,True,159,True,True,True
+31,Young adulthood,28-year-old stage,male,10x 3' v3,primary motor cortex,Cortical region,unknown,False,36,True,False,False
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,877,True,True,True
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,120,True,True,True
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,12145,True,True,True
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,324,True,True,True
+34,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,72,True,True,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,116,True,True,True
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,16,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,3569,True,True,True
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,67,True,True,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,65,True,True,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,insular cortex,Cortical region,astrocyte,True,22,True,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,insular cortex,Cortical region,microglial cell,True,2,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,insular cortex,Cortical region,neural cell,True,518,True,True,True
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,9,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,insular cortex,Cortical region,unknown,False,4,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,12,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,7,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,286,True,True,True
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,1,False,False,False
+4283,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,6,False,False,False
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,285,True,True,True
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,129,True,True,True
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1837,True,True,True
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,131,True,True,True
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,172,True,True,True
+4332,Early childhood,5-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,172,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,348,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,84,True,True,False
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1788,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,594,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,336,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,270,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,295,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,150,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1829,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,1059,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,385,True,True,True
+4341,Adolescence,13-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,217,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,276,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,69,True,True,False
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1753,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,164,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,174,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,529,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,199,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1954,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,76,True,True,False
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,279,True,True,True
+4350,Neonatal and infancy,infant stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,197,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,192,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,75,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,845,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,244,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,154,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,70,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,367,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,122,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1528,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,82,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,290,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,160,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,astrocyte,True,281,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,microglial cell,True,81,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,neural cell,True,759,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,66,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,168,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,insular cortex,Cortical region,unknown,False,99,True,True,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,219,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,41,True,False,False
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,909,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,299,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,215,True,True,True
+4369,Early childhood,2-year-old stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,84,True,True,False
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,866,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,181,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1661,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,28,True,False,False
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,386,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,135,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,628,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,128,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2110,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,3,False,False,False
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,283,True,True,True
+4389,Neonatal and infancy,2-month-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,131,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,1082,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,183,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,2260,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,137,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,621,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,256,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,685,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,94,True,True,False
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2317,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,8,False,False,False
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,313,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,133,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,416,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,79,True,True,False
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,1456,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,193,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,120,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,381,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,100,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1651,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,165,True,True,True
+4396,Neonatal and infancy,1-month-old stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,107,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,380,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,154,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,927,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,101,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,172,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,132,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,573,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,332,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2083,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,294,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,447,True,True,True
+4426,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,338,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,207,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,25,True,False,False
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1346,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,45,True,False,False
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,82,True,True,False
+4670,Early childhood,4-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,127,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,294,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,194,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1143,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,106,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,180,True,True,True
+4670,Early childhood,4-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,130,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,11,False,False,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,324,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,3,False,False,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,7,False,False,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,astrocyte,True,353,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,microglial cell,True,20,True,False,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,neural cell,True,2953,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,118,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,unknown,False,63,True,True,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,316,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,18,False,False,False
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,7585,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,126,True,True,True
+4942,Prenatal,sixth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,107,True,True,True
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,160,True,True,True
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,28,True,False,False
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1286,True,True,True
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,49,True,False,False
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,166,True,True,True
+5163,Adolescence,14-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,109,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,180,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,137,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,726,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,1430,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,164,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,173,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,624,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,272,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,1953,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,437,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,238,True,True,True
+5242,Adolescence,15-year-old stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,357,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,558,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,349,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,3946,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,652,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,708,True,True,True
+5387,Middle childhood,12-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,558,True,True,True
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,283,True,True,True
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,6,False,False,False
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1568,True,True,True
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,678,True,True,True
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,180,True,True,True
+5391,Middle childhood,8-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,191,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,253,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,197,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,981,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,297,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,260,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,121,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,317,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,156,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,2713,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,777,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,253,True,True,True
+5408,Middle childhood,6-year-old stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,185,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,482,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,182,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1150,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,972,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,277,True,True,True
+5538,Adolescence,19-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,75,True,True,False
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,392,True,True,True
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,17,False,False,False
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1341,True,True,True
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,82,True,True,False
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,182,True,True,True
+5546,Adult,34-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,70,True,True,False
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,315,True,True,True
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,215,True,True,True
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1657,True,True,True
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,328,True,True,True
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,204,True,True,True
+5554,Adolescence,13-year-old stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,296,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,500,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,204,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1483,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,1053,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,250,True,True,True
+5577,Young adulthood,21-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,117,True,True,True
+56,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,280,True,True,True
+56,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,16,False,False,False
+56,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,2960,True,True,True
+56,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,58,True,True,False
+56,Prenatal,fifth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,54,True,True,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,271,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,73,True,True,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1613,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,84,True,True,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,117,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,147,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,47,True,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,3,False,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1109,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,2,False,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,3,False,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,33,True,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,155,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,20,True,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,767,True,True,True
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,9,False,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,46,True,False,False
+5608,Early childhood,3-year-old stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,59,True,True,False
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,82,True,True,False
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,3,False,False,False
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,280,True,True,True
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,505,True,True,True
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,64,True,True,False
+5609,Adult,54-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,32,True,False,False
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,56,True,True,False
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,38,True,False,False
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1131,True,True,True
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,136,True,True,True
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,129,True,True,True
+5787,Adult,39-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,57,True,True,False
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,245,True,True,True
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,262,True,True,True
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,877,True,True,True
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,316,True,True,True
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,205,True,True,True
+5879,Adolescence,15-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,39,True,False,False
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,234,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,138,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1480,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,146,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,153,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,271,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,215,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,198,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1221,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,1445,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,227,True,True,True
+5893,Adolescence,19-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,64,True,True,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,336,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,40,True,False,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1493,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,94,True,True,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,120,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,255,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,24,True,False,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1331,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,49,True,False,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,52,True,True,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,astrocyte,True,1391,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,microglial cell,True,423,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,neural cell,True,5465,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,453,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,insular cortex,Cortical region,unknown,False,484,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,999,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,235,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,3084,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,3,False,False,False
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,353,True,True,True
+5900,Prenatal,eighth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,152,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,467,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,225,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,793,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,268,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,275,True,True,True
+5936,Adolescence,14-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,69,True,True,False
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,93,True,True,False
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,88,True,True,False
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1214,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,1023,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,266,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,62,True,True,False
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,119,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,104,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1327,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,282,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,183,True,True,True
+5958,Young adulthood,22-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,41,True,False,False
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,125,True,True,True
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,5,False,False,False
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,919,True,True,True
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,42,True,False,False
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,165,True,True,True
+5976,Early childhood,4-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,45,True,False,False
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,252,True,True,True
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,6,False,False,False
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1216,True,True,True
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,237,True,True,True
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,161,True,True,True
+5981,Adult,44-year-old stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,75,True,True,False
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,5979,True,True,True
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,366,True,True,True
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,5641,True,True,True
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,620,True,True,True
+6,Prenatal,ninth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,466,True,True,True
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,890,True,True,True
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,267,True,True,True
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,13767,True,True,True
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,794,True,True,True
+60,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,67,True,True,False
+62,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,497,True,True,True
+62,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,64,True,True,False
+62,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,16118,True,True,True
+62,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,253,True,True,True
+62,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,36,True,False,False
+63,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,418,True,True,True
+63,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,80,True,True,False
+63,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,10159,True,True,True
+63,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,141,True,True,True
+63,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,16,False,False,False
+64,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,968,True,True,True
+64,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,194,True,True,True
+64,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,14994,True,True,True
+64,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,194,True,True,True
+64,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,282,True,True,True
+663,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,783,True,True,True
+663,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,100,True,True,True
+663,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,4407,True,True,True
+663,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,203,True,True,True
+663,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,456,True,True,True
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,42,True,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,12,False,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,133,True,True,True
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,16,False,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,12,False,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,372,True,True,True
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,27,True,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,774,True,True,True
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,2,False,False,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,73,True,True,False
+779,Prenatal,ninth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,110,True,True,True
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,168,True,True,True
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,211,True,True,True
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,1874,True,True,True
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte,True,8,False,False,False
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,266,True,True,True
+814,Early childhood,1-year-old stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,235,True,True,True
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,insular cortex,Cortical region,astrocyte,True,347,True,True,True
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,insular cortex,Cortical region,microglial cell,True,14,False,False,False
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,insular cortex,Cortical region,neural cell,True,6779,True,True,True
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,insular cortex,Cortical region,oligodendrocyte precursor cell,True,150,True,True,True
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,insular cortex,Cortical region,unknown,False,64,True,True,False
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,70,True,True,False
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,3,False,False,False
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,219,True,True,True
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,16,False,False,False
+872,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,3,False,False,False
+9,Prenatal,fourth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,69,True,True,False
+9,Prenatal,fourth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,44,True,False,False
+9,Prenatal,fourth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,14041,True,True,True
+9,Prenatal,fourth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,95,True,True,False
+9,Prenatal,fourth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,63,True,True,False
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,450,True,True,True
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,49,True,False,False
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,2049,True,True,True
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,91,True,True,False
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,82,True,True,False
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,634,True,True,True
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,59,True,True,False
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2087,True,True,True
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,150,True,True,True
+A14-103,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,137,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,419,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,41,True,False,False
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,2371,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,177,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,123,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,852,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,144,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2986,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,4,False,False,False
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,260,True,True,True
+A15-44,Prenatal,ninth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,531,True,True,True
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,astrocyte,False,4,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,microglial cell,False,5,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,neural cell,False,2996,True,True,True
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,oligodendrocyte precursor cell,False,3,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,unknown,False,5,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,astrocyte,False,2,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,microglial cell,False,1,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,neural cell,False,454,True,True,True
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,unknown,False,1,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,neural cell,False,2892,True,True,True
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,oligodendrocyte precursor cell,False,13,False,False,False
+GW16-2-12-20,Prenatal,fourth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,unknown,False,4,False,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,2,False,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2925,True,True,True
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,32,True,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,5,False,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,6,False,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,5889,True,True,True
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,35,True,False,False
+GW16-2-2-20,Prenatal,fourth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,3,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,astrocyte,False,10,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,microglial cell,False,3,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,neural cell,False,1413,True,True,True
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,unknown,False,14,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,astrocyte,False,5,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,microglial cell,False,5,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,neural cell,False,1425,True,True,True
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,oligodendrocyte precursor cell,False,2,False,False,False
+GW18-3-22-17,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,unknown,False,30,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,microglial cell,False,1,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,neural cell,False,234,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,caudal ganglionic eminence,Ganglionic eminence,unknown,False,10,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,1,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,36,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,11093,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,84,True,True,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,25,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,17,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,9,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,15414,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,23,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,9,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,astrocyte,False,1,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,microglial cell,False,6,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,neural cell,False,4459,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,oligodendrocyte precursor cell,False,23,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,lateral ganglionic eminence,Ganglionic eminence,unknown,False,34,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,microglial cell,False,2,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,neural cell,False,512,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,oligodendrocyte precursor cell,False,7,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,medial ganglionic eminence,Ganglionic eminence,unknown,False,7,False,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,26,True,False,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,9976,True,True,True
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,56,True,True,False
+GW18-6-14-19,Prenatal,fifth LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,39,True,False,False
+GW19-1-17-20,Prenatal,fifth LMP month stage,male,10x 3' v2,ganglionic eminence,Ganglionic eminence,astrocyte,False,26,True,False,False
+GW19-1-17-20,Prenatal,fifth LMP month stage,male,10x 3' v2,ganglionic eminence,Ganglionic eminence,microglial cell,False,7,False,False,False
+GW19-1-17-20,Prenatal,fifth LMP month stage,male,10x 3' v2,ganglionic eminence,Ganglionic eminence,neural cell,False,4087,True,True,True
+GW19-1-17-20,Prenatal,fifth LMP month stage,male,10x 3' v2,ganglionic eminence,Ganglionic eminence,unknown,False,6,False,False,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,199,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,21,True,False,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,4645,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,73,True,True,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,58,True,True,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,127,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,38,True,False,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,13467,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,170,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,262,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,479,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,44,True,False,False
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,3286,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,161,True,True,True
+GW20-11-28-18,Prenatal,fifth LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,68,True,True,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,70,True,True,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,10,False,False,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,3134,True,True,True
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,53,True,True,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,43,True,False,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,44,True,False,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,5,False,False,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,4046,True,True,True
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,17,False,False,False
+GW20-12-7-18,Prenatal,fifth LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,17,False,False,False
+GW25-11-17-17,Prenatal,sixth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,240,True,True,True
+GW25-11-17-17,Prenatal,sixth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,12,False,False,False
+GW25-11-17-17,Prenatal,sixth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,4988,True,True,True
+GW25-11-17-17,Prenatal,sixth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,10,False,False,False
+GW25-11-17-17,Prenatal,sixth LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,75,True,True,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,1006,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,114,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,2000,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,82,True,True,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,cingulate cortex,Cortical region,unknown,False,129,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,561,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,30,True,False,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,1222,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,61,True,True,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,95,True,True,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,485,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,34,True,False,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,neural cell,True,990,True,True,True
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,7,False,False,False
+GW27-2-7-18,Prenatal,seventh LMP month stage,male,10x 3' v2,temporal cortex,Cortical region,unknown,False,70,True,True,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,astrocyte,True,195,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,microglial cell,True,19,False,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,neural cell,True,1835,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,oligodendrocyte precursor cell,True,32,True,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,cingulate cortex,Cortical region,unknown,False,89,True,True,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,402,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,12,False,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,neural cell,True,4133,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,18,False,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,frontal cortex,Cortical region,unknown,False,103,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,astrocyte,True,240,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,microglial cell,True,18,False,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,neural cell,True,3653,True,True,True
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,oligodendrocyte precursor cell,True,36,True,False,False
+GW30-11-6-18,Prenatal,seventh LMP month stage,female,10x 3' v2,temporal cortex,Cortical region,unknown,False,76,True,True,False
+RL1612,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,339,True,True,True
+RL1612,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,17,False,False,False
+RL1612,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,5976,True,True,True
+RL1612,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,168,True,True,True
+RL1612,Neonatal and infancy,1-month-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,33,True,False,False
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,739,True,True,True
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,6,False,False,False
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,2245,True,True,True
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,9,False,False,False
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,153,True,True,True
+RL1613,Early childhood,2-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,27,True,False,False
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,astrocyte,True,46,True,False,False
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,microglial cell,True,12,False,False,False
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,neural cell,True,3196,True,True,True
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte,True,115,True,True,True
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,243,True,True,True
+RL1614,Middle childhood,8-year-old stage,male,10x 3' v2,frontal cortex,Cortical region,unknown,False,39,True,False,False
+RL1777,Neonatal and infancy,newborn stage (0-28 days),female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,2564,True,True,True
+RL1777,Neonatal and infancy,newborn stage (0-28 days),female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,220,True,True,True
+RL1777,Neonatal and infancy,newborn stage (0-28 days),female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,5401,True,True,True
+RL1777,Neonatal and infancy,newborn stage (0-28 days),female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,1107,True,True,True
+RL1777,Neonatal and infancy,newborn stage (0-28 days),female,10x 3' v3,frontal cortex,Cortical region,unknown,False,77,True,True,False
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,680,True,True,True
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,72,True,True,False
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,1010,True,True,True
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1,False,False,False
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,206,True,True,True
+RL1786,Early childhood,2-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,10,False,False,False
+RL2100,Neonatal and infancy,3-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1830,True,True,True
+RL2100,Neonatal and infancy,3-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,266,True,True,True
+RL2100,Neonatal and infancy,3-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,4969,True,True,True
+RL2100,Neonatal and infancy,3-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,890,True,True,True
+RL2100,Neonatal and infancy,3-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,213,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,481,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,426,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,3331,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,316,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,591,True,True,True
+RL2102,Adolescence,16-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,467,True,True,True
+RL2103,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,192,True,True,True
+RL2103,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,35,True,False,False
+RL2103,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,10114,True,True,True
+RL2103,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,106,True,True,True
+RL2103,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,19,False,False,False
+RL2104,Neonatal and infancy,4-month-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,471,True,True,True
+RL2104,Neonatal and infancy,4-month-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,205,True,True,True
+RL2104,Neonatal and infancy,4-month-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,2963,True,True,True
+RL2104,Neonatal and infancy,4-month-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,252,True,True,True
+RL2104,Neonatal and infancy,4-month-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,386,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,961,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,506,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,3215,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,111,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,520,True,True,True
+RL2105,Early childhood,1-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,106,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1084,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,506,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,3670,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1650,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,980,True,True,True
+RL2106,Middle childhood,6-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,90,True,True,False
+RL2107,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,509,True,True,True
+RL2107,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,22,True,False,False
+RL2107,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,8652,True,True,True
+RL2107,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,189,True,True,True
+RL2107,Prenatal,fifth LMP month stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,4,False,False,False
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,5049,True,True,True
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,24,True,False,False
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,4605,True,True,True
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,102,True,True,True
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,430,True,True,True
+RL2108,Neonatal and infancy,5-month-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,62,True,True,False
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1026,True,True,True
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,427,True,True,True
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,1899,True,True,True
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,629,True,True,True
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,635,True,True,True
+RL2109,Early childhood,4-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,67,True,True,False
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,70,True,True,False
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,50,True,True,False
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,156,True,True,True
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,585,True,True,True
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,67,True,True,False
+RL2110,Middle childhood,10-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,26,True,False,False
+RL2121,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,377,True,True,True
+RL2121,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,48,True,False,False
+RL2121,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,5840,True,True,True
+RL2121,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,136,True,True,True
+RL2121,Prenatal,eighth LMP month stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,337,True,True,True
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,118,True,True,True
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,67,True,True,False
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,4664,True,True,True
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,10,False,False,False
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,284,True,True,True
+RL2122,Neonatal and infancy,infant stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,59,True,True,False
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,324,True,True,True
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,133,True,True,True
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,651,True,True,True
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,4085,True,True,True
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,298,True,True,True
+RL2123,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,107,True,True,True
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,670,True,True,True
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,39,True,False,False
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,3688,True,True,True
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1213,True,True,True
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,232,True,True,True
+RL2124,Adult,40-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,52,True,True,False
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1765,True,True,True
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,162,True,True,True
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,2263,True,True,True
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,23,True,False,False
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,960,True,True,True
+RL2125,Early childhood,1-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,76,True,True,False
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,591,True,True,True
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,242,True,True,True
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,878,True,True,True
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,1377,True,True,True
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,375,True,True,True
+RL2126,Middle childhood,10-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,37,True,False,False
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1295,True,True,True
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,427,True,True,True
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,neural cell,True,771,True,True,True
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,2963,True,True,True
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,926,True,True,True
+RL2127,Middle childhood,12-year-old stage,male,10x 3' v3,frontal cortex,Cortical region,unknown,False,108,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,492,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,635,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,935,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,4434,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,705,True,True,True
+RL2128,Young adulthood,20-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,116,True,True,True
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,554,True,True,True
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,8,False,False,False
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,595,True,True,True
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,857,True,True,True
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,240,True,True,True
+RL2129,Early childhood,3-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,85,True,True,False
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,384,True,True,True
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,329,True,True,True
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,257,True,True,True
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,993,True,True,True
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,301,True,True,True
+RL2130,Adolescence,14-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,28,True,False,False
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,452,True,True,True
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,457,True,True,True
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,1875,True,True,True
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,3082,True,True,True
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,474,True,True,True
+RL2131,Adolescence,17-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,90,True,True,False
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,astrocyte,True,1817,True,True,True
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,microglial cell,True,464,True,True,True
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,neural cell,True,2781,True,True,True
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte,True,222,True,True,True
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,oligodendrocyte precursor cell,True,451,True,True,True
+RL2132,Young adulthood,25-year-old stage,female,10x 3' v3,frontal cortex,Cortical region,unknown,False,46,True,False,False
+SM10-C23,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,92,True,True,False
+SM10-C23,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,32,True,False,False
+SM10-C23,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,7137,True,True,True
+SM10-C23,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,24,True,False,False
+SM10-C23,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,unknown,False,63,True,True,False
+SM11-C22,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,106,True,True,True
+SM11-C22,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,27,True,False,False
+SM11-C22,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,9401,True,True,True
+SM11-C22,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,75,True,True,False
+SM11-C22,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,unknown,False,77,True,True,False
+SM12-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,53,True,True,False
+SM12-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,14,False,False,False
+SM12-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,2890,True,True,True
+SM12-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,21,True,False,False
+SM12-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,unknown,False,17,False,False,False
+SM4-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,66,True,True,False
+SM4-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,15,False,False,False
+SM4-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,7918,True,True,True
+SM4-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,36,True,False,False
+SM4-C20,Prenatal,fifth LMP month stage,female,10x 3' v2,cerebral cortex,Cortical region,unknown,False,23,True,False,False
+SM5-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,101,True,True,True
+SM5-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,111,True,True,True
+SM5-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,8211,True,True,True
+SM5-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,20,True,False,False
+SM5-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,unknown,False,49,True,False,False
+SM6-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,astrocyte,True,22,True,False,False
+SM6-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,microglial cell,True,1,False,False,False
+SM6-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,neural cell,True,2618,True,True,True
+SM6-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,oligodendrocyte precursor cell,True,10,False,False,False
+SM6-C19,Prenatal,fifth LMP month stage,male,10x 3' v2,cerebral cortex,Cortical region,unknown,False,26,True,False,False
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,astrocyte,False,814,True,True,True
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,microglial cell,False,51,True,True,False
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,neural cell,False,7869,True,True,True
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,oligodendrocyte,False,17,False,False,False
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,oligodendrocyte precursor cell,False,172,True,True,True
+hft_ctx_w21,Prenatal,fifth LMP month stage,female,10x multiome,cerebral cortex,Cortical region,unknown,False,58,True,True,False
