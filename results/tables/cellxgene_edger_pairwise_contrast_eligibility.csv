@@ -1,0 +1,169 @@
+analysis_cell_type,analysis_lineage,de_analysis_scope,contrast_evidence_scope,contrast_order,contrast_id,contrast_type,contrast_label,reference_stage,comparison_stage,reference_stage_present,comparison_stage_present,reference_n_donors,comparison_n_donors,minimum_donors_required_per_stage,eligible,skip_reason
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,15,7,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,7,8,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,8,7,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,7,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,7,5,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,5,5,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,15,5,3,TRUE,""
+Astrocyte_fibrous,Glia,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,7,5,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,24,10,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,10,17,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,17,8,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,8,13,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,13,4,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,4,5,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,24,5,3,TRUE,""
+Astrocyte_protoplasmic,Glia,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,10,5,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,22,7,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,7,10,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,10,4,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,4,5,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,5,2,3,FALSE,comparison stage has fewer than 3 donors
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,2,4,3,FALSE,reference stage has fewer than 3 donors
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,22,4,3,TRUE,""
+Endothelial,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,7,4,3,TRUE,""
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,1,3,FALSE,reference stage absent
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,1,14,3,FALSE,reference stage has fewer than 3 donors
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,14,6,3,TRUE,""
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,6,12,3,TRUE,""
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,12,6,3,TRUE,""
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,6,3,TRUE,""
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,6,3,FALSE,reference stage absent
+Excitatory_neuron_L2_3,Excitatory_neuron,exploratory_postnatal_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,1,6,3,FALSE,reference stage has fewer than 3 donors
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,4,3,FALSE,reference stage absent
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,4,17,3,TRUE,""
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,17,7,3,TRUE,""
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,12,3,TRUE,""
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,12,6,3,TRUE,""
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,7,3,TRUE,""
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,7,3,FALSE,reference stage absent
+Excitatory_neuron_L4,Excitatory_neuron,secondary_postnatal,secondary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,4,7,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,5,8,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,8,11,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,11,4,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,4,5,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,5,4,3,TRUE,""
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,4,2,3,FALSE,comparison stage has fewer than 3 donors
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,5,2,3,FALSE,comparison stage has fewer than 3 donors
+Excitatory_neuron_L5,Excitatory_neuron,exploratory_full_lifespan_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,8,2,3,FALSE,comparison stage has fewer than 3 donors
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,6,3,FALSE,reference stage absent
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,6,12,3,TRUE,""
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,12,7,3,TRUE,""
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,10,3,TRUE,""
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,10,5,3,TRUE,""
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,5,7,3,TRUE,""
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,7,3,FALSE,reference stage absent
+Excitatory_neuron_L6,Excitatory_neuron,secondary_postnatal,secondary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,6,7,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,4,10,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,10,17,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,17,7,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,12,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,12,5,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,5,6,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,4,6,3,TRUE,""
+Interneuron_CALB2,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,10,6,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,6,9,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,9,14,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,14,5,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,5,8,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,8,3,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,3,3,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,6,3,3,TRUE,""
+Interneuron_CCK,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,9,3,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,2,8,3,FALSE,reference stage has fewer than 3 donors
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,8,8,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,8,6,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,6,4,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,4,3,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,3,5,3,TRUE,""
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,2,5,3,FALSE,reference stage has fewer than 3 donors
+Interneuron_NOS,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,8,5,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,7,9,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,9,15,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,15,7,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,12,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,12,6,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,6,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,7,6,3,TRUE,""
+Interneuron_PV,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,9,6,3,TRUE,""
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,7,3,FALSE,reference stage absent
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,7,9,3,TRUE,""
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,9,3,3,TRUE,""
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,3,6,3,TRUE,""
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,6,3,3,TRUE,""
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,3,1,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,1,3,FALSE,reference stage absent
+Interneuron_PV_MP,Interneuron,exploratory_postnatal_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,7,1,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,6,7,3,TRUE,""
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,7,7,3,TRUE,""
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,7,3,3,TRUE,""
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,3,6,3,TRUE,""
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,6,2,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,2,1,3,FALSE,both stages have fewer than 3 donors
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,6,1,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_RELN,Interneuron,exploratory_full_lifespan_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,7,1,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,4,11,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,11,15,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,15,7,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,12,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,12,6,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,4,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,4,4,3,TRUE,""
+Interneuron_SST,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,11,4,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,14,10,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,10,14,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,14,6,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,6,10,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,10,6,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,6,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,14,6,3,TRUE,""
+Interneuron_SST_RELN,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,10,6,3,TRUE,""
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,8,3,FALSE,reference stage absent
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,8,12,3,TRUE,""
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,12,7,3,TRUE,""
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,8,3,TRUE,""
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,8,4,3,TRUE,""
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,4,2,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,2,3,FALSE,reference stage absent
+Interneuron_SV2C,Interneuron,exploratory_postnatal_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,8,2,3,FALSE,comparison stage has fewer than 3 donors
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,6,10,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,10,13,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,13,7,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,7,11,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,11,5,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,5,3,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,6,3,3,TRUE,""
+Interneuron_VIP,Interneuron,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,10,3,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,31,10,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,10,13,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,13,6,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,6,13,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,13,6,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,4,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,31,4,3,TRUE,""
+Microglia,Microglia,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,10,4,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,FALSE,TRUE,0,5,3,FALSE,reference stage absent
+Oligodendrocyte,Glia,secondary_postnatal,secondary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,5,12,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,12,8,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,8,13,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,13,6,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,7,3,TRUE,""
+Oligodendrocyte,Glia,secondary_postnatal,secondary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,FALSE,TRUE,0,7,3,FALSE,reference stage absent
+Oligodendrocyte,Glia,secondary_postnatal,secondary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,5,7,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,37,11,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,11,17,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,17,8,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,8,13,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,13,6,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,6,7,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,37,7,3,TRUE,""
+Oligodendrocyte_progenitor,Glia,primary_full_lifespan,primary,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,11,7,3,TRUE,""
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,TRUE,TRUE,18,6,3,TRUE,""
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,TRUE,TRUE,6,10,3,TRUE,""
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,TRUE,TRUE,10,3,3,TRUE,""
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,4,adolescence_vs_middle_childhood,adjacent,Adolescence vs Middle childhood,Middle childhood,Adolescence,TRUE,TRUE,3,5,3,TRUE,""
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,5,young_adulthood_vs_adolescence,adjacent,Young adult vs Adolescence,Adolescence,Young adulthood,TRUE,TRUE,5,1,3,FALSE,comparison stage has fewer than 3 donors
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,6,adult_vs_young_adulthood,adjacent,Adult vs Young adult,Young adulthood,Adult,TRUE,TRUE,1,1,3,FALSE,both stages have fewer than 3 donors
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,TRUE,TRUE,18,1,3,FALSE,comparison stage has fewer than 3 donors
+Pericyte,Vascular,exploratory_full_lifespan_sparse_stage,exploratory,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,TRUE,TRUE,6,1,3,FALSE,comparison stage has fewer than 3 donors

@@ -1,0 +1,77 @@
+gsm,patient_id,disease_group,histology,surgical_region,rule_key,rule_label,spots_evaluated,spots_retained,spots_removed,retention_percentage
+GSM7596587,MGH258,IDH-WT glioblastoma,glioblastoma,not specified,technical_floor,Technical floor,2397,2279,118,95.07717980809345
+GSM7596587,MGH258,IDH-WT glioblastoma,glioblastoma,not specified,sample_adaptive_mad,Sample-adaptive MAD,2397,2195,202,91.57279933249896
+GSM7596587,MGH258,IDH-WT glioblastoma,glioblastoma,not specified,balanced_fixed,Balanced fixed,2397,2215,182,92.40717563621193
+GSM7596587,MGH258,IDH-WT glioblastoma,glioblastoma,not specified,conservative_fixed,Conservative fixed,2397,2060,337,85.94075928243637
+GSM7596588,ZH881,IDH-WT glioblastoma,glioblastoma,infiltrating,technical_floor,Technical floor,1387,1296,91,93.43907714491709
+GSM7596588,ZH881,IDH-WT glioblastoma,glioblastoma,infiltrating,sample_adaptive_mad,Sample-adaptive MAD,1387,1307,80,94.23215573179525
+GSM7596588,ZH881,IDH-WT glioblastoma,glioblastoma,infiltrating,balanced_fixed,Balanced fixed,1387,1076,311,77.577505407354
+GSM7596588,ZH881,IDH-WT glioblastoma,glioblastoma,infiltrating,conservative_fixed,Conservative fixed,1387,695,692,50.108147080028836
+GSM7596589,ZH881,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,technical_floor,Technical floor,2792,2791,1,99.96418338108883
+GSM7596589,ZH881,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,sample_adaptive_mad,Sample-adaptive MAD,2792,2636,156,94.41260744985674
+GSM7596589,ZH881,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,balanced_fixed,Balanced fixed,2792,2781,11,99.60601719197707
+GSM7596589,ZH881,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,conservative_fixed,Conservative fixed,2792,2711,81,97.09885386819484
+GSM7596590,ZH916,IDH-WT glioblastoma,glioblastoma,bulk,technical_floor,Technical floor,2199,2104,95,95.67985447930877
+GSM7596590,ZH916,IDH-WT glioblastoma,glioblastoma,bulk,sample_adaptive_mad,Sample-adaptive MAD,2199,2035,164,92.54206457480673
+GSM7596590,ZH916,IDH-WT glioblastoma,glioblastoma,bulk,balanced_fixed,Balanced fixed,2199,2058,141,93.58799454297407
+GSM7596590,ZH916,IDH-WT glioblastoma,glioblastoma,bulk,conservative_fixed,Conservative fixed,2199,1955,244,88.90404729422465
+GSM7596591,ZH916,IDH-WT glioblastoma,glioblastoma,infiltrating,technical_floor,Technical floor,1280,1274,6,99.53125
+GSM7596591,ZH916,IDH-WT glioblastoma,glioblastoma,infiltrating,sample_adaptive_mad,Sample-adaptive MAD,1280,1266,14,98.90625
+GSM7596591,ZH916,IDH-WT glioblastoma,glioblastoma,infiltrating,balanced_fixed,Balanced fixed,1280,1101,179,86.015625
+GSM7596591,ZH916,IDH-WT glioblastoma,glioblastoma,infiltrating,conservative_fixed,Conservative fixed,1280,685,595,53.515625
+GSM7596592,ZH916,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,technical_floor,Technical floor,2780,2708,72,97.41007194244604
+GSM7596592,ZH916,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,sample_adaptive_mad,Sample-adaptive MAD,2780,2580,200,92.80575539568345
+GSM7596592,ZH916,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,balanced_fixed,Balanced fixed,2780,2496,284,89.7841726618705
+GSM7596592,ZH916,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,conservative_fixed,Conservative fixed,2780,2079,701,74.7841726618705
+GSM7596593,ZH1007,IDH-WT glioblastoma,glioblastoma,infiltrating,technical_floor,Technical floor,1436,1435,1,99.93036211699165
+GSM7596593,ZH1007,IDH-WT glioblastoma,glioblastoma,infiltrating,sample_adaptive_mad,Sample-adaptive MAD,1436,1347,89,93.80222841225627
+GSM7596593,ZH1007,IDH-WT glioblastoma,glioblastoma,infiltrating,balanced_fixed,Balanced fixed,1436,1433,3,99.79108635097494
+GSM7596593,ZH1007,IDH-WT glioblastoma,glioblastoma,infiltrating,conservative_fixed,Conservative fixed,1436,1349,87,93.94150417827298
+GSM7596594,ZH1007,IDH-WT glioblastoma,glioblastoma,necrotic,technical_floor,Technical floor,955,955,0,100.0
+GSM7596594,ZH1007,IDH-WT glioblastoma,glioblastoma,necrotic,sample_adaptive_mad,Sample-adaptive MAD,955,886,69,92.77486910994764
+GSM7596594,ZH1007,IDH-WT glioblastoma,glioblastoma,necrotic,balanced_fixed,Balanced fixed,955,953,2,99.79057591623037
+GSM7596594,ZH1007,IDH-WT glioblastoma,glioblastoma,necrotic,conservative_fixed,Conservative fixed,955,947,8,99.16230366492147
+GSM7596595,ZH1019,IDH-WT glioblastoma,glioblastoma,infiltrating,technical_floor,Technical floor,1726,1713,13,99.2468134414832
+GSM7596595,ZH1019,IDH-WT glioblastoma,glioblastoma,infiltrating,sample_adaptive_mad,Sample-adaptive MAD,1726,1676,50,97.10312862108923
+GSM7596595,ZH1019,IDH-WT glioblastoma,glioblastoma,infiltrating,balanced_fixed,Balanced fixed,1726,1626,100,94.20625724217845
+GSM7596595,ZH1019,IDH-WT glioblastoma,glioblastoma,infiltrating,conservative_fixed,Conservative fixed,1726,1338,388,77.52027809965237
+GSM7596596,ZH1019,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,technical_floor,Technical floor,1112,1111,1,99.91007194244604
+GSM7596596,ZH1019,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,sample_adaptive_mad,Sample-adaptive MAD,1112,1066,46,95.86330935251799
+GSM7596596,ZH1019,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,balanced_fixed,Balanced fixed,1112,1109,3,99.73021582733813
+GSM7596596,ZH1019,IDH-WT glioblastoma,glioblastoma,T1 contrast-enhancing,conservative_fixed,Conservative fixed,1112,1101,11,99.01079136690647
+GSM7596597,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,technical_floor,Technical floor,2486,2463,23,99.07481898632341
+GSM7596597,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,sample_adaptive_mad,Sample-adaptive MAD,2486,2362,124,95.01206757843926
+GSM7596597,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,balanced_fixed,Balanced fixed,2486,2387,99,96.01769911504425
+GSM7596597,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,conservative_fixed,Conservative fixed,2486,2234,252,89.86323411102173
+GSM7596598,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,technical_floor,Technical floor,2595,2576,19,99.26782273603082
+GSM7596598,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,sample_adaptive_mad,Sample-adaptive MAD,2595,2488,107,95.8766859344894
+GSM7596598,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,balanced_fixed,Balanced fixed,2595,2528,67,97.41811175337187
+GSM7596598,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,conservative_fixed,Conservative fixed,2595,2354,241,90.71290944123314
+GSM7596599,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,technical_floor,Technical floor,2343,2064,279,88.0921895006402
+GSM7596599,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,sample_adaptive_mad,Sample-adaptive MAD,2343,1977,366,84.37900128040972
+GSM7596599,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,balanced_fixed,Balanced fixed,2343,2050,293,87.49466495945369
+GSM7596599,ZH881,IDH-WT glioblastoma,glioblastoma,bulk,conservative_fixed,Conservative fixed,2343,2001,342,85.4033290653009
+GSM7596600,BWH23,IDH-mutant glioma,oligodendroglioma,not specified,technical_floor,Technical floor,965,965,0,100.0
+GSM7596600,BWH23,IDH-mutant glioma,oligodendroglioma,not specified,sample_adaptive_mad,Sample-adaptive MAD,965,894,71,92.64248704663213
+GSM7596600,BWH23,IDH-mutant glioma,oligodendroglioma,not specified,balanced_fixed,Balanced fixed,965,958,7,99.27461139896373
+GSM7596600,BWH23,IDH-mutant glioma,oligodendroglioma,not specified,conservative_fixed,Conservative fixed,965,919,46,95.23316062176166
+GSM7596601,BWH24,IDH-mutant glioma,astrocytoma,not specified,technical_floor,Technical floor,3105,3032,73,97.64895330112721
+GSM7596601,BWH24,IDH-mutant glioma,astrocytoma,not specified,sample_adaptive_mad,Sample-adaptive MAD,3105,2991,114,96.32850241545894
+GSM7596601,BWH24,IDH-mutant glioma,astrocytoma,not specified,balanced_fixed,Balanced fixed,3105,2860,245,92.10950080515298
+GSM7596601,BWH24,IDH-mutant glioma,astrocytoma,not specified,conservative_fixed,Conservative fixed,3105,2354,751,75.81320450885669
+GSM7596602,BWH25,IDH-mutant glioma,astrocytoma,not specified,technical_floor,Technical floor,2607,2216,391,85.00191791331032
+GSM7596602,BWH25,IDH-mutant glioma,astrocytoma,not specified,sample_adaptive_mad,Sample-adaptive MAD,2607,2443,164,93.70924434215573
+GSM7596602,BWH25,IDH-mutant glioma,astrocytoma,not specified,balanced_fixed,Balanced fixed,2607,1902,705,72.95742232451093
+GSM7596602,BWH25,IDH-mutant glioma,astrocytoma,not specified,conservative_fixed,Conservative fixed,2607,1455,1152,55.81127733026467
+GSM7596603,BWH28,IDH-mutant glioma,astrocytoma,not specified,technical_floor,Technical floor,2637,2204,433,83.57982555934774
+GSM7596603,BWH28,IDH-mutant glioma,astrocytoma,not specified,sample_adaptive_mad,Sample-adaptive MAD,2637,2212,425,83.8832006067501
+GSM7596603,BWH28,IDH-mutant glioma,astrocytoma,not specified,balanced_fixed,Balanced fixed,2637,1792,845,67.95601061812665
+GSM7596603,BWH28,IDH-mutant glioma,astrocytoma,not specified,conservative_fixed,Conservative fixed,2637,1049,1588,39.780053090633295
+GSM7596604,BWH35,IDH-mutant glioma,oligodendroglioma,not specified,technical_floor,Technical floor,1300,1276,24,98.15384615384616
+GSM7596604,BWH35,IDH-mutant glioma,oligodendroglioma,not specified,sample_adaptive_mad,Sample-adaptive MAD,1300,1212,88,93.23076923076923
+GSM7596604,BWH35,IDH-mutant glioma,oligodendroglioma,not specified,balanced_fixed,Balanced fixed,1300,1169,131,89.92307692307692
+GSM7596604,BWH35,IDH-mutant glioma,oligodendroglioma,not specified,conservative_fixed,Conservative fixed,1300,531,769,40.84615384615385
+GSM7596605,MGH259,IDH-mutant glioma,oligodendroglioma,not specified,technical_floor,Technical floor,3464,3157,307,91.13741339491916
+GSM7596605,MGH259,IDH-mutant glioma,oligodendroglioma,not specified,sample_adaptive_mad,Sample-adaptive MAD,3464,3235,229,93.3891454965358
+GSM7596605,MGH259,IDH-mutant glioma,oligodendroglioma,not specified,balanced_fixed,Balanced fixed,3464,2765,699,79.82101616628175
+GSM7596605,MGH259,IDH-mutant glioma,oligodendroglioma,not specified,conservative_fixed,Conservative fixed,3464,1515,1949,43.735565819861435

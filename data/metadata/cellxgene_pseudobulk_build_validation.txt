@@ -1,0 +1,47 @@
+CELLxGENE PSEUDOBULK COUNT BUILD VALIDATION
+===========================================
+
+Source dataset ID: 1a38e762-2465-418f-b81c-6a4bce261c34
+Source H5AD: /home/josue/projects/brain_spatial_capstone/data/raw/cellxgene/1a38e762-2465-418f-b81c-6a4bce261c34.h5ad
+Source expression matrix: adata.raw.X
+Source cells: 709,372
+Source genes: 17,631
+
+LOCKED FILTERS
+Eligible assays: ["10x 3' v2", "10x 3' v3"]
+Eligible region: Cortical region
+Primary author-annotation eligibility required: Yes
+Valid donor identifier required: Yes
+
+AGGREGATION
+Chunk size: 5,000
+Included cells processed: 676,416
+Donors: 102
+Analysis cell types: 29
+Pseudobulk samples: 2,220
+Genes: 17,631
+
+COUNT VALIDATION
+Input raw-count total: 3,035,687,071
+Aggregated raw-count total: 3,035,687,071
+Counts conserved: True
+Output matrix dtype: int64
+Minimum pseudobulk library size: 366
+Median pseudobulk library size: 195,654
+Maximum pseudobulk library size: 95,253,508
+Minimum detected genes: 332
+Median detected genes: 10,798
+Maximum detected genes: 15,934
+
+ANALYSIS-TIER PSEUDOBULK ROWS
+Tier 1: Primary cell-type analysis: 1,710
+Tier 2: Broad-label sensitivity analysis: 277
+Tier 3: Exploratory temporal analysis: 132
+Tier 4: Descriptive developmental population: 101
+
+OUTPUT
+H5AD path: /home/josue/projects/brain_spatial_capstone/data/processed/cellxgene_fine_pseudobulk_raw_counts.h5ad
+H5AD shape: (2220, 17631)
+H5AD size in bytes: 61,226,007
+H5AD SHA-256: 0cf67b42acb56f8227fb48a1a9cb521bcb12a86ea24ffd6a5e92fbb688361f0b
+Metadata table: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_fine_pseudobulk_sample_metadata.csv

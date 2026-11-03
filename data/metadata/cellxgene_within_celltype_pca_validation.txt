@@ -1,0 +1,39 @@
+CELLxGENE WITHIN-CELL-TYPE PCA VALIDATION
+=========================================
+
+INPUT AND ANALYSIS SCOPE
+Formal-analysis pseudobulk samples: 1,398
+Included tiers: Tier 1, Tier 2, and Tier 3
+Minimum pseudobulk size: 20 cells
+Cell types processed: 26
+Cell types skipped: 0
+
+NORMALIZATION AND PCA
+Normalization: log2(counts per million + 1)
+Maximum variable genes per cell type: 1,000
+Maximum principal components per cell type: 5
+PCA scores were centered by developmental-group median when at least three samples were available.
+
+CANDIDATE-REVIEW RULES
+PCA-distance threshold: median plus 5 robust scales
+Technical threshold: absolute robust z-score above 5
+Candidate flags are screening flags only.
+No samples were automatically excluded.
+
+CANDIDATE-REVIEW RESULTS
+Samples flagged by PCA distance: 31
+Samples flagged by technical metrics: 10
+Unique samples flagged for review: 37
+
+INTERPRETATION
+Candidate samples require biological and technical review before any exclusion decision.
+Developmental position alone is not considered evidence of poor sample quality.
+The raw pseudobulk count H5AD was not modified.
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_within_celltype_pca_scores.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_within_celltype_pca_summary.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_within_celltype_pca_candidate_review.csv
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_within_celltype_pca_overview.png
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_within_celltype_pca_overview.pdf
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_within_celltype_pca_diagnostics.pdf

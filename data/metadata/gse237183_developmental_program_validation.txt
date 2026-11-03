@@ -1,0 +1,68 @@
+GSE237183 DEVELOPMENTAL PROGRAM MAPPING VALIDATION
+==================================================
+
+Samples represented: 19
+Patients represented: 11
+IDH-WT glioblastoma patients: 5
+IDH-mutant glioma patients: 6
+Spots scored: 36,808
+Genes available: 21,942
+Programs supplied: 13
+Programs scored: 13
+Median program gene coverage: 100.0%
+Minimum matched genes required: 3
+
+Within-sample spatial neighbors requested: 6
+Within-sample spatial permutations per program: 499
+Programs with positive spatial Moran's I at FDR < 0.05: 13
+Highest pooled within-sample Moran's I program: Neonatal and infancy-enriched (vs Early childhood): Cytoplasmic Translation
+Highest pooled within-sample Moran's I: 0.591
+
+Patient-level disease comparison:
+- Exact patient-label assignments evaluated per program: 462
+- Programs associated with disease group at FDR < 0.05: 0
+- Lowest-FDR program: Prenatal-enriched (vs Adult): Taxis
+- IDH-WT minus IDH-mutant mean difference: 0.341
+- Exact permutation FDR: 0.0915
+
+Validation checks passed:
+- The 13 nonredundant CELLxGENE developmental programs were present.
+- Program genes were matched against the 21,942 filtered glioma genes.
+- Scores used uncorrected log-normalized expression and equal gene weighting.
+- Harmony coordinates were not used to calculate program scores or disease tests.
+- Spatial neighbor edges were restricted to individual tissue sections.
+- Sample means were removed before pooled spatial autocorrelation testing.
+- Spatial permutations shuffled scores only within tissue sections.
+- Patient scores equally averaged sample means, preventing large sections from dominating.
+- Disease testing used all exact patient-label assignments preserving group sizes.
+- Disease and spatial p-values received separate BH correction.
+- Within-sample program-score/QC correlations were quantified.
+- The complete spot, sample, patient, spatial and disease tables were saved.
+- Spatial atlas selections were recorded in a separate audit table.
+- The scored AnnData object was reopened and structurally verified.
+
+Interpretive scope:
+- Scores represent relative developmental-program activity within the glioma dataset.
+- They do not establish that glioma spots are fetal cells or have identical fetal expression states.
+- Programs may share genes and should not be interpreted as independent mechanisms.
+- The patient sample size is limited to five IDH-WT and six IDH-mutant patients.
+- Results are associative and require independent biological validation.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+
+Scored AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE237183/gse237183_developmental_program_scores.h5ad
+Gene coverage table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_gene_coverage.csv
+Spot-level score table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_spot_scores.csv
+Sample-mean table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_sample_means.csv
+Patient-mean table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_patient_means.csv
+Spatial-statistics table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_spatial_statistics.csv
+Per-sample spatial table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_sample_spatial_statistics.csv
+Patient-group table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_patient_group_statistics.csv
+Spatial-map selection table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_spatial_map_selection.csv
+Patient comparison figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_program_patient_comparison.png
+Spatial summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_program_spatial_summary.png
+Spatial atlas figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_program_spatial_atlas.png

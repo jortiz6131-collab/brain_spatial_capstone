@@ -1,0 +1,22 @@
+developmental_group,analysis_tier,base_formal_samples,core_analysis_samples,full_retention_sensitivity_samples,strict_qc_sensitivity_samples,donor_1547_excluded_samples,core_analysis_unique_donors
+Prenatal,Tier 1: Primary cell-type analysis,201,201,201,198,0,38
+Prenatal,Tier 2: Broad-label sensitivity analysis,87,87,87,84,0,39
+Prenatal,Tier 3: Exploratory temporal analysis,39,39,39,37,0,39
+Neonatal and infancy,Tier 1: Primary cell-type analysis,164,164,164,163,0,11
+Neonatal and infancy,Tier 2: Broad-label sensitivity analysis,24,24,24,24,0,11
+Neonatal and infancy,Tier 3: Exploratory temporal analysis,5,5,5,4,0,5
+Early childhood,Tier 1: Primary cell-type analysis,274,265,274,260,9,17
+Early childhood,Tier 2: Broad-label sensitivity analysis,25,24,25,24,1,17
+Early childhood,Tier 3: Exploratory temporal analysis,10,10,10,10,0,10
+Middle childhood,Tier 1: Primary cell-type analysis,126,126,126,123,0,8
+Middle childhood,Tier 2: Broad-label sensitivity analysis,11,11,11,10,0,8
+Middle childhood,Tier 3: Exploratory temporal analysis,4,4,4,3,0,4
+Adolescence,Tier 1: Primary cell-type analysis,197,197,197,195,0,13
+Adolescence,Tier 2: Broad-label sensitivity analysis,21,21,21,20,0,13
+Adolescence,Tier 3: Exploratory temporal analysis,4,4,4,4,0,4
+Young adulthood,Tier 1: Primary cell-type analysis,94,94,94,92,0,6
+Young adulthood,Tier 2: Broad-label sensitivity analysis,6,6,6,6,0,6
+Young adulthood,Tier 3: Exploratory temporal analysis,4,4,4,3,0,4
+Adult,Tier 1: Primary cell-type analysis,92,92,92,88,0,7
+Adult,Tier 2: Broad-label sensitivity analysis,7,7,7,7,0,7
+Adult,Tier 3: Exploratory temporal analysis,3,3,3,2,0,3

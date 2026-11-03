@@ -1,0 +1,61 @@
+GSE237183 DOWNLOAD AND INVENTORY VALIDATION
+===========================================
+
+GEO series: GSE237183
+Source URL: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE237nnn/GSE237183/suppl/GSE237183_RAW.tar
+GEO samples expected: 19
+GEO samples represented: 19
+Extracted files inventoried: 190
+Files without a GSM accession in the filename: 0
+Archive size: 500.88 MiB
+Total extracted size: 500.73 MiB
+Archive MD5: 1149c0b04ab3a6003e530835595d02b5
+
+Study groups:
+- IDH-mutant glioma: 6
+- IDH-WT glioblastoma: 13
+
+Extracted file types:
+- csv.gz: 38
+- jpg.gz: 38
+- tsv.gz: 38
+- h5: 19
+- json.gz: 19
+- mtx.gz: 19
+- png.gz: 19
+
+Files per GEO sample:
+- GSM7596587: 10
+- GSM7596588: 10
+- GSM7596589: 10
+- GSM7596590: 10
+- GSM7596591: 10
+- GSM7596592: 10
+- GSM7596593: 10
+- GSM7596594: 10
+- GSM7596595: 10
+- GSM7596596: 10
+- GSM7596597: 10
+- GSM7596598: 10
+- GSM7596599: 10
+- GSM7596600: 10
+- GSM7596601: 10
+- GSM7596602: 10
+- GSM7596603: 10
+- GSM7596604: 10
+- GSM7596605: 10
+
+Validation checks passed:
+- The downloaded GEO archive exceeded the minimum expected size.
+- The archive received an MD5 checksum and was retained unchanged.
+- Archive member paths were screened before extraction.
+- All extracted files were nonempty and received MD5 checksums.
+- All 19 expected GEO sample accessions were represented.
+- The sample design contained 13 IDH-WT glioblastoma and 6 IDH-mutant glioma samples.
+- Patient and surgical-region metadata were recorded separately from sample accessions.
+- No biological filtering, normalization, or sample exclusion was performed.
+
+Unchanged GEO archive: /home/josue/projects/brain_spatial_capstone/data/raw/GSE237183/archive/GSE237183_RAW.tar
+Extracted GEO files: /home/josue/projects/brain_spatial_capstone/data/raw/GSE237183/files
+Sample design: /home/josue/projects/brain_spatial_capstone/data/metadata/gse237183_sample_design.csv
+Download manifest: /home/josue/projects/brain_spatial_capstone/data/metadata/gse237183_download_manifest.csv

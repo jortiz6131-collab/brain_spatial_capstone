@@ -1,0 +1,59 @@
+GSE220442 ALZHEIMER VISIUM PREPARATION VALIDATION
+====================================================
+
+Samples represented: 6
+Alzheimer disease samples: 3
+Control samples: 3
+Combined filtered spots: 25,293
+Genes retained: 36,601
+Author metadata rows: 25,293
+All matrix spots matched to author metadata: True
+All matrix spots matched to spatial coordinates: True
+Raw counts preserved in AnnData X: True
+
+Per-sample dimensions:
+- 2_3 (AD, Mid-AD): 4,348 spots x 36,601 genes
+- 2_8 (AD, Mid-AD): 3,445 spots x 36,601 genes
+- T4857 (AD, Mid-AD): 4,832 spots x 36,601 genes
+- 18_64 (control, control): 4,225 spots x 36,601 genes
+- 1_1 (control, control): 3,742 spots x 36,601 genes
+- 2_5 (control, control): 4,701 spots x 36,601 genes
+
+Author cortical-layer labels:
+- Layer 1: 2,215 spots
+- Layer 2: 2,761 spots
+- Layer 3: 6,394 spots
+- Layer 4: 2,176 spots
+- Layer 5: 3,473 spots
+- Layer 6: 3,191 spots
+- Noise: 245 spots
+- White Matter: 4,838 spots
+
+Validation checks passed:
+- All six expected donor folders and the author metadata file were present.
+- The study design contained exactly three AD and three control donors.
+- Every filtered matrix barcode matched one author-metadata row within its donor.
+- Every filtered matrix barcode matched one spatial-coordinate row.
+- Raw count matrices were finite, nonnegative, and integer-valued.
+- Full-resolution coordinates, scale factors, and low-resolution tissue images were retained.
+- Initial count, gene, and mitochondrial QC metrics were calculated without filtering.
+- Per-sample and combined AnnData objects were saved and reopened successfully.
+- No spots or genes were removed during preparation.
+
+Interpretive scope:
+- These objects contain filtered Space Ranger spots but have not undergone project-specific QC filtering.
+- Author cortical-layer and Seurat-cluster labels are retained as annotations, not re-inferred labels.
+- Disease comparisons must use the six donors as biological replicates rather than treating spots as independent samples.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+
+Combined raw AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_raw_combined.h5ad
+Per-sample AnnData directory: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples
+Sample inventory: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_sample_inventory.csv
+Spot metadata audit: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_spot_metadata_audit.csv
+Spatial atlas: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_raw_spatial_atlas.png
+QC summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_preparation_qc_summary.png

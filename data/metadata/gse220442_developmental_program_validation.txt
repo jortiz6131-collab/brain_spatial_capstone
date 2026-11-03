@@ -1,0 +1,78 @@
+GSE220442 DEVELOPMENTAL-PROGRAM SCORING VALIDATION
+==================================================
+
+Input AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_dimensionality.h5ad
+Program source: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_report_pathways_annotated.csv
+Output scored AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_developmental_program_scores.h5ad
+
+Spots scored: 23,787
+Genes available: 36,601
+Samples represented: 6
+AD donors: 3
+Control donors: 3
+Programs supplied: 13
+Programs scored: 13
+Median gene coverage: 100.0%
+Minimum gene coverage: 100.0%
+Minimum matched genes required: 3
+
+Scoring method:
+- Program genes were matched case-insensitively to the normalized Alzheimer expression matrix.
+- Each matched gene was standardized across retained spots.
+- Program scores are the equal-weight mean of variable matched-gene z-scores.
+- Harmony coordinates were not used to calculate program scores.
+- Harmony coordinates were not used for disease testing.
+
+Disease-comparison design:
+- Individual donors are the biological replicates.
+- Spot-level scores were first averaged within donor and cortical layer.
+- Layer 1-6 and White Matter means were equally averaged within each donor.
+- Equal layer weighting prevents large anatomical regions from dominating donor means.
+- All 20 possible 3-versus-3 donor-label assignments were evaluated.
+- The minimum attainable two-sided exact p-value is 0.05.
+- Overall and layer-specific p-values received separate BH correction.
+
+Overall programs at exact-permutation FDR < 0.05: 0/13
+Layer-specific comparisons at FDR < 0.05: 0/91
+Largest absolute donor-level effect: Spinal Cord Development (AD-control = 0.121, Hedges g = 1.348, exact p = 0.200)
+Lowest exact p-value: Crd Mediated Mrna Stabilization (p = 0.100, FDR = 0.975)
+
+Validation checks passed:
+- The Script 44 AnnData object and developmental-program table were present.
+- Exactly 13 nonredundant developmental programs were supplied.
+- All six donors and both disease groups were represented.
+- Every program met the minimum matched-gene requirement.
+- Constant-expression genes were excluded before scoring.
+- All program scores were finite.
+- Spot-, donor-, donor-layer-, and equal-layer patient tables were saved.
+- Disease testing used donors rather than spots as independent replicates.
+- All exact 3-versus-3 patient-label assignments were evaluated.
+- Overall and layer-specific p-values received BH correction.
+- The normalized expression matrix and existing embeddings were not overwritten.
+
+Interpretive scope:
+- Scores represent relative developmental-program activity within GSE220442.
+- Scores do not establish fetal cell identity in adult Alzheimer tissue.
+- Similar programs may share genes and should not be treated as independent mechanisms.
+- The six-donor design provides limited inferential resolution.
+- Exact p-values cannot be smaller than 0.05 with three AD and three controls.
+- Effect sizes, consistency across layers, and spatial organization are emphasized.
+- Results require independent biological and dataset-level validation.
+
+Python version: 3.11.17
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+matplotlib version: 3.11.2
+
+Scored AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_developmental_program_scores.h5ad
+Gene coverage table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_gene_coverage.csv
+Spot-score table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_spot_scores.csv
+Sample-mean table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_sample_means.csv
+Sample-layer table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_sample_layer_means.csv
+Equal-layer patient table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_equal_layer_patient_means.csv
+Patient statistics table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_patient_statistics.csv
+Layer statistics table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_layer_statistics.csv
+Disease summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_developmental_program_disease_summary.png
+Spatial atlas figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_developmental_program_spatial_atlas.png

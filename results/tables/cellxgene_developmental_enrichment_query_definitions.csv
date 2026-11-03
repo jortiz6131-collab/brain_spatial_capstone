@@ -1,0 +1,10 @@
+contrast_id,query_id,query_order,contrast_order,contrast_type,contrast_label,reference_stage,comparison_stage,direction_class,direction_display,query_size,best_evidence_scope,minimum_direction_consistency,median_direction_consistency,universe_size,eligible_for_enrichment,skip_reason
+neonatal_vs_prenatal,neonatal_vs_prenatal__higher,11,1,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,33,primary,0.8,1,12332,TRUE,""
+neonatal_vs_prenatal,neonatal_vs_prenatal__lower,12,1,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,29,primary,1,1,12332,TRUE,""
+early_childhood_vs_neonatal,early_childhood_vs_neonatal__higher,21,2,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,5,primary,0.8,1,13329,TRUE,""
+early_childhood_vs_neonatal,early_childhood_vs_neonatal__lower,22,2,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,85,primary,1,1,13329,TRUE,""
+middle_childhood_vs_early_childhood,middle_childhood_vs_early_childhood__higher,31,3,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,higher,Higher in Middle childhood,2,primary,1,1,13959,FALSE,fewer than 5 query genes
+adult_vs_prenatal,adult_vs_prenatal__higher,71,7,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,78,primary,0.8,1,12112,TRUE,""
+adult_vs_prenatal,adult_vs_prenatal__lower,72,7,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,88,primary,0.8,1,12112,TRUE,""
+adult_vs_neonatal,adult_vs_neonatal__higher,81,8,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,59,primary,0.833333333333333,1,13235,TRUE,""
+adult_vs_neonatal,adult_vs_neonatal__lower,82,8,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,68,primary,0.833333333333333,1,13235,TRUE,""

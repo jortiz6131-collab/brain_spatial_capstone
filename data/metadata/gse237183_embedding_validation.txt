@@ -1,0 +1,69 @@
+GSE237183 JOINT EMBEDDING AND HARMONY VALIDATION
+================================================
+
+Input samples: 19
+Input patients: 11
+Input spots: 36,808
+Input genes: 21,942
+Batch-aware highly variable genes: 3,000
+PCA components calculated: 50
+PCs used for neighbors and assessment: 30
+Neighbors per spot: 15
+Harmony batch variable: gsm
+Harmony RMS coordinate change: 1.524468
+PC1 variance explained: 3.04%
+PC2 variance explained: 1.80%
+First 10 PCs cumulative variance: 9.48%
+
+Uncorrected PCA assessment:
+- Sample silhouette: 0.1889
+- Patient silhouette: 0.1274
+- Disease-group silhouette: 0.0969
+- Mean same-sample neighbor fraction: 0.9354
+- Mean same-patient neighbor fraction: 0.9930
+- Mean same-disease neighbor fraction: 0.9981
+- Maximum absolute PC/QC Spearman correlation: 0.7560
+
+Harmony PCA assessment:
+- Sample silhouette: -0.1126
+- Patient silhouette: -0.1064
+- Disease-group silhouette: 0.0539
+- Mean same-sample neighbor fraction: 0.3995
+- Mean same-patient neighbor fraction: 0.5082
+- Mean same-disease neighbor fraction: 0.8020
+- Maximum absolute PC/QC Spearman correlation: 0.7298
+
+Validation checks passed:
+- All 19 normalized sample objects were present and readable.
+- Gene identifiers, symbols, and ordering agreed across all samples.
+- Exactly 36,808 retained spots and 21,942 filtered genes were combined.
+- Raw counts remained finite, nonnegative, integer-valued, and preserved.
+- Normalized log1p expression remained finite and nonnegative.
+- Exactly 3,000 HVGs were selected with sample-aware ranking.
+- PCA used only the scaled highly variable genes.
+- Harmony was called directly and returned one corrected row per spot.
+- Both uncorrected and corrected neighbor graphs and UMAPs were retained.
+- Sample, patient, disease-group, and QC associations were quantified.
+- Disease group and patient identity were not Harmony correction covariates.
+- Spatial coordinates and per-sample image metadata were retained.
+- The saved integrated object was reopened and structurally verified.
+
+Interpretive scope:
+- Harmony-corrected coordinates are intended for exploratory visualization and neighbor analyses.
+- Patient-aware downstream inference must not treat individual spots as independent biological replicates.
+- Corrected and uncorrected results should be compared before biological interpretation.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+HarmonyPy version: 2.1.0
+pandas version: 2.3.3
+NumPy version: 2.4.6
+
+Integrated AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE237183/gse237183_integrated_embedding.h5ad
+HVG table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_hvg_selection.csv
+PCA variance table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_pca_variance.csv
+PC association table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_embedding_pc_associations.csv
+Embedding summary table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_embedding_assessment_summary.csv
+Sample neighbor table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_sample_neighbor_mixing.csv
+Summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_embedding_harmonization_summary.png

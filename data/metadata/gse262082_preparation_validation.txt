@@ -1,0 +1,38 @@
+GSE262082 VISIUM PREPARATION VALIDATION
+===========================================
+
+GEO series: GSE262082
+GEO sample: GSM8157269
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+
+Raw files verified by MD5: 5
+Expression-matrix barcodes: 1,162
+Coordinate-file barcodes: 4,992
+Matched barcodes retained: 1,162
+Matrix barcodes without coordinates: 0
+Coordinate barcodes without matrix: 3,830
+Spots marked in tissue: 1,162
+Genes represented: 58,735
+
+Median total counts per spot: 16,584.5
+Median detected genes per spot: 4,144.5
+Median mitochondrial percentage: 3.93
+
+Validation checks passed:
+- All five compressed raw files matched their recorded MD5 checksums.
+- Raw GEO files remained unchanged.
+- Analysis copies were decompressed into data/processed.
+- The 10x HDF5 expression matrix contained spots and genes.
+- Expression barcodes matched spatial coordinates.
+- Full-resolution spatial coordinates were stored in obsm['spatial'].
+- High- and low-resolution tissue images were stored in uns['spatial'].
+- Descriptive spot-level QC metrics were calculated.
+- No biological filtering or normalization was performed.
+- The saved AnnData dimensions matched the in-memory object.
+
+Analysis-ready AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_raw.h5ad
+Spot QC table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_spot_qc.csv
+Gene metadata table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_gene_metadata.csv
+QC summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_spot_qc_summary.png
+Spatial QC figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_spatial_total_counts.png

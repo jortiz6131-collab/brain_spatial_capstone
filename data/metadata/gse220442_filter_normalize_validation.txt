@@ -1,0 +1,74 @@
+GSE220442 COMPARTMENT-AWARE QC AND NORMALIZATION VALIDATION
+============================================================
+
+Input raw AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_raw_combined.h5ad
+Output normalized AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_qc_normalized.h5ad
+
+Spots before QC: 25,293
+Spots after QC: 23,787 (94.0%)
+Spots removed: 1,506
+Genes retained without expression subsetting: 36,601
+Genes detected in at least 10 retained spots: 22,808
+Genes detected in at least 1% of retained spots: 15,707
+Highly variable genes marked: 3,000
+Normalization target: 10,000 counts per spot
+HVG method: seurat log-normalized with donor batch key
+
+Approved QC policy:
+- Thresholds were calculated separately within each donor and anatomical QC compartment.
+- Robust thresholds used median +/- 3.5 normalized MAD.
+- White Matter absolute safeguards: at least 300 counts and 200 detected genes.
+- Other-tissue absolute safeguards: at least 500 counts and 300 detected genes.
+- Mitochondrial thresholds were donor/compartment adaptive with an absolute maximum of 55%.
+- High-count spots were retained because genuine Visium regions can contain high RNA quantities.
+
+Minimum donor retention: 86.6%
+Maximum donor retention: 98.1%
+Absolute disease-group retention difference: 4.9 percentage points
+
+Per-donor results:
+- 2_3 (AD): 4,218/4,348 retained (97.0%)
+- 2_8 (AD): 3,380/3,445 retained (98.1%)
+- T4857 (AD): 4,587/4,832 retained (94.9%)
+- 18_64 (control): 3,866/4,225 retained (91.5%)
+- 1_1 (control): 3,667/3,742 retained (98.0%)
+- 2_5 (control): 4,069/4,701 retained (86.6%)
+
+Validation checks passed:
+- The Script 41 raw combined AnnData object was present and reopened.
+- Raw count values were finite, nonnegative, and integer-valued.
+- All six donors and both disease groups were represented.
+- Every spot received donor- and compartment-specific thresholds.
+- Every donor retained spots after QC.
+- Donor retention remained above 70%.
+- AD/control retention differed by less than 10 percentage points.
+- White matter was evaluated separately from other tissue.
+- Raw counts for retained spots were preserved in the counts layer.
+- All genes were retained for later program-gene matching.
+- Expression was normalized to 10,000 counts per spot and log1p transformed.
+- Highly variable genes were marked without subsetting the matrix.
+- Normalized expression values were finite and nonnegative.
+- The Script 41 raw AnnData object was not overwritten.
+
+Interpretive scope:
+- Compartment-aware QC prevents naturally low-RNA white matter from being judged against gray-matter RNA distributions.
+- Spots below the absolute minimum safeguards remain too sparse for reliable developmental-program scoring.
+- Author cortical-layer labels remain annotations rather than independently re-inferred tissue identities.
+- The normalized matrix is suitable for dimension reduction, program scoring, and spatial analysis.
+- Disease inference must use donors as biological replicates rather than treating individual spots as independent samples.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+matplotlib version: 3.11.2
+
+Normalized AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_qc_normalized.h5ad
+Threshold table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_compartment_qc_thresholds.csv
+Spot audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_compartment_qc_spot_audit.csv
+Sample-retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_compartment_qc_sample_retention.csv
+Layer-retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_compartment_qc_layer_retention.csv
+Gene audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_normalized_gene_audit.csv
+Summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_compartment_qc_normalization_summary.png

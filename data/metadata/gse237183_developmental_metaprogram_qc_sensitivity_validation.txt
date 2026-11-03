@@ -1,0 +1,62 @@
+GSE237183 DEVELOPMENTAL/METAPROGRAM QC SENSITIVITY VALIDATION
+=============================================================
+
+Samples represented: 19
+Patients represented: 11
+Spots evaluated: 36,808
+Developmental programs evaluated: 13
+Published metaprograms evaluated: 14
+Program pairs evaluated: 182
+QC covariates: log1p total counts, log1p detected genes, and mitochondrial percentage
+QC adjustment: separate ordinary least-squares model within each tissue section for every score
+Association inference: within-section Spearman correlation, equal section averaging within patient, exact 2^11 patient sign flips
+
+Original associations at FDR < 0.05: 127/182
+QC-adjusted associations at FDR < 0.05: 61/182
+QC-adjusted associations with positive rho: 85/182
+Associations retaining their original direction: 85/182
+Median absolute rho change after QC adjustment: 0.148
+Median absolute adjusted-to-original rho ratio: 0.285
+Maximum score variance explained by within-section QC: 55.5%
+Maximum absolute residual score/QC Spearman correlation: 0.141
+Pairs sharing at least one score gene: 14/182
+Maximum directly shared genes in one pair: 3
+Shared-gene-count correlation with original rho: 0.346
+Shared-gene-count correlation with QC-adjusted rho: 0.415
+Strongest QC-adjusted association: Neonatal and infancy-enriched (vs Early childhood): Microtubule Polymerization or Depolymerization / NPC (rho = 0.247, FDR = 0.0066)
+Weakest QC-adjusted association: Neonatal and infancy-enriched (vs Early childhood): Cytoplasmic Translation / MES (rho = -0.180, FDR = 0.0130)
+
+Validation checks passed:
+- The scored AnnData object and all required Script 39 tables were present.
+- Exactly 36,808 spots, 19 sections, 11 patients, 13 developmental programs, and 14 metaprograms were represented.
+- Spot identifiers and sample, patient, and disease labels agreed after explicit alignment.
+- Program-score and QC values were finite.
+- Every score was adjusted separately within each tissue section.
+- Raw Script 39 patient-level associations were reproduced within numerical tolerance.
+- Section correlations were Fisher-transformed and equally averaged within patient.
+- QC-adjusted inference used all 2^11 patient-level sign assignments and BH correction across 182 pairs.
+- Direct score-gene overlap was quantified for every developmental/metaprogram pair.
+- Script 37 and Script 39 inputs and results were not overwritten.
+- Complete score-, sample-, patient-, pair-, and gene-overlap audit tables were saved.
+
+Interpretive scope:
+- Persistence after adjustment supports relationships beyond the three measured spot-level QC variables.
+- Attenuation or sign changes indicate QC sensitivity and do not by themselves establish biological absence.
+- Directly shared score genes can contribute mechanically to correlations; the overlap table identifies these pairs.
+- Both score families were derived from the same mixed-cell Visium spots, so associations are contextual rather than independent validation.
+- Patient-level inference remains limited to 11 patients and does not establish lineage, cell identity, or causality.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+matplotlib version: 3.11.2
+
+Score QC table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_score_qc_sensitivity.csv
+Sample association table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_qc_adjusted_sample_correlations.csv
+Patient association table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_qc_adjusted_patient_correlations.csv
+QC-adjusted association table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_qc_adjusted_associations.csv
+Gene-overlap table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_gene_overlap.csv
+Sensitivity figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_metaprogram_qc_sensitivity.png

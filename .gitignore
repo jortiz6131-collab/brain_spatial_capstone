@@ -2,21 +2,31 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Local environments and settings
 .venv/
 venv/
 .env
 .vscode/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
 
 # Operating-system files
 .DS_Store
 Thumbs.db
 
-# Large bioinformatics data files
+# Large project data directories
 data/raw/
 data/interim/
 data/processed/
+data/reference/
+
+# Large bioinformatics data formats
 *.h5ad
 *.h5
 *.loom
@@ -34,3 +44,26 @@ data/processed/
 *.zip
 *.tar
 *.tar.gz
+*.tgz
+
+# Large generated statistical objects
+results/models/
+
+# Large detailed result tables that can be regenerated
+results/tables/*_all_results.csv
+results/tables/*_all_results.csv.gz
+results/tables/*_pairwise_all_results.csv
+results/tables/*_pairwise_all_results.csv.gz
+results/tables/*_spot_scores.csv
+results/tables/*_spot_scores.csv.gz
+
+# Large PDF duplicates; corresponding PNG figures remain eligible
+results/figures/*.pdf
+
+# Temporary editor and command-line files
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+nohup.out

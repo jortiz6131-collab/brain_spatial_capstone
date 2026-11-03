@@ -1,0 +1,27 @@
+GSE262082 DOWNLOAD VALIDATION
+========================================
+
+GEO series: GSE262082
+GEO sample: GSM8157269
+Required processed files: 5
+Files present: 5
+Files passing minimum-size validation: 5
+Total downloaded size: 9.87 MB
+
+Downloaded files:
+- GSM8157269_filtered_feature_bc_matrix.h5.gz | 7.36 MB | MD5: 50ad2307701f71b623f544c4734e4857
+- GSM8157269_tissue_positions_list.csv.gz | 0.06 MB | MD5: be619c53f2a18ea7569049bfb59b5b5b
+- GSM8157269_scalefactors_json.json.gz | 0.00 MB | MD5: fb761767776a955e6d69d449b5b6e737
+- GSM8157269_tissue_hires_image.png.gz | 2.18 MB | MD5: 8acfff6a4b495c91934b33137dd4968e
+- GSM8157269_tissue_lowres_image.png.gz | 0.27 MB | MD5: c8e106c402eca41621b92eff736e6067
+
+Validation checks passed:
+- All required processed files were present.
+- All files exceeded their minimum expected size.
+- Every downloaded file received an MD5 checksum.
+- Raw sequencing files were not downloaded.
+- Redundant MTX, barcode and feature files were not downloaded.
+- Original compressed GEO files were retained unchanged.
+
+Download manifest: /home/josue/projects/brain_spatial_capstone/data/metadata/gse262082_download_manifest.csv
+Dataset README: /home/josue/projects/brain_spatial_capstone/data/raw/GSE262082/README.txt

@@ -1,0 +1,45 @@
+panel_id,panel_label,spatial_section,spot_count,mean_panel_score,median_panel_score,standard_deviation
+panel_radial_glia_and_neural_progenitors,Radial glia and neural progenitors,Spatial_section_3,324,0.19303529781532278,0.010687854267277648,0.7763704774205898
+panel_radial_glia_and_neural_progenitors,Radial glia and neural progenitors,Spatial_section_1,336,0.11583636887260129,-0.22135186774367308,0.9395890762437671
+panel_radial_glia_and_neural_progenitors,Radial glia and neural progenitors,Spatial_section_4,172,0.03181378600470887,-0.155387250468065,0.8178459898356808
+panel_radial_glia_and_neural_progenitors,Radial glia and neural progenitors,Spatial_section_2,316,-0.33840641653850817,-0.4480081996385591,0.44088323037940746
+panel_intermediate_progenitors,Intermediate progenitors,Spatial_section_3,324,0.20623948792937727,0.025295045500275014,0.6876559660302692
+panel_intermediate_progenitors,Intermediate progenitors,Spatial_section_1,336,0.14592701597587127,-0.07895156461993634,0.8032667219295746
+panel_intermediate_progenitors,Intermediate progenitors,Spatial_section_4,172,-0.0899162726266444,-0.2689271869989096,0.6229346013304337
+panel_intermediate_progenitors,Intermediate progenitors,Spatial_section_2,316,-0.31768187520641816,-0.3725528590936476,0.4428925368252038
+panel_cycling_progenitors,Cycling progenitors,Spatial_section_3,324,0.20317041643621134,0.06631699465091061,0.6694714346140824
+panel_cycling_progenitors,Cycling progenitors,Spatial_section_1,336,0.08672377894009614,-0.19957695213877247,0.777722018682087
+panel_cycling_progenitors,Cycling progenitors,Spatial_section_4,172,-0.023986867150944162,-0.27169641687321655,0.6690762284559577
+panel_cycling_progenitors,Cycling progenitors,Spatial_section_2,316,-0.2874704541115266,-0.4917633823474123,0.571872727089858
+panel_immature_and_migrating_neurons,Immature and migrating neurons,Spatial_section_3,324,-0.05167783591219308,0.023615614124791157,0.49654594509468636
+panel_immature_and_migrating_neurons,Immature and migrating neurons,Spatial_section_1,336,-0.020050267327038733,0.11836551299168584,0.5418496787784215
+panel_immature_and_migrating_neurons,Immature and migrating neurons,Spatial_section_4,172,-0.06537026996775873,0.048473291596135865,0.6168437864364125
+panel_immature_and_migrating_neurons,Immature and migrating neurons,Spatial_section_2,316,0.10988669332876588,0.14483812168474508,0.44155408400843227
+panel_excitatory_neurons,Excitatory neurons,Spatial_section_3,324,-0.06678825613048757,-0.07842176512330523,0.3428237236998843
+panel_excitatory_neurons,Excitatory neurons,Spatial_section_1,336,0.03555617763381736,0.06665597304122128,0.385034650622135
+panel_excitatory_neurons,Excitatory neurons,Spatial_section_4,172,-0.11836052137453155,-0.077590536920056,0.4291344249219069
+panel_excitatory_neurons,Excitatory neurons,Spatial_section_2,316,0.09509661068903413,0.0930067988444262,0.40446461068944495
+panel_inhibitory_interneurons,Inhibitory interneurons,Spatial_section_3,324,-0.0865335409167781,-0.2331602365959517,0.6400872337632101
+panel_inhibitory_interneurons,Inhibitory interneurons,Spatial_section_1,336,-0.17994039367903106,-0.20976379119699412,0.25219078542040374
+panel_inhibitory_interneurons,Inhibitory interneurons,Spatial_section_4,172,-0.18078929343204583,-0.26077273706589627,0.4221896194466867
+panel_inhibitory_interneurons,Inhibitory interneurons,Spatial_section_2,316,0.3784575886186785,-0.017852535147227327,0.9907576958626986
+panel_astroglial,Astroglial,Spatial_section_3,324,0.14293580731164984,0.06649074033003975,0.5090770101588943
+panel_astroglial,Astroglial,Spatial_section_1,336,0.06378371903271726,-0.07335356765231736,0.5143402775927116
+panel_astroglial,Astroglial,Spatial_section_4,172,-0.003778952755844535,-0.1593833080852486,0.54497780687766
+panel_astroglial,Astroglial,Spatial_section_2,316,-0.21231820028469084,-0.27550488108130233,0.41424879373013374
+panel_oligodendrocyte_lineage,Oligodendrocyte lineage,Spatial_section_3,324,-0.04527995753169267,-0.2550243469579959,0.31034770811077855
+panel_oligodendrocyte_lineage,Oligodendrocyte lineage,Spatial_section_1,336,-0.02079860510499319,-0.2550243469579959,0.3764924809361402
+panel_oligodendrocyte_lineage,Oligodendrocyte lineage,Spatial_section_4,172,-0.020234032468513585,-0.2550243469579959,0.4143912156809005
+panel_oligodendrocyte_lineage,Oligodendrocyte lineage,Spatial_section_2,316,0.07955471879788124,-0.2550243469579959,0.4856410054011487
+panel_microglia,Microglia,Spatial_section_3,324,-0.06028639508814654,-0.2286907322991435,0.45121952195708626
+panel_microglia,Microglia,Spatial_section_1,336,-0.07747462414610283,-0.23575079551206307,0.4155277730345437
+panel_microglia,Microglia,Spatial_section_4,172,-0.09502232624489793,-0.32290808124397474,0.4218369801618818
+panel_microglia,Microglia,Spatial_section_2,316,0.19591172732839385,-0.14131136480005652,0.9406499563277005
+panel_endothelial,Endothelial,Spatial_section_3,324,0.002446611899915393,-0.14419404292136345,0.4868950915634278
+panel_endothelial,Endothelial,Spatial_section_1,336,-0.043340882581782404,-0.17783592532967984,0.4731808087963568
+panel_endothelial,Endothelial,Spatial_section_4,172,-0.12107212928225572,-0.27560237431649887,0.5474767478765443
+panel_endothelial,Endothelial,Spatial_section_2,316,0.10947544471029844,-0.08567108642190306,0.7204440136275579
+panel_pericyte_and_mural,Pericyte and mural,Spatial_section_3,324,0.027231909745211443,-0.0674390132587063,0.485934813206208
+panel_pericyte_and_mural,Pericyte and mural,Spatial_section_1,336,0.006064278277140315,-0.12938854473123218,0.46468874382520725
+panel_pericyte_and_mural,Pericyte and mural,Spatial_section_4,172,-0.05233560292266544,-0.19954059017351394,0.5589368535426671
+panel_pericyte_and_mural,Pericyte and mural,Spatial_section_2,316,-0.005882951126168368,-0.15235219684177903,0.5636800311599117

@@ -1,0 +1,67 @@
+GSE237183 PUBLISHED GLIOMA METAPROGRAM COMPARISON VALIDATION
+=============================================================
+
+Samples represented: 19
+Patients represented: 11
+Spots scored: 36,808
+Genes available: 21,942
+Developmental programs compared: 13
+Published glioma metaprograms scored: 14
+Published program-gene entries supplied: 683
+Unique published program genes supplied: 574
+Minimum metaprogram gene coverage: 100.0%
+Published gene-table SHA256: 1d60e4ac772aec0402ff56b805087179cead0dd5e23b6012778bd0869d5226ad
+
+Scoring and inference:
+- Published metaprogram scores are mean spot-wise z scores of matched log-normalized genes.
+- The same score construction was used for the developmental programs in Script 37.
+- Spatial graphs used six nearest neighbors within each tissue section.
+- Spatial tests used 499 within-section permutations per metaprogram.
+- Disease comparisons used equally weighted patient means and all 462 label assignments.
+- Developmental/state associations were computed separately within each tissue section.
+- Section-level Spearman correlations were Fisher-transformed and equally averaged within patient.
+- Association inference used all 2^11 patient-level sign assignments.
+
+Spatially organized metaprograms at FDR < 0.05: 14/14
+Disease-associated metaprograms at FDR < 0.05: 2/14
+Developmental/state associations at FDR < 0.05: 127/182
+Top spatial metaprogram: MES.Hyp
+Top pooled within-section Moran's I: 0.771
+Strongest positive association: Neonatal and infancy-enriched (vs Early childhood): Microtubule Polymerization or Depolymerization / NPC (rho = 0.388)
+Strongest negative association: Neonatal and infancy-enriched (vs Early childhood): Cytoplasmic Translation / chromatin.reg (rho = 0.002)
+
+Validation checks passed:
+- The Script 37 scored AnnData object and developmental coverage table were present.
+- All 19 samples, 11 patients, 13 developmental programs, and 14 metaprograms were represented.
+- Published genes were loaded from the authors' cleaned GSE237183 metaprogram object.
+- Every published metaprogram met the minimum matched-gene requirement.
+- Program scores, QC variables, and spatial coordinates were finite.
+- Spatial neighbor graphs and permutations remained within tissue sections.
+- Patient means equally weighted tissue-section means.
+- Association tests used patient-level summaries rather than spots as replicates.
+- All disease, spatial, and association p-values received separate BH correction.
+- The Script 37 input object and source gene tables were not overwritten.
+
+Interpretive scope:
+- Published metaprograms were derived from GSE237183 and provide biological context, not independent validation.
+- Scores represent relative signature activity in mixed-cell Visium spots, not cell assignments.
+- Developmental/state correlations are associative and do not establish lineage or causality.
+- Patient-group inference is limited to five IDH-WT and six IDH-mutant patients.
+- Shared genes can contribute to correlations between program scores.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+scikit-learn version: 1.9.1
+matplotlib version: 3.11.2
+
+Metaprogram coverage table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_published_metaprogram_gene_coverage.csv
+Metaprogram spot-score table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_published_metaprogram_spot_scores.csv
+Patient-group statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_published_metaprogram_patient_group_statistics.csv
+Spatial statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_published_metaprogram_spatial_statistics.csv
+Association summary: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_metaprogram_associations.csv
+Metaprogram summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_published_metaprogram_summary.png
+Association heatmap: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_metaprogram_association_heatmap.png

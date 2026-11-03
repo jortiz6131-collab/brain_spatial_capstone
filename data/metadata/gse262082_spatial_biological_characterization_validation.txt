@@ -1,0 +1,43 @@
+GSE262082 SPATIAL BIOLOGICAL CHARACTERIZATION VALIDATION
+========================================================
+
+Input spots: 1,148
+Input genes: 18,795
+Marker panels defined: 11
+Marker panels scored: 11
+Marker panels spatially autocorrelated at FDR < 0.05: 11
+Developmental programs adjusted: 13
+Programs retaining positive adjusted spatial signal at FDR < 0.05: 13
+Unique developmental-program genes tested: 73
+Individual genes with positive spatial autocorrelation at FDR < 0.05: 71
+Priority non-ribosomal genes mapped: 12
+
+Highest marker-panel Moran's I: Inhibitory interneurons (0.818)
+Highest adjusted program Moran's I: Prenatal-enriched (vs Adult): Negative Regulation of Neuron Projection Development (0.469)
+
+Interpretation boundary:
+- Marker panels describe broad cellular programs in mixed-cell Visium spots.
+- Marker-panel scores are not definitive cell-type or anatomical assignments.
+- Computational sections are physical tissue regions, not donor or age labels.
+
+Validation checks passed:
+- Required AnnData, developmental-program and spatial-statistics inputs were present.
+- Marker genes were matched against unique spatial gene symbols.
+- Marker panels used equal-weight standardized log-normalized expression.
+- Spatial graphs and permutations were restricted within tissue section.
+- Program sensitivity models included section and three QC covariates.
+- Individual-gene results retained ribosomal flags and complete statistics.
+- Main individual-gene maps excluded ribosomal genes without deleting them from results.
+- Complete score, coverage, statistical and validation outputs were saved.
+- The saved AnnData dimensions and marker-panel columns were verified.
+
+Characterized AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_biological_characterization.h5ad
+Marker-panel coverage: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_fetal_cortex_marker_panel_coverage.csv
+Marker-panel statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_fetal_cortex_marker_panel_statistics.csv
+Program sensitivity table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_program_qc_adjusted_spatial_sensitivity.csv
+Individual-gene statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_program_gene_spatial_statistics.csv
+Priority-gene table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_priority_spatial_developmental_genes.csv
+Marker-panel spatial maps: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_fetal_cortex_marker_panel_spatial_maps.png
+Marker-panel summary: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_fetal_cortex_marker_panel_summary.png
+Program sensitivity figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_program_qc_adjusted_spatial_sensitivity.png
+Priority-gene maps: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_priority_developmental_gene_spatial_maps.png

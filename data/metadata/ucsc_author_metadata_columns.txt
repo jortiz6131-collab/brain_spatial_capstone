@@ -1,0 +1,241 @@
+
+================================================================================
+FILE: all/atac/meta.tsv
+NUMBER OF COLUMNS: 11
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Dataset
+   6. Individual
+   7. PMI
+   8. Region
+   9. Region_Broad
+  10. Sample
+  11. Lineage
+FIRST CELL IDENTIFIER: ziffra_Temporal_GW20_ACCGCAGGTTCTTATC-1
+
+================================================================================
+FILE: all/ga/meta.tsv
+NUMBER OF COLUMNS: 11
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Dataset
+   6. Individual
+   7. PMI
+   8. Region
+   9. Region_Broad
+  10. Sample
+  11. Lineage
+FIRST CELL IDENTIFIER: ziffra_Temporal_GW20_ACCGCAGGTTCTTATC-1
+
+================================================================================
+FILE: all/rna/meta.tsv
+NUMBER OF COLUMNS: 15
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_(days)
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Region
+  10. Region_Broad
+  11. Sample
+  12. Seurat_clusters
+  13. Sex
+  14. Sex_Original
+  15. Lineage
+FIRST CELL IDENTIFIER: U01_AAACCTGAGAAACCAT-1_5387_BA9
+
+================================================================================
+FILE: end/meta.tsv
+NUMBER OF COLUMNS: 15
+COLUMNS:
+   1. cellId
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Individual
+   6. PMI
+   7. Region
+   8. Region_Broad
+   9. Sample
+  10. Dataset
+  11. Age_Num
+  12. Sex_Original
+  13. Sex
+  14. Pseudotime
+  15. Seurat_Clusters
+FIRST CELL IDENTIFIER: U01_AAAGATGCATGCTAGT-1_5387_BA9
+
+================================================================================
+FILE: ex-neu/ga/meta.tsv
+NUMBER OF COLUMNS: 13
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Cluster
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Cell_Type
+FIRST CELL IDENTIFIER: ziffra_Temporal_GW20_ACCGCAGGTTCTTATC-1
+
+================================================================================
+FILE: ex-neu/rna/meta.tsv
+NUMBER OF COLUMNS: 16
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_(days)
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Seurat_Clusters
+  14. Sex
+  15. Sex_Original
+  16. Cell_Type
+FIRST CELL IDENTIFIER: U01_AAACCTGCAGGGATTG-1_5387_BA9
+
+================================================================================
+FILE: glia/ga/meta.tsv
+NUMBER OF COLUMNS: 13
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Cluster
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Cell_Type
+FIRST CELL IDENTIFIER: ziffra_PFC_Twin34_GCACCTTAGCTGAATA-1
+
+================================================================================
+FILE: glia/rna/meta.tsv
+NUMBER OF COLUMNS: 16
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Num
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Seurat_Clusters
+  14. Sex
+  15. Sex_Original
+  16. Cell_Type
+FIRST CELL IDENTIFIER: U01_AAACCTGAGAAACCAT-1_5387_BA9
+
+================================================================================
+FILE: in/ga/meta.tsv
+NUMBER OF COLUMNS: 13
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Range
+   4. Chemistry
+   5. Dataset
+   6. Individual
+   7. PMI
+   8. Pseudotime
+   9. Region
+  10. Region_Broad
+  11. Sample
+  12. Seurat_Clusters
+  13. Cell_Type
+FIRST CELL IDENTIFIER: ziffra_V1_Twin34_AGTCAACGTAGCGGTA-1
+
+================================================================================
+FILE: in/rna/meta.tsv
+NUMBER OF COLUMNS: 16
+COLUMNS:
+   1. cellId
+   2. Age
+   3. Age_(days)
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Seurat_Clusters
+  14. Sex
+  15. Sex_Original
+  16. Cell_Type
+FIRST CELL IDENTIFIER: U01_AAACCTGTCCTTGCCA-1_5387_BA9
+
+================================================================================
+FILE: mg/meta.tsv
+NUMBER OF COLUMNS: 15
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Num
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Sex
+  14. Sex_Original
+  15. Seurat_Clusters
+FIRST CELL IDENTIFIER: U01_AAACGGGCAATAGCGG-1_5387_BA9
+
+================================================================================
+FILE: per/meta.tsv
+NUMBER OF COLUMNS: 15
+COLUMNS:
+   1. Cell_ID
+   2. Age
+   3. Age_Num
+   4. Age_Range
+   5. Chemistry
+   6. Dataset
+   7. Individual
+   8. PMI
+   9. Pseudotime
+  10. Region
+  11. Region_Broad
+  12. Sample
+  13. Sex
+  14. Sex_Original
+  15. Seurat_Clusters
+FIRST CELL IDENTIFIER: U01_AACTCAGAGCTAACTC-1_5387_BA9

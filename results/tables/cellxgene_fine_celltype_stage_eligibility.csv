@@ -1,0 +1,193 @@
+analysis_lineage,analysis_cell_type,developmental_group,total_cells,total_donors,median_cells_per_donor,minimum_cells_per_donor,maximum_cells_per_donor,donors_with_20_cells,donors_with_50_cells,donors_with_100_cells,eligible_exploratory_min3_donors_20_cells,eligible_preferred_min5_donors_20_cells,eligible_sensitivity_min3_donors_50_cells,eligible_sensitivity_min3_donors_100_cells
+Excitatory_neuron,Excitatory_neuron_L2_3,Prenatal,2,1,2.0,2,2,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L4,Prenatal,9,4,2.0,1,4,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L5,Prenatal,431,20,5.0,1,142,5,3,1,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Prenatal,6,4,1.0,1,3,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Prenatal,41,18,1.5,1,6,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_progenitor,Prenatal,32121,33,7.0,1,18515,13,8,3,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_subplate,Prenatal,2205,25,5.0,1,939,10,6,4,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_unspecified,Prenatal,234669,39,5790.0,146,17483,39,39,39,True,True,True,True
+Glia,Astrocyte_fibrous,Prenatal,6855,29,20.0,1,3564,15,13,11,True,True,True,True
+Glia,Astrocyte_protoplasmic,Prenatal,7404,32,95.0,1,2054,24,19,16,True,True,True,True
+Glia,Glial_progenitor,Prenatal,28057,39,434.0,32,4312,39,36,34,True,True,True,True
+Glia,Oligodendrocyte,Prenatal,16,8,1.0,1,5,0,0,0,False,False,False,False
+Glia,Oligodendrocyte_progenitor,Prenatal,8008,38,141.5,13,1049,37,33,24,True,True,True,True
+Interneuron,Interneuron_CALB2,Prenatal,210,15,7.0,1,48,4,0,0,True,False,False,False
+Interneuron,Interneuron_CCK,Prenatal,480,24,3.0,1,119,6,5,1,True,True,True,False
+Interneuron,Interneuron_NOS,Prenatal,117,10,7.5,2,36,2,0,0,False,False,False,False
+Interneuron,Interneuron_PV,Prenatal,305,17,11.0,1,57,7,2,0,True,True,False,False
+Interneuron,Interneuron_PV_MP,Prenatal,23,6,4.5,1,5,0,0,0,False,False,False,False
+Interneuron,Interneuron_RELN,Prenatal,504,21,6.0,1,123,6,4,1,True,True,True,False
+Interneuron,Interneuron_SST,Prenatal,224,23,3.0,1,46,4,0,0,True,False,False,False
+Interneuron,Interneuron_SST_RELN,Prenatal,1160,27,21.0,1,278,14,9,3,True,True,True,True
+Interneuron,Interneuron_SV2C,Prenatal,5,2,2.5,1,4,0,0,0,False,False,False,False
+Interneuron,Interneuron_VIP,Prenatal,331,11,20.0,1,115,6,2,1,True,True,False,False
+Interneuron,Interneuron_progenitor,Prenatal,11565,30,76.5,1,2121,18,17,13,True,True,True,True
+Interneuron,Interneuron_unspecified,Prenatal,61995,39,1154.0,4,4101,38,38,38,True,True,True,True
+Microglia,Microglia,Prenatal,3659,39,49.0,1,722,31,18,13,True,True,True,True
+Vascular,Endothelial,Prenatal,1786,39,23.0,2,292,22,11,6,True,True,True,True
+Vascular,Pericyte,Prenatal,1051,37,19.0,1,183,18,6,1,True,True,True,False
+Vascular,Vascular_unspecified,Prenatal,801,28,7.0,1,186,10,5,2,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Neonatal and infancy,59,8,2.0,1,22,1,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L4,Neonatal and infancy,1140,9,19.0,3,959,4,2,1,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L5,Neonatal and infancy,781,10,87.5,1,161,8,7,3,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Neonatal and infancy,117,7,9.0,1,78,1,1,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Neonatal and infancy,1035,9,26.0,1,477,6,4,2,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_progenitor,Neonatal and infancy,6,1,6.0,6,6,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_subplate,Neonatal and infancy,22,4,3.0,1,15,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_unspecified,Neonatal and infancy,27921,11,2332.0,689,5277,11,11,11,True,True,True,True
+Glia,Astrocyte_fibrous,Neonatal and infancy,834,11,31.0,1,281,7,5,3,True,True,True,True
+Glia,Astrocyte_protoplasmic,Neonatal and infancy,14218,11,720.0,6,5048,10,10,10,True,True,True,True
+Glia,Glial_progenitor,Neonatal and infancy,842,9,17.0,1,497,4,3,3,True,False,True,True
+Glia,Oligodendrocyte,Neonatal and infancy,480,6,89.5,9,146,5,4,3,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Neonatal and infancy,5953,11,431.0,168,1317,11,11,11,True,True,True,True
+Interneuron,Interneuron_CALB2,Neonatal and infancy,1565,11,104.0,11,384,10,7,6,True,True,True,True
+Interneuron,Interneuron_CCK,Neonatal and infancy,1072,11,99.0,18,225,9,8,5,True,True,True,True
+Interneuron,Interneuron_NOS,Neonatal and infancy,451,11,36.0,11,95,8,3,0,True,True,True,False
+Interneuron,Interneuron_PV,Neonatal and infancy,1360,11,81.0,5,401,9,8,5,True,True,True,True
+Interneuron,Interneuron_PV_MP,Neonatal and infancy,364,10,34.5,2,79,7,3,0,True,True,True,False
+Interneuron,Interneuron_RELN,Neonatal and infancy,393,11,37.0,3,86,7,2,0,True,True,False,False
+Interneuron,Interneuron_SST,Neonatal and infancy,1910,11,155.0,27,416,11,9,7,True,True,True,True
+Interneuron,Interneuron_SST_RELN,Neonatal and infancy,1605,11,142.0,1,282,10,8,8,True,True,True,True
+Interneuron,Interneuron_SV2C,Neonatal and infancy,468,11,44.0,1,83,8,5,0,True,True,True,False
+Interneuron,Interneuron_VIP,Neonatal and infancy,1128,11,102.0,14,190,10,7,6,True,True,True,True
+Interneuron,Interneuron_progenitor,Neonatal and infancy,28,2,14.0,7,21,1,0,0,False,False,False,False
+Interneuron,Interneuron_unspecified,Neonatal and infancy,4858,11,224.0,7,1483,8,7,7,True,True,True,True
+Microglia,Microglia,Neonatal and infancy,2024,11,205.0,17,456,10,9,7,True,True,True,True
+Vascular,Endothelial,Neonatal and infancy,706,11,39.0,1,227,7,5,2,True,True,True,False
+Vascular,Pericyte,Neonatal and infancy,411,11,27.0,2,117,6,3,1,True,True,True,False
+Vascular,Vascular_unspecified,Neonatal and infancy,429,8,32.5,4,130,5,3,2,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Early childhood,4396,18,179.5,3,769,15,12,12,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L4,Early childhood,4694,18,244.5,29,769,18,17,15,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5,Early childhood,583,17,34.0,1,75,12,3,0,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Early childhood,422,16,23.5,4,89,10,2,0,True,True,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Early childhood,1791,17,105.0,2,209,13,12,10,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_subplate,Early childhood,9,2,4.5,1,8,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_unspecified,Early childhood,16461,18,724.5,96,4522,18,18,17,True,True,True,True
+Glia,Astrocyte_fibrous,Early childhood,523,17,19.0,1,110,8,4,1,True,True,True,False
+Glia,Astrocyte_protoplasmic,Early childhood,9654,18,419.5,1,1746,17,17,17,True,True,True,True
+Glia,Glial_progenitor,Early childhood,41,13,2.0,1,9,0,0,0,False,False,False,False
+Glia,Oligodendrocyte,Early childhood,3722,18,68.5,1,854,12,9,8,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Early childhood,5950,17,242.0,112,960,17,17,17,True,True,True,True
+Interneuron,Interneuron_CALB2,Early childhood,2640,18,102.0,42,607,18,15,9,True,True,True,True
+Interneuron,Interneuron_CCK,Early childhood,914,18,40.5,3,181,14,6,2,True,True,True,False
+Interneuron,Interneuron_NOS,Early childhood,509,18,23.0,6,71,9,3,0,True,True,True,False
+Interneuron,Interneuron_PV,Early childhood,2679,18,118.0,1,652,16,15,11,True,True,True,True
+Interneuron,Interneuron_PV_MP,Early childhood,399,18,21.5,3,48,9,0,0,True,True,False,False
+Interneuron,Interneuron_RELN,Early childhood,527,18,18.0,3,151,7,2,1,True,True,False,False
+Interneuron,Interneuron_SST,Early childhood,2352,18,111.5,8,314,16,14,9,True,True,True,True
+Interneuron,Interneuron_SST_RELN,Early childhood,1283,18,50.5,8,190,15,11,5,True,True,True,True
+Interneuron,Interneuron_SV2C,Early childhood,705,18,35.5,1,129,12,6,1,True,True,True,False
+Interneuron,Interneuron_VIP,Early childhood,1232,18,53.5,1,189,13,10,5,True,True,True,True
+Interneuron,Interneuron_progenitor,Early childhood,1,1,1.0,1,1,0,0,0,False,False,False,False
+Interneuron,Interneuron_unspecified,Early childhood,184,13,14.0,2,34,4,0,0,True,False,False,False
+Microglia,Microglia,Early childhood,2808,17,96.0,5,506,13,11,8,True,True,True,True
+Vascular,Endothelial,Early childhood,1115,17,43.0,1,194,10,8,4,True,True,True,True
+Vascular,Pericyte,Early childhood,576,16,28.5,1,94,10,4,0,True,True,True,False
+Vascular,Vascular_unspecified,Early childhood,289,15,6.0,1,109,3,2,1,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Middle childhood,1660,8,105.5,9,675,6,6,4,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L4,Middle childhood,2463,8,212.0,13,758,7,6,4,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5,Middle childhood,276,7,41.0,1,77,4,3,0,True,False,True,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Middle childhood,438,8,17.5,2,275,4,2,1,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Middle childhood,935,8,131.5,15,214,7,6,5,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_progenitor,Middle childhood,1,1,1.0,1,1,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_subplate,Middle childhood,3,1,3.0,3,3,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_unspecified,Middle childhood,6600,8,370.5,34,1925,8,7,7,True,True,True,True
+Glia,Astrocyte_fibrous,Middle childhood,635,8,49.5,2,237,7,4,2,True,True,True,False
+Glia,Astrocyte_protoplasmic,Middle childhood,3846,8,508.0,42,1115,8,5,5,True,True,True,True
+Glia,Glial_progenitor,Middle childhood,11,3,3.0,1,7,0,0,0,False,False,False,False
+Glia,Oligodendrocyte,Middle childhood,9100,8,877.0,115,2964,8,8,8,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Middle childhood,3997,8,443.5,67,981,8,8,7,True,True,True,True
+Interneuron,Interneuron_CALB2,Middle childhood,825,8,81.0,5,223,7,6,3,True,True,True,True
+Interneuron,Interneuron_CCK,Middle childhood,344,8,32.0,4,136,5,3,1,True,True,True,False
+Interneuron,Interneuron_NOS,Middle childhood,210,7,26.0,14,60,6,1,0,True,True,False,False
+Interneuron,Interneuron_PV,Middle childhood,901,8,83.0,9,303,7,6,4,True,True,True,True
+Interneuron,Interneuron_PV_MP,Middle childhood,191,8,17.5,1,54,3,1,0,True,False,False,False
+Interneuron,Interneuron_RELN,Middle childhood,179,7,17.0,2,66,3,1,0,True,False,False,False
+Interneuron,Interneuron_SST,Middle childhood,1170,8,108.0,11,336,7,7,5,True,True,True,True
+Interneuron,Interneuron_SST_RELN,Middle childhood,665,8,83.0,6,207,6,6,3,True,True,True,True
+Interneuron,Interneuron_SV2C,Middle childhood,362,7,44.0,28,89,7,3,0,True,True,True,False
+Interneuron,Interneuron_VIP,Middle childhood,565,8,59.0,5,192,7,4,2,True,True,True,False
+Interneuron,Interneuron_unspecified,Middle childhood,85,8,3.5,1,34,2,0,0,False,False,False,False
+Microglia,Microglia,Middle childhood,1945,8,295.5,6,506,6,6,5,True,True,True,True
+Vascular,Endothelial,Middle childhood,494,8,17.0,1,254,4,3,2,True,False,True,False
+Vascular,Pericyte,Middle childhood,298,7,19.0,1,176,3,1,1,True,False,False,False
+Vascular,Vascular_unspecified,Middle childhood,74,7,11.0,5,21,1,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Adolescence,4408,13,179.0,8,1663,12,11,8,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L4,Adolescence,2486,13,185.0,12,482,12,11,10,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5,Adolescence,347,12,14.5,5,126,5,2,1,True,True,False,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Adolescence,299,12,12.0,2,118,4,2,1,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Adolescence,1140,13,40.0,1,291,10,6,5,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_subplate,Adolescence,3,1,3.0,3,3,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_unspecified,Adolescence,5645,13,220.0,66,1384,13,13,11,True,True,True,True
+Glia,Astrocyte_fibrous,Adolescence,1311,13,26.0,7,426,7,6,5,True,True,True,True
+Glia,Astrocyte_protoplasmic,Adolescence,3778,13,287.0,47,518,13,12,11,True,True,True,True
+Glia,Glial_progenitor,Adolescence,39,7,7.0,1,11,0,0,0,False,False,False,False
+Glia,Oligodendrocyte,Adolescence,12088,13,365.0,50,3082,13,13,12,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Adolescence,4223,13,277.0,102,718,13,13,13,True,True,True,True
+Interneuron,Interneuron_CALB2,Adolescence,1141,13,52.0,3,294,12,7,5,True,True,True,True
+Interneuron,Interneuron_CCK,Adolescence,551,13,30.0,3,152,8,4,1,True,True,True,False
+Interneuron,Interneuron_NOS,Adolescence,269,13,13.0,7,62,4,2,0,True,False,False,False
+Interneuron,Interneuron_PV,Adolescence,1393,13,127.0,15,236,12,10,7,True,True,True,True
+Interneuron,Interneuron_PV_MP,Adolescence,279,13,15.0,2,64,6,1,0,True,True,False,False
+Interneuron,Interneuron_RELN,Adolescence,252,13,10.0,2,83,6,1,0,True,True,False,False
+Interneuron,Interneuron_SST,Adolescence,1329,13,81.0,6,342,12,10,4,True,True,True,True
+Interneuron,Interneuron_SST_RELN,Adolescence,589,13,33.0,11,118,10,4,1,True,True,True,False
+Interneuron,Interneuron_SV2C,Adolescence,379,13,30.0,6,63,8,2,0,True,True,False,False
+Interneuron,Interneuron_VIP,Adolescence,622,13,39.0,6,120,11,6,1,True,True,True,False
+Interneuron,Interneuron_unspecified,Adolescence,244,11,9.0,3,114,3,1,1,True,False,False,False
+Microglia,Microglia,Adolescence,3259,13,234.0,28,457,13,12,10,True,True,True,True
+Vascular,Endothelial,Adolescence,653,13,19.0,3,202,5,4,3,True,True,True,True
+Vascular,Pericyte,Adolescence,391,12,13.5,2,112,5,3,1,True,True,True,False
+Vascular,Vascular_unspecified,Adolescence,848,12,11.0,1,421,5,4,2,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Young adulthood,1601,6,132.5,30,1073,6,5,4,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L4,Young adulthood,1280,6,231.0,63,346,6,6,5,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5,Young adulthood,150,6,24.0,14,42,4,0,0,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Young adulthood,155,6,25.5,9,56,4,1,0,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Young adulthood,573,6,84.0,17,187,5,4,3,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_unspecified,Young adulthood,2373,6,244.5,49,1112,6,5,5,True,True,True,True
+Glia,Astrocyte_fibrous,Young adulthood,746,6,120.5,18,210,5,5,4,True,True,True,True
+Glia,Astrocyte_protoplasmic,Young adulthood,2823,6,289.0,1,1799,4,4,4,True,False,True,True
+Glia,Oligodendrocyte,Young adulthood,12150,6,1179.5,221,4434,6,6,6,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Young adulthood,2313,6,374.0,159,705,6,6,6,True,True,True,True
+Interneuron,Interneuron_CALB2,Young adulthood,547,6,64.5,19,186,5,3,2,True,True,True,False
+Interneuron,Interneuron_CCK,Young adulthood,238,6,25.5,5,94,3,2,0,True,False,False,False
+Interneuron,Interneuron_NOS,Young adulthood,154,6,25.5,15,38,3,0,0,True,False,False,False
+Interneuron,Interneuron_PV,Young adulthood,770,6,107.5,36,228,6,5,3,True,True,True,True
+Interneuron,Interneuron_PV_MP,Young adulthood,152,6,21.0,7,56,3,1,0,True,False,False,False
+Interneuron,Interneuron_RELN,Young adulthood,107,5,16.0,1,58,2,1,0,False,False,False,False
+Interneuron,Interneuron_SST,Young adulthood,794,6,83.0,21,336,6,5,2,True,True,True,False
+Interneuron,Interneuron_SST_RELN,Young adulthood,377,6,61.0,28,86,6,5,0,True,True,True,False
+Interneuron,Interneuron_SV2C,Young adulthood,191,6,35.5,11,52,4,1,0,True,False,False,False
+Interneuron,Interneuron_VIP,Young adulthood,354,6,47.5,18,153,5,3,1,True,True,True,False
+Interneuron,Interneuron_unspecified,Young adulthood,21,5,3.0,1,9,0,0,0,False,False,False,False
+Microglia,Microglia,Young adulthood,1924,6,250.0,133,635,6,6,6,True,True,True,True
+Vascular,Endothelial,Young adulthood,112,6,13.5,4,46,2,0,0,False,False,False,False
+Vascular,Pericyte,Young adulthood,59,5,7.0,1,26,1,0,0,False,False,False,False
+Vascular,Vascular_unspecified,Young adulthood,31,6,4.5,1,11,0,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L2_3,Adult,2643,7,223.0,2,1855,6,5,4,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L4,Adult,1776,7,242.0,61,524,7,7,6,True,True,True,True
+Excitatory_neuron,Excitatory_neuron_L5,Adult,134,7,14.0,5,47,2,0,0,False,False,False,False
+Excitatory_neuron,Excitatory_neuron_L5_6_IT,Adult,122,7,15.0,3,31,3,0,0,True,False,False,False
+Excitatory_neuron,Excitatory_neuron_L6,Adult,483,7,76.0,30,112,7,5,1,True,True,True,False
+Excitatory_neuron,Excitatory_neuron_unspecified,Adult,2220,7,259.0,52,662,7,7,6,True,True,True,True
+Glia,Astrocyte_fibrous,Adult,1319,7,46.0,7,523,5,3,3,True,True,True,True
+Glia,Astrocyte_protoplasmic,Adult,557,7,51.0,8,221,5,4,2,True,True,True,False
+Glia,Glial_progenitor,Adult,2,1,2.0,2,2,0,0,0,False,False,False,False
+Glia,Oligodendrocyte,Adult,3317,7,449.0,82,1213,7,7,6,True,True,True,True
+Glia,Oligodendrocyte_progenitor,Adult,1248,7,182.0,64,282,7,7,6,True,True,True,True
+Interneuron,Interneuron_CALB2,Adult,807,7,97.0,7,319,6,6,3,True,True,True,True
+Interneuron,Interneuron_CCK,Adult,258,6,20.0,8,170,3,1,1,True,False,False,False
+Interneuron,Interneuron_NOS,Adult,196,7,27.0,4,48,5,0,0,True,True,False,False
+Interneuron,Interneuron_PV,Adult,544,7,74.0,19,156,6,5,2,True,True,True,False
+Interneuron,Interneuron_PV_MP,Adult,111,7,14.0,1,38,1,0,0,False,False,False,False
+Interneuron,Interneuron_RELN,Adult,141,6,9.5,3,96,1,1,0,False,False,False,False
+Interneuron,Interneuron_SST,Adult,511,7,55.0,1,299,4,4,1,True,False,True,False
+Interneuron,Interneuron_SST_RELN,Adult,235,7,35.0,13,55,6,1,0,True,True,False,False
+Interneuron,Interneuron_SV2C,Adult,139,7,15.0,2,62,2,1,0,False,False,False,False
+Interneuron,Interneuron_VIP,Adult,177,7,16.0,4,92,3,1,0,True,False,False,False
+Interneuron,Interneuron_unspecified,Adult,37,6,6.0,2,11,0,0,0,False,False,False,False
+Microglia,Microglia,Adult,257,7,38.0,3,87,4,2,0,True,False,False,False
+Vascular,Endothelial,Adult,172,6,26.0,8,62,4,1,0,True,False,False,False
+Vascular,Pericyte,Adult,82,7,10.0,1,31,1,0,0,False,False,False,False
+Vascular,Vascular_unspecified,Adult,15,6,2.0,1,7,0,0,0,False,False,False,False

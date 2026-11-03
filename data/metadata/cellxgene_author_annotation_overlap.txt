@@ -1,0 +1,13 @@
+CELLxGENE–UCSC author annotation overlap assessment
+H5AD cells: 709,372
+
+all_rna: 709,372 of 709,372 metadata rows matched; 709,372 H5AD cells covered.
+excitatory_neurons: 374,463 of 374,463 metadata rows matched; 374,463 H5AD cells covered.
+glia: 157,603 of 157,603 metadata rows matched; 157,603 H5AD cells covered.
+interneurons: 145,184 of 145,184 metadata rows matched; 145,184 H5AD cells covered.
+microglia: 15,957 of 15,957 metadata rows matched; 15,957 H5AD cells covered.
+pericytes: 2,933 of 2,933 metadata rows matched; 2,933 H5AD cells covered.
+endothelial: 5,116 of 5,116 metadata rows matched; 5,116 H5AD cells covered.
+
+Union of detailed lineage files: 701,256 H5AD cells
+Detailed annotation coverage: 98.86%

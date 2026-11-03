@@ -1,0 +1,448 @@
+query_id,query_order,contrast_order,contrast_id,contrast_type,contrast_label,reference_stage,comparison_stage,direction_class,direction_display,gene_id,feature_name
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000164398,ACSL6
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000145808,ADAMTS19
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000154027,AK5
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000163635,ATXN7
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000172318,B3GALT1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000070808,CAMK2A
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000162545,CAMK2N1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000080573,COL5A3
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000175874,CREG2
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000006210,CX3CL1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000154309,DISP1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000135472,FAIM2
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000022355,GABRA1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000171189,GRIK1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000176884,GRIN1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000168135,KCNJ4
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000180155,LYNX1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000185818,NAT8L
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000107281,NPDC1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000221890,NPTXR
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000154146,NRGN
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000104904,OAZ1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000130558,OLFM1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000184226,PCDH9
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000171408,PDE7B
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000049246,PER3
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000107317,PTGDS
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000054356,PTPRN
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000117152,RGS4
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000149575,SCN2B
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000115194,SLC30A3
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000154096,THY1
+neonatal_vs_prenatal__higher,11,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,higher,Higher in Neonatal and infancy,ENSG00000128564,VGF
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000178031,ADAMTSL1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000272168,CASC15
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000183287,CCBE1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000134480,CCNH
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000077279,DCX
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000113657,DPYSL3
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000162490,DRAXIN
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000164434,FABP7
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000129682,FGF13
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000131149,GSE1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000196565,HBG2
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000103742,IGDCC4
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000073792,IGF2BP2
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000136231,IGF2BP3
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000183960,KCNH8
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000230876,LINC00486
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000254726,MEX3A
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000169184,MN1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000164600,NEUROD6
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000084628,NKAIN1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000079462,PAFAH1B3
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000197943,PLCG2
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000187122,SLIT1
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000176887,SOX11
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000124766,SOX4
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000140557,ST8SIA2
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000145014,TMEM44
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000137285,TUBB2B
+neonatal_vs_prenatal__lower,12,1,neonatal_vs_prenatal,adjacent,Neonatal vs Prenatal,Prenatal,Neonatal and infancy,lower,Lower in Neonatal and infancy,ENSG00000175105,ZNF654
+early_childhood_vs_neonatal__higher,21,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,ENSG00000123104,ITPR2
+early_childhood_vs_neonatal__higher,21,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,ENSG00000009950,MLXIPL
+early_childhood_vs_neonatal__higher,21,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,ENSG00000151623,NR3C2
+early_childhood_vs_neonatal__higher,21,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,ENSG00000173227,SYT12
+early_childhood_vs_neonatal__higher,21,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,higher,Higher in Early childhood,ENSG00000164124,TMEM144
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000180828,BHLHE22
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000121691,CAT
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000174871,CNIH2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000182809,CRIP2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000101439,CST3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000178531,CTXN1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000155368,DBI
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000113657,DPYSL3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000162490,DRAXIN
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000158716,DUSP23
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000156508,EEF1A1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000185055,EFCAB10
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000119782,FKBP1B
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000167996,FTH1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000172020,GAP43
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000177606,JUN
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000150361,KLHL1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000277443,MARCKS
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000175130,MARCKSL1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000196531,NACA
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000176771,NCKAP5
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000164600,NEUROD6
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000084628,NKAIN1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000053438,NNAT
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000122585,NPY
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000168268,NT5DC2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000203907,OOEP
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000079462,PAFAH1B3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000242265,PEG10
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000130313,PGLS
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000105258,POLR2I
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000125534,PPDPF
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000159335,PTMS
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000130508,PXDN
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000169750,RAC3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000198755,RPL10A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000142676,RPL11
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000197958,RPL12
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000167526,RPL13
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000142541,RPL13A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000105640,RPL18A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000108298,RPL19
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000198242,RPL23A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000166441,RPL27A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000108107,RPL28
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000100316,RPL3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000144713,RPL32
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000136942,RPL35
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000197756,RPL37A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000172809,RPL38
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000174444,RPL4
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000089009,RPL6
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000161016,RPL8
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000089157,RPLP0
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000137818,RPLP1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000177600,RPLP2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000115268,RPS15
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000105372,RPS19
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000008988,RPS20
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000143947,RPS27A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000149273,RPS3
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000198034,RPS4X
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000083845,RPS5
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000137154,RPS6
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000142937,RPS8
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000169432,SCN9A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000075213,SEMA3A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000082684,SEMA5B
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000155926,SLA
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000176887,SOX11
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000124766,SOX4
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000113140,SPARC
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000140557,ST8SIA2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000117632,STMN1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000104435,STMN2
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000015592,STMN4
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000034510,TMSB10
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000205542,TMSB4X
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000152503,TRIM36
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000167552,TUBA1A
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000137285,TUBB2B
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000221983,UBA52
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000038427,VCAN
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000065978,YBX1
+early_childhood_vs_neonatal__lower,22,2,early_childhood_vs_neonatal,adjacent,Early childhood vs Neonatal,Neonatal and infancy,Early childhood,lower,Lower in Early childhood,ENSG00000128245,YWHAH
+middle_childhood_vs_early_childhood__higher,31,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,higher,Higher in Middle childhood,ENSG00000100097,LGALS1
+middle_childhood_vs_early_childhood__higher,31,3,middle_childhood_vs_early_childhood,adjacent,Middle childhood vs Early childhood,Early childhood,Middle childhood,higher,Higher in Middle childhood,ENSG00000123560,PLP1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000241684,ADAMTS9-AS2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000154027,AK5
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000171094,ALK
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000138639,ARHGAP24
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000157782,CABP1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000070808,CAMK2A
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000100307,CBX7
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000105810,CDK6
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000128656,CHN1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000115295,CLIP4
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000165959,CLMN
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000164463,CREBRF
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000231672,DIRC3
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000116675,DNAJC6
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000147459,DOCK5
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000082397,EPB41L3
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000166979,EVA1C
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000135472,FAIM2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000248905,FMN1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000022355,GABRA1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000174332,GLIS1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000152413,HOMER1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000172987,HPSE2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000150995,ITPR1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000177301,KCNA2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000143473,KCNH1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000119138,KLF9
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000242759,LINC00882
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000168702,LRP1B
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000188906,LRRK2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000069535,MAOB
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000197442,MAP3K5
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000135525,MAP7
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000141639,MAPK4
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000065833,ME1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000053328,METTL24
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000009950,MLXIPL
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000107186,MPDZ
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000129422,MTUS1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000139597,N4BP2L1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000144959,NCEH1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000113580,NR3C1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000151623,NR3C2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000178425,NT5DC1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000164830,OXR1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000183570,PCBP3
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000180628,PCGF5
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000171408,PDE7B
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000049246,PER3
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000114757,PEX5L
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000168490,PHYHIP
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000132170,PPARG
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000046889,PREX2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000172794,RAB37
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000136237,RAPGEF5
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000117152,RGS4
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000187147,RNF220
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000177570,SAMD12
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000005020,SKAP2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000155886,SLC24A2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000197106,SLC6A17
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000092068,SLC7A8
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000132639,SNAP25
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000128487,SPECC1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000133121,STARD13
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000138378,STAT4
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000157214,STEAP2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000233452,STXBP5-AS1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000173227,SYT12
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000065882,TBC1D1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000167074,TEF
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000135426,TESPA1
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000151090,THRB
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000142185,TRPM2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000184205,TSPYL2
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000178951,ZBTB7A
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000165061,ZMAT4
+adult_vs_prenatal__higher,71,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,higher,Higher in Adult,ENSG00000173258,ZNF483
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000178031,ADAMTSL1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000164742,ADCY1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000144218,AFF3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000004848,ARX
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000075461,CACNG4
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000272168,CASC15
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000183287,CCBE1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000124772,CPNE5
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000072832,CRMP1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000121904,CSMD2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000154639,CXADR
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000077279,DCX
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000113657,DPYSL3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000157851,DPYSL5
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000162490,DRAXIN
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000167658,EEF2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000185055,EFCAB10
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000110321,EIF4G2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000044524,EPHA3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000164687,FABP5
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000164434,FABP7
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000138829,FBN2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000129682,FGF13
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000137942,FNBP1L
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000114450,GNB4
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000143147,GPR161
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000196591,HDAC2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000073792,IGF2BP2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000136231,IGF2BP3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000144730,IL17RD
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000183960,KCNH8
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000116852,KIF21B
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000150361,KLHL1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000277443,MARCKS
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000175130,MARCKSL1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000245526,MIR9-2HG
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000092841,MYL6
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000130287,NCAN
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000164600,NEUROD6
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000243449,NICOL1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000084628,NKAIN1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000188580,NKAIN2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000053438,NNAT
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000134986,NREP
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000079462,PAFAH1B3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000102290,PCDH11X
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000159335,PTMS
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000151490,PTPRO
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000130508,PXDN
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000169750,RAC3
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000185008,ROBO2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000142541,RPL13A
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000174748,RPL15
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000063177,RPL18
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000125691,RPL23
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000166441,RPL27A
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000162244,RPL29
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000144713,RPL32
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000177600,RPLP2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000142534,RPS11
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000105372,RPS19
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000198034,RPS4X
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000083845,RPS5
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000137154,RPS6
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000142937,RPS8
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000168028,RPSA
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000137872,SEMA6D
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000132164,SLC6A11
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000064692,SNCAIP
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000176887,SOX11
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000124766,SOX4
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000196935,SRGAP1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000144057,ST6GAL2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000140557,ST8SIA2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000117632,STMN1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000104435,STMN2
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000034510,TMSB10
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000205542,TMSB4X
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000152503,TRIM36
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000167552,TUBA1A
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000137267,TUBB2A
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000137285,TUBB2B
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000156687,UNC5D
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000038427,VCAN
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000111186,WNT5B
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000065978,YBX1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000100027,YPEL1
+adult_vs_prenatal__lower,72,7,adult_vs_prenatal,endpoint,Adult vs Prenatal,Prenatal,Adult,lower,Lower in Adult,ENSG00000131116,ZNF428
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000154263,ABCA10
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000154258,ABCA9
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000241684,ADAMTS9-AS2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000131016,AKAP12
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000180777,ANKRD30B
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000106013,ANKRD7
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000128335,APOL2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000189195,BTBD8
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000157617,C2CD2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000180881,CAPS2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000100307,CBX7
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000216937,CCDC7
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000105810,CDK6
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000215018,COL28A1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000165475,CRYL1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000231672,DIRC3
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000147459,DOCK5
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000166979,EVA1C
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000075426,FOSL2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000053108,FSTL4
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000186417,GLDN
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000130956,HABP4
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000138642,HERC6
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000172987,HPSE2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000232656,IDI2-AS1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000160712,IL6R
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000186231,KLHL32
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000242759,LINC00882
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000069535,MAOB
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000053328,METTL24
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000009950,MLXIPL
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000105357,MYH14
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000188747,NOXA1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000151623,NR3C2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000119508,NR4A3
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000178425,NT5DC1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000183570,PCBP3
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000180628,PCGF5
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000197943,PLCG2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000169499,PLEKHA2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000186314,PRELID2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000152104,PTPN14
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000172794,RAB37
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000141314,RHBDL3
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000187147,RNF220
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000104205,SGK3
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000128487,SPECC1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000111728,ST8SIA1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000133121,STARD13
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000138378,STAT4
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000157214,STEAP2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000078269,SYNJ2
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000173227,SYT12
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000141384,TAF4B
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000135426,TESPA1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000164124,TMEM144
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000186815,TPCN1
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000173258,ZNF483
+adult_vs_neonatal__higher,81,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,higher,Higher in Adult,ENSG00000214652,ZNF727
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000163638,ADAMTS9
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000130203,APOE
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000110881,ASIC1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000117410,ATP6V0B
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000165084,C8orf34
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000121691,CAT
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000174871,CNIH2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000114646,CSPG5
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000101439,CST3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000154639,CXADR
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000113657,DPYSL3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000137942,FNBP1L
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000167996,FTH1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000186297,GABRA5
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000163285,GABRG1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000114450,GNB4
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000198822,GRM3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000116679,IVNS1ABP
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000116852,KIF21B
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000187398,LUZP2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000101460,MAP1LC3A
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000277443,MARCKS
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000175130,MARCKSL1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000108960,MMD
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000092841,MYL6
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000041515,MYO16
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000130287,NCAN
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000176771,NCKAP5
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000243449,NICOL1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000185942,NKAIN3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000053438,NNAT
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000168743,NPNT
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000134986,NREP
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000130558,OLFM1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000118946,PCDH17
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000114631,PODXL2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000159335,PTMS
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000105894,PTN
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000153707,PTPRD
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000169750,RAC3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000091844,RGS17
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000161016,RPL8
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000198034,RPS4X
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000203727,SAMD5
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000166257,SCN3B
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000169432,SCN9A
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000162512,SDC3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000137872,SEMA6D
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000110436,SLC1A2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000132164,SLC6A11
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000124766,SOX4
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000113140,SPARC
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000203772,SPRN
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000196935,SRGAP1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000157005,SST
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000140557,ST8SIA2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000117632,STMN1
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000104435,STMN2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000213023,SYT3
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000006118,TMEM132A
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000034510,TMSB10
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000175274,TP53I11
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000071575,TRIB2
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000174521,TTC9B
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000167552,TUBA1A
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000137267,TUBB2A
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000137285,TUBB2B
+adult_vs_neonatal__lower,82,8,adult_vs_neonatal,endpoint,Adult vs Neonatal,Neonatal and infancy,Adult,lower,Lower in Adult,ENSG00000065978,YBX1

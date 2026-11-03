@@ -1,0 +1,30 @@
+CELLXGENE DEVELOPMENTAL PROGRAM ENRICHMENT
+================================================
+msigdbr package version: 26.1.1
+MSigDB database version: 2026.1.Hs
+Shared gene/contrast program rows reviewed: 447
+Directional queries defined: 9
+Directional queries analyzed: 8
+Directional queries skipped for fewer than 5 genes: 1
+Gene-set size range after tested-universe intersection: 10 to 500
+Significance definition: BH FDR < 0.05 within query/collection and overlap >= 3 genes
+Enrichment tests performed: 35,984
+Significant query/pathway associations: 43
+Significant associations after global enrichment-test correction: 44
+
+MSigDB gene sets retrieved:
+- Hallmark:    50
+- GO Biological Process: 7,538
+
+Significant associations by collection:
+- GO Biological Process: 43 query/pathway associations across 30 unique pathways
+
+Validation checks passed:
+- Required input files and columns were present
+- Shared-program gene/contrast keys were unique
+- All shared-program rows were direction-consistent
+- Every query gene occurred in its contrast-specific tested universe
+- Required Hallmark and GO:BP collections were available
+- One MSigDB database version was used
+- Exact gene-set membership was saved
+- Hypergeometric backgrounds used all genes tested in each contrast

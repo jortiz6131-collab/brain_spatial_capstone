@@ -1,0 +1,53 @@
+CELLxGENE PSEUDOBULK SAMPLE QC VALIDATION
+=========================================
+
+INPUT ALIGNMENT
+H5AD shape: (2220, 17631)
+H5AD dtype: int64
+H5AD and metadata pseudobulk IDs aligned: True
+H5AD and metadata QC metrics aligned: True
+
+LOCKED QC RULES
+Primary threshold: at least 20 cells per donor and analysis cell type
+Sensitivity threshold 1: at least 50 cells
+Sensitivity threshold 2: at least 100 cells
+Additional global library-size threshold: None
+Additional global detected-gene threshold: None
+
+QC RESULTS
+Total pseudobulk samples: 2,220
+Samples retained at >=20 cells: 1,440
+Samples excluded below 20 cells: 780
+Samples eligible for primary marker discovery: 1,148
+Samples eligible for formal temporal modeling across Tiers 1–3: 1,398
+Minimum retained library size: 15,981
+Median retained library size: 437,041
+Minimum retained detected genes: 4,972
+Median retained detected genes: 12,122
+
+RETAINED SAMPLES BY ANALYSIS TIER
+Tier 1: Primary cell-type analysis: 1,148
+Tier 2: Broad-label sensitivity analysis: 181
+Tier 3: Exploratory temporal analysis: 69
+Tier 4: Descriptive developmental population: 42
+
+RETAINED SAMPLES BY DEVELOPMENTAL GROUP
+Prenatal: 368
+Neonatal and infancy: 194
+Early childhood: 309
+Middle childhood: 141
+Adolescence: 222
+Young adulthood: 104
+Adult: 102
+
+INTERPRETATION
+Samples below 20 cells are retained in the raw H5AD but excluded from formal modeling.
+No additional global expression threshold was applied because library size and gene detection depend strongly on contributing cell number and biological cell type.
+Normalized-expression PCA and within-cell-type diagnostics will be used for later outlier review.
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_qc_manifest.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_qc_stage_tier_summary.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_qc_celltype_summary.csv
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_pseudobulk_qc_overview.png
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_pseudobulk_qc_overview.pdf

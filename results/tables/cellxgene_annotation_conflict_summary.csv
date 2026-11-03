@@ -1,0 +1,6 @@
+author_broad_lineage,author_detail_group,author_cell_type_raw,analysis_cell_type,annotation_note,cell_count
+ExNeu,excitatory_neurons,Interneurons,Excitatory_neuron_unspecified,Original Cell_Type was 'Interneurons' within the ExNeu subset; a conservative excitatory-neuron label was assigned.,298909
+IN,glia,Fibrous_astrocytes,Astrocyte_fibrous,"Broad lineage was IN, but the cell was included in the author's glial reclustering; the detailed glial label was retained.",14
+IN,glia,Glial_progenitors,Glial_progenitor,"Broad lineage was IN, but the cell was included in the author's glial reclustering; the detailed glial label was retained.",6967
+IN,glia,OPC,Oligodendrocyte_progenitor,"Broad lineage was IN, but the cell was included in the author's glial reclustering; the detailed glial label was retained.",14
+IN,glia,Protoplasmic_astrocytes,Astrocyte_protoplasmic,"Broad lineage was IN, but the cell was included in the author's glial reclustering; the detailed glial label was retained.",27

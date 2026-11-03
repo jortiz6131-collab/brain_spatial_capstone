@@ -1,0 +1,37 @@
+CELLXGENE DEVELOPMENTAL MARKER PRIORITIZATION
+================================================
+Input candidate associations: 25,211
+Input unique genes: 6,766
+Input cell types: 21
+Input developmental contrasts: 8
+
+High-confidence prioritization definition:
+- Global pairwise BH FDR < 0.05
+- Absolute log2 fold change >= 1
+- logCPM >= 3
+High-confidence associations retained: 18,437
+High-confidence unique genes retained: 5,414
+
+Shared-program definition:
+- At least 5 cell types in the same contrast
+- Dominant direction consistency >= 0.8
+Shared gene-contrast program candidates: 447
+Unique genes in shared programs: 323
+
+Cell-type-specific candidate definition:
+- High-confidence filters passed
+- Supported in exactly one cell type after global FDR filtering
+- Absolute log2 fold change >= 2
+Cell-type-specific candidate genes: 640
+- These are prioritization candidates, not claims of biological novelty
+
+Top-marker panel rows: 525
+Maximum top-marker panel size per cell type: 25
+
+Validation checks passed:
+- Required columns present
+- No missing values in critical columns
+- No duplicated cell-type/contrast/gene keys
+- All input rows satisfied the Script 18 candidate definition
+- FDR values were within 0 to 1
+- abs_logFC agreed with abs(logFC)

@@ -1,0 +1,13 @@
+metric,value
+spots_before_qc,1162.0
+spots_retained,1148.0
+spots_removed,14.0
+spot_retention_percent,98.79518072289157
+source_gene_features,58735.0
+unique_gene_symbols,57189.0
+features_collapsed_as_duplicate_symbols,1546.0
+genes_before_detection_filter,57189.0
+genes_removed_below_three_spots,38394.0
+genes_after_detection_filter,18795.0
+highly_variable_genes,3000.0
+normalization_target,10000.0

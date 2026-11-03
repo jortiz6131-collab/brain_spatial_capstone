@@ -1,0 +1,33 @@
+program_id,query_label,program_label,display_label,requested_gene_count,matched_gene_count,variable_gene_count,anatomical_weighting,n_ad,n_control,mean_ad,mean_control,mean_difference_ad_minus_control,hedges_g_ad_minus_control,exact_permutation_p,assignments_evaluated,exact_permutation_fdr,direction
+developmental_program_10,"Prenatal-enriched
+vs Adult",Crd Mediated Mrna Stabilization,Crd Mediated Mrna Stabilization,3,3,3,equal mean across Layer 1-6 and White Matter,3,3,0.04494481564809879,-0.06298019612828891,0.10792501177638769,1.7687564655888008,0.1,20,0.975,higher in AD
+developmental_program_02,"Prenatal-enriched
+vs Neonatal/infancy",Spinal Cord Development,Spinal Cord Development,4,4,4,equal mean across Layer 1-6 and White Matter,3,3,0.06100593879818916,-0.06015191149587432,0.12115785029406348,1.3476547681010453,0.2,20,0.975,higher in AD
+developmental_program_01,"Prenatal-enriched
+vs Neonatal/infancy","Negative Regulation of Nervous System
+Development","Negative Regulation of Nervous System
+Development",5,5,5,equal mean across Layer 1-6 and White Matter,3,3,0.033127213517824806,-0.031016620496908825,0.06414383401473363,0.6024773430604504,0.3,20,0.975,higher in AD
+developmental_program_04,"Neonatal/infancy-enriched
+vs Early childhood",Sympathetic Nervous System Development,Sympathetic Nervous System Development,3,3,3,equal mean across Layer 1-6 and White Matter,3,3,0.020860870679219563,-0.012429051411648592,0.03328992209086815,0.8235040276384075,0.3,20,0.975,higher in AD
+developmental_program_06,"Prenatal-enriched
+vs Adult",Cytoplasmic Translation,Cytoplasmic Translation,17,17,17,equal mean across Layer 1-6 and White Matter,3,3,0.023357796172300976,-0.07656716927886009,0.09992496545116107,0.5173244051387141,0.6,20,1.0,higher in AD
+developmental_program_05,"Neonatal/infancy-enriched
+vs Early childhood","Microtubule Polymerization or
+Depolymerization","Microtubule Polymerization or
+Depolymerization",6,6,6,equal mean across Layer 1-6 and White Matter,3,3,0.04632489879926046,-0.029183479646841686,0.07550837844610214,0.2631171551494205,0.6,20,1.0,higher in AD
+developmental_program_09,"Prenatal-enriched
+vs Adult",Muscle System Process †,Muscle System Process †,12,12,12,equal mean across Layer 1-6 and White Matter,3,3,0.015385836362838745,-0.05524983381231626,0.07063567017515501,0.43335481465447234,0.7,20,1.0,higher in AD
+developmental_program_12,"Prenatal-enriched
+vs Adult",Taxis,Taxis,9,9,9,equal mean across Layer 1-6 and White Matter,3,3,0.006895948201417923,-0.047677996257940926,0.05457394445935885,0.39795668098996223,0.7,20,1.0,higher in AD
+developmental_program_03,"Neonatal/infancy-enriched
+vs Early childhood",Cytoplasmic Translation,Cytoplasmic Translation,32,32,32,equal mean across Layer 1-6 and White Matter,3,3,0.005049893942972024,-0.05790029217799505,0.06295018612096707,0.25827478326054487,0.8,20,1.0,higher in AD
+developmental_program_07,"Prenatal-enriched
+vs Adult",Axon Development,Axon Development,15,15,15,equal mean across Layer 1-6 and White Matter,3,3,-0.0070863813161849976,0.011696567138036093,-0.018782948454221092,-0.1568049119281143,0.9,20,1.0,lower in AD
+developmental_program_08,"Prenatal-enriched
+vs Adult","Negative Regulation of Neuron Projection
+Development","Negative Regulation of Neuron Projection
+Development",8,8,8,equal mean across Layer 1-6 and White Matter,3,3,0.010141300658384958,-0.0031294909616311393,0.013270791620016098,0.10598434340250487,1.0,20,1.0,higher in AD
+developmental_program_11,"Prenatal-enriched
+vs Adult",Neuron Migration,Neuron Migration,7,7,7,equal mean across Layer 1-6 and White Matter,3,3,-0.01851019077003002,0.008098781108856201,-0.026608971878886223,-0.09932996562594126,1.0,20,1.0,lower in AD
+developmental_program_13,"Prenatal-enriched
+vs Adult",Telencephalon Development,Telencephalon Development,8,8,8,equal mean across Layer 1-6 and White Matter,3,3,-0.01459162620206674,0.012936155622204145,-0.027527781824270885,-0.10866097882689014,1.0,20,1.0,lower in AD

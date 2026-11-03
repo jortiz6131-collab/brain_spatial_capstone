@@ -1,0 +1,67 @@
+GSE220442 DEVELOPMENTAL-PROGRAM SPATIAL VALIDATION
+==================================================
+
+Input scored AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_developmental_program_scores.h5ad
+Spots represented: 23,787
+Samples represented: 6
+Programs evaluated: 13
+Sample-program combinations: 78
+Within-section spatial neighbors requested: 6
+Within-section permutations per program: 499
+
+Spatial-testing design:
+- Spatial graphs were constructed independently within every tissue section.
+- Graphs used symmetric six-nearest-neighbor edges and row-standardized weights.
+- Program scores were never connected across tissue sections.
+- Permutations shuffled scores only within the corresponding tissue section.
+- Positive-autocorrelation permutation p-values were calculated.
+- Sample Moran's I values were equally averaged across the six sections.
+- Pooled permutation distributions equally averaged one permutation from every section.
+- Raw and adjusted spatial p-values received separate BH correction.
+
+Adjustment design:
+- Program scores were residualized separately within each tissue section.
+- Adjustment included author cortical-layer indicators.
+- Adjustment included log1p total counts, log1p detected genes, and mitochondrial percentage.
+- Adjusted Moran's I therefore tests residual spatial organization beyond these measured variables.
+
+Programs with raw pooled spatial FDR < 0.05: 13/13
+Programs with adjusted pooled spatial FDR < 0.05: 7/13
+Programs with positive adjusted Moran's I in all six sections: 6/13
+Median adjusted-to-raw Moran's I ratio: 0.057
+Maximum absolute within-section score/QC Spearman correlation: 0.685
+Maximum observed layer eta-squared: 0.643
+Highest adjusted spatial program: Cytoplasmic Translation (mean adjusted Moran's I = 0.222, FDR = 0.0052)
+
+Validation checks passed:
+- The Script 45 scored AnnData and program coverage table were present.
+- All six tissue sections and all 13 programs were represented.
+- Spatial coordinates and QC covariates were finite.
+- Neighbor graphs were restricted to individual tissue sections.
+- Every spot had at least one spatial neighbor.
+- Raw and adjusted Moran's I values were calculated for all 78 sample-program combinations.
+- Permutations remained within tissue sections.
+- Pooled statistics equally weighted the six sections.
+- Raw and adjusted spatial p-values received separate BH correction.
+- The scored AnnData object was not overwritten.
+
+Interpretive scope:
+- Positive Moran's I indicates that similar program scores occur near one another.
+- Raw spatial organization can reflect cortical layers, RNA quality, biological state, or combinations of these factors.
+- Persistence after adjustment supports spatial organization beyond measured layer and QC variables.
+- Residual spatial patterns remain associative and do not establish mechanism or cell identity.
+- Programs can share genes and should not be interpreted as statistically independent biological mechanisms.
+
+Python version: 3.11.17
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+scikit-learn version: 1.9.1
+matplotlib version: 3.11.2
+
+Sample spatial statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_sample_spatial_statistics.csv
+Pooled spatial statistics: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_pooled_spatial_statistics.csv
+QC-correlation table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_qc_correlations.csv
+Spatial-graph audit: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_spatial_neighbor_graph_audit.csv
+Summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_developmental_program_spatial_statistics.png

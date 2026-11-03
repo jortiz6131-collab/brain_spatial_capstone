@@ -1,0 +1,36 @@
+analysis_lineage,developmental_group,total_cells,total_donors,median_cells_per_donor,minimum_cells_per_donor,maximum_cells_per_donor,donors_with_20_cells,donors_with_50_cells,donors_with_100_cells,eligible_exploratory_min3_donors_20_cells,eligible_preferred_min5_donors_20_cells,eligible_sensitivity_min3_donors_50_cells,eligible_sensitivity_min3_donors_100_cells
+Excitatory_neuron,Prenatal,269484,39,6383.0,658,35457,39,39,39,True,True,True,True
+Glia,Prenatal,50340,39,918.0,74,7055,39,39,38,True,True,True,True
+Interneuron,Prenatal,76919,39,1360.0,4,5435,38,38,38,True,True,True,True
+Microglia,Prenatal,3659,39,49.0,1,722,31,18,13,True,True,True,True
+Vascular,Prenatal,3638,39,49.0,2,507,29,19,10,True,True,True,True
+Excitatory_neuron,Neonatal and infancy,31081,11,2956.0,713,5509,11,11,11,True,True,True,True
+Glia,Neonatal and infancy,22327,11,1325.0,412,5581,11,11,11,True,True,True,True
+Interneuron,Neonatal and infancy,15202,11,1501.0,311,2171,11,11,11,True,True,True,True
+Microglia,Neonatal and infancy,2024,11,205.0,17,456,10,9,7,True,True,True,True
+Vascular,Neonatal and infancy,1546,11,92.0,4,460,9,7,5,True,True,True,True
+Excitatory_neuron,Early childhood,28356,18,1305.0,456,5267,18,18,18,True,True,True,True
+Glia,Early childhood,19890,18,894.0,4,2748,17,17,17,True,True,True,True
+Interneuron,Early childhood,13425,18,569.0,139,1724,18,18,18,True,True,True,True
+Microglia,Early childhood,2808,17,96.0,5,506,13,11,8,True,True,True,True
+Vascular,Early childhood,1980,18,70.0,1,397,13,10,8,True,True,True,True
+Excitatory_neuron,Middle childhood,12376,8,1661.0,114,3042,8,8,8,True,True,True,True
+Glia,Middle childhood,17589,8,2040.5,404,5184,8,8,8,True,True,True,True
+Interneuron,Middle childhood,5497,8,563.5,42,1446,8,7,7,True,True,True,True
+Microglia,Middle childhood,1945,8,295.5,6,506,6,6,5,True,True,True,True
+Vascular,Middle childhood,866,8,54.5,1,451,6,5,3,True,True,True,True
+Excitatory_neuron,Adolescence,14328,13,715.0,174,2511,13,13,13,True,True,True,True
+Glia,Adolescence,21439,13,1388.0,375,4008,13,13,13,True,True,True,True
+Interneuron,Adolescence,7048,13,450.0,83,1332,13,13,12,True,True,True,True
+Microglia,Adolescence,3259,13,234.0,28,457,13,12,10,True,True,True,True
+Vascular,Adolescence,1892,13,40.0,6,445,9,6,5,True,True,True,True
+Excitatory_neuron,Young adulthood,6132,6,1037.0,465,1610,6,6,6,True,True,True,True
+Glia,Young adulthood,18032,6,2228.0,1435,5631,6,6,6,True,True,True,True
+Interneuron,Young adulthood,3705,6,480.5,165,1284,6,6,6,True,True,True,True
+Microglia,Young adulthood,1924,6,250.0,133,635,6,6,6,True,True,True,True
+Vascular,Young adulthood,202,6,24.0,10,76,3,2,0,True,False,False,False
+Excitatory_neuron,Adult,7378,7,918.0,205,2374,7,7,7,True,True,True,True
+Glia,Adult,6443,7,656.0,321,2115,7,7,7,True,True,True,True
+Interneuron,Adult,3156,7,364.0,75,1314,7,7,6,True,True,True,True
+Microglia,Adult,257,7,38.0,3,87,4,2,0,True,False,False,False
+Vascular,Adult,269,7,42.0,1,73,5,3,0,True,True,True,False

@@ -1,0 +1,77 @@
+GSE220442 PCA, HARMONY, AND UMAP VALIDATION
+============================================
+
+Input normalized AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_qc_normalized.h5ad
+Output dimensionality AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_dimensionality.h5ad
+
+Spots represented: 23,787
+Genes retained: 36,601
+Highly variable genes used for PCA: 3,000
+Principal components calculated: 50
+PCs used for neighborhoods: 30
+Neighbors requested: 15
+Random seed: 42
+
+Integration design:
+- Harmony batch key: sample_id
+- Disease status was not supplied to Harmony.
+- Cortical-layer labels were not supplied to Harmony.
+- Normalized expression values were not altered.
+- Both uncorrected and Harmony coordinates were retained.
+- Harmony is restricted to visualization and exploratory neighborhoods.
+- Donor-level disease inference will use uncorrected expression-derived summaries.
+
+Uncorrected neighborhood audit:
+- Mean same-donor neighbor fraction: 0.971
+- Mean normalized donor entropy: 0.034
+- Mean same-disease neighbor fraction: 0.982
+- Mean same-layer neighbor fraction: 0.552
+
+Harmony neighborhood audit:
+- Mean same-donor neighbor fraction: 0.370
+- Mean normalized donor entropy: 0.613
+- Mean same-disease neighbor fraction: 0.633
+- Mean same-layer neighbor fraction: 0.446
+
+Strongest descriptive PC associations:
+- Donor: PC5 (eta-squared = 0.665)
+- Disease group: PC5 (eta-squared = 0.283)
+- Cortical layer: PC3 (eta-squared = 0.366)
+
+Validation checks passed:
+- The Script 43 normalized AnnData object was present and reopened.
+- The preserved raw-count layer was present.
+- All six donors and both disease groups were represented.
+- PCA was calculated using only the marked highly variable genes.
+- Scaling was performed on a temporary HVG copy.
+- The full normalized expression matrix was not modified.
+- PCA and Harmony coordinates were finite.
+- Harmony output orientation was checked explicitly.
+- Uncorrected and Harmony neighborhood graphs were saved separately.
+- Uncorrected and Harmony UMAP coordinates were saved separately.
+- Donor mixing and anatomical neighborhood preservation were quantified.
+- No spots or genes were removed during dimensionality reduction.
+
+Interpretive scope:
+- PCA associations are descriptive and are not disease hypothesis tests.
+- Harmony may attenuate true disease structure because donor and disease are partially related.
+- Harmony coordinates must not be used as expression values for disease comparisons.
+- Program scoring and disease testing will use normalized expression and donor-level summaries.
+- Author cortical-layer labels provide anatomical context but were not re-inferred.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+scikit-learn version: 1.9.1
+harmonypy version: 2.1.0
+matplotlib version: 3.11.2
+
+Dimensionality AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_dimensionality.h5ad
+PCA variance table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_pca_variance.csv
+PC association table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_pca_annotation_associations.csv
+PCA loading table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_pca_hvg_loadings.csv
+Neighbor audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_embedding_neighbor_audit.csv
+Embedding figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_raw_harmony_embedding_comparison.png
+PCA diagnostic figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_pca_diagnostics.png

@@ -1,0 +1,45 @@
+CELLxGENE PSEUDOBULK GLOBAL PCA VALIDATION
+==========================================
+
+INPUT DATA
+Original pseudobulk samples: 2,220
+Original genes: 17,631
+Samples retained at >=20 cells: 1,440
+H5AD and QC manifest aligned: True
+Raw-count library sizes matched manifest: True
+
+NORMALIZATION AND FEATURE SELECTION
+Normalization: log2(counts per million + 1)
+Gene scaling to unit variance: No
+Minimum gene detection requirement: 15 retained samples
+Genes passing detection requirement: 16,515
+Highly variable genes used for PCA: 2,000
+
+PCA RESULTS
+PC1 variance explained: 18.3878%
+PC2 variance explained: 10.0182%
+PC3 variance explained: 6.0956%
+PC4 variance explained: 5.6589%
+PC5 variance explained: 4.6700%
+PC6 variance explained: 3.7830%
+PC7 variance explained: 3.4323%
+PC8 variance explained: 3.0924%
+PC9 variance explained: 2.2094%
+PC10 variance explained: 2.1082%
+Cumulative variance explained by first 10 PCs: 59.4559%
+
+TECHNICAL ASSOCIATION REVIEW
+Strongest absolute Spearman correlation: Mean counts per cell with PC1, rho=-0.5561, p=1.12817e-117
+
+INTERPRETATION
+This is a global exploratory PCA across all retained cell types and developmental groups.
+Separation may reflect true cell-lineage, cell-type, developmental, and technical differences.
+No pseudobulk samples were automatically excluded based on the global PCA.
+Within-cell-type PCA will be used next to identify candidate samples requiring closer review.
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_global_pca_scores.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_global_pca_gene_loadings.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_pseudobulk_global_pca_technical_correlations.csv
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_pseudobulk_global_pca.png
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_pseudobulk_global_pca.pdf

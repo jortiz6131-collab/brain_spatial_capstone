@@ -1,0 +1,12 @@
+panel_id,panel_label,requested_gene_count,matched_gene_count,missing_gene_count,coverage_percent,requested_genes,matched_genes,missing_genes,constant_genes_excluded,score_available
+panel_radial_glia_and_neural_progenitors,Radial glia and neural progenitors,8,8,0,100.0,SOX2; PAX6; HES1; HES5; VIM; FABP7; SLC1A3; GLI3,SOX2; PAX6; HES1; HES5; VIM; FABP7; SLC1A3; GLI3,,,True
+panel_intermediate_progenitors,Intermediate progenitors,6,6,0,100.0,EOMES; HES6; NEUROG2; INSM1; NHLH1; NEUROD4,EOMES; HES6; NEUROG2; INSM1; NHLH1; NEUROD4,,,True
+panel_cycling_progenitors,Cycling progenitors,8,8,0,100.0,MKI67; TOP2A; CENPF; UBE2C; CDC20; PCNA; MCM2; MCM5,MKI67; TOP2A; CENPF; UBE2C; CDC20; PCNA; MCM2; MCM5,,,True
+panel_immature_and_migrating_neurons,Immature and migrating neurons,8,8,0,100.0,DCX; TUBB3; NEUROD1; NEUROD2; STMN2; GAP43; ROBO2; UNC5D,DCX; TUBB3; NEUROD1; NEUROD2; STMN2; GAP43; ROBO2; UNC5D,,,True
+panel_excitatory_neurons,Excitatory neurons,8,8,0,100.0,SLC17A7; SATB2; TBR1; BCL11B; CUX1; CUX2; FOXP2; CAMK2B,SLC17A7; SATB2; TBR1; BCL11B; CUX1; CUX2; FOXP2; CAMK2B,,,True
+panel_inhibitory_interneurons,Inhibitory interneurons,8,8,0,100.0,GAD1; GAD2; DLX1; DLX2; DLX5; DLX6; SLC6A1; ARX,GAD1; GAD2; DLX1; DLX2; DLX5; DLX6; SLC6A1; ARX,,,True
+panel_astroglial,Astroglial,7,6,1,85.71428571428571,GFAP; AQP4; ALDH1L1; S100B; SLC1A3; SOX9; GLUL,GFAP; ALDH1L1; S100B; SLC1A3; SOX9; GLUL,AQP4,,True
+panel_oligodendrocyte_lineage,Oligodendrocyte lineage,8,8,0,100.0,OLIG1; OLIG2; PDGFRA; CSPG4; SOX10; NKX2-2; MBP; PLP1,OLIG1; OLIG2; PDGFRA; CSPG4; SOX10; NKX2-2; MBP; PLP1,,,True
+panel_microglia,Microglia,8,8,0,100.0,AIF1; C1QA; C1QB; C1QC; CX3CR1; P2RY12; TYROBP; CSF1R,AIF1; C1QA; C1QB; C1QC; CX3CR1; P2RY12; TYROBP; CSF1R,,,True
+panel_endothelial,Endothelial,7,7,0,100.0,PECAM1; VWF; EMCN; KDR; CLDN5; RAMP2; EGFL7,PECAM1; VWF; EMCN; KDR; CLDN5; RAMP2; EGFL7,,,True
+panel_pericyte_and_mural,Pericyte and mural,8,7,1,87.5,RGS5; CSPG4; MCAM; PDGFRB; COL4A1; COL4A2; NOTCH3; DES,RGS5; CSPG4; MCAM; PDGFRB; COL4A1; COL4A2; NOTCH3,DES,,True

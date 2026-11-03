@@ -1,0 +1,50 @@
+CELLxGENE FINE-CELL-TYPE PSEUDOBULK VALIDATION
+================================================
+
+Dataset ID: 1a38e762-2465-418f-b81c-6a4bce261c34
+H5AD cells: 709,372
+H5AD genes: 17,631
+Annotation matches: 709,372
+
+PRIMARY ANALYSIS FILTERS
+Eligible assays: ["10x 3' v2", "10x 3' v3"]
+Eligible region class: Cortical region
+Detailed or approved broad annotation required: Yes
+Valid donor identifier required: Yes
+
+FINE PSEUDOBULK DESIGN
+Included cells: 676,416
+Included donors: 102
+Analysis lineages: 5
+Analysis cell types: 29
+Sample/tissue-level rows: 2,993
+Donor-level rows: 2,220
+
+ELIGIBILITY RULES
+Exploratory stage analysis: >=3 donors with >=20 cells
+Preferred stage analysis: >=5 donors with >=20 cells
+Sensitivity threshold 1: >=3 donors with >=50 cells
+Sensitivity threshold 2: >=3 donors with >=100 cells
+Pairwise temporal analysis: >=2 eligible developmental groups
+Multistage temporal analysis: >=3 eligible developmental groups
+
+TEMPORAL ELIGIBILITY RESULTS
+Pairwise-eligible cell types: 26
+Multistage-eligible cell types: 25
+Preferred pairwise-eligible cell types: 24
+
+DONOR METADATA VALIDATION
+Donors assigned to multiple developmental groups: 0
+Donors assigned to multiple development stages: 0
+Donors assigned multiple sex values: 0
+
+UNMAPPED METADATA
+Unmapped developmental stages: []
+Unmapped tissues: []
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_fine_pseudobulk_sample_design.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_fine_pseudobulk_donor_design.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_fine_celltype_stage_eligibility.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_lineage_stage_eligibility.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_fine_celltype_temporal_eligibility.csv

@@ -1,0 +1,5 @@
+rule_id,rule_label,min_total_counts,min_detected_genes,max_pct_mito,total_spots,spots_retained,spots_removed,retention_percent,spots_below_count_threshold,spots_below_gene_threshold,spots_above_mito_threshold
+technical_floor,Technical floor,500.0,200.0,25.0,1162,1161,1,99.91394148020655,1,0,0
+robust_mad,Data-driven MAD,1835.9008086479241,1001.7905212702993,11.223299901556967,1162,1125,37,96.815834767642,10,13,32
+balanced_fixed,Balanced fixed,2000.0,1000.0,15.0,1162,1148,14,98.79518072289157,13,13,3
+conservative_fixed,Conservative fixed,5000.0,2000.0,10.0,1162,1053,109,90.61962134251291,65,79,64

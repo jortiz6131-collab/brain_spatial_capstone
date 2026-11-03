@@ -1,0 +1,42 @@
+category,path,exists,size_bytes,size_human,readable,status,detail
+documentation,docs/report_ready_interpretations.md,True,15466,15.1 KiB,True,PASS,383 lines
+documentation,docs/analysis_decisions_log.md,True,8706,8.5 KiB,True,PASS,358 lines
+documentation,documentation/PROJECT_LOG.md,True,19715,19.3 KiB,True,PASS,382 lines
+cellxgene_table,results/tables/cellxgene_developmental_report_pathways_annotated.csv,True,13510,13.2 KiB,True,PASS,33 columns; sampled 5 rows
+cellxgene_validation,data/metadata/cellxgene_developmental_enrichment_validation.txt,True,1269,1.2 KiB,True,PASS,30 lines
+cellxgene_validation,data/metadata/cellxgene_final_analysis_scope_validation.txt,True,1975,1.9 KiB,True,PASS,61 lines
+gse262082_table,results/tables/gse262082_developmental_program_scores.csv,True,355850,347.5 KiB,True,PASS,17 columns; sampled 5 rows
+gse262082_table,results/tables/gse262082_developmental_program_spatial_statistics.csv,True,4210,4.1 KiB,True,PASS,19 columns; sampled 5 rows
+gse262082_validation,data/metadata/gse262082_preparation_validation.txt,True,1725,1.7 KiB,True,PASS,38 lines
+gse262082_validation,data/metadata/gse262082_filter_normalization_validation.txt,True,2120,2.1 KiB,True,PASS,45 lines
+gse262082_validation,data/metadata/gse262082_dimensionality_reduction_validation.txt,True,2023,2.0 KiB,True,PASS,38 lines
+gse262082_validation,data/metadata/gse262082_developmental_program_mapping_validation.txt,True,1977,1.9 KiB,True,PASS,33 lines
+gse262082_figure,results/figures/gse262082_developmental_program_spatial_summary.png,True,448224,437.7 KiB,True,PASS,5348 x 2071 pixels
+gse237183_table,results/tables/gse237183_developmental_program_gene_coverage.csv,True,4232,4.1 KiB,True,PASS,14 columns; sampled 5 rows
+gse237183_table,results/tables/gse237183_developmental_program_patient_group_statistics.csv,True,4309,4.2 KiB,True,PASS,17 columns; sampled 5 rows
+gse237183_table,results/tables/gse237183_developmental_program_qc_sensitivity.csv,True,6515,6.4 KiB,True,PASS,23 columns; sampled 5 rows
+gse237183_validation,data/metadata/gse237183_preparation_validation.txt,True,3900,3.8 KiB,True,PASS,59 lines
+gse237183_validation,data/metadata/gse237183_filter_normalization_validation.txt,True,2757,2.7 KiB,True,PASS,61 lines
+gse237183_validation,data/metadata/gse237183_embedding_validation.txt,True,3287,3.2 KiB,True,PASS,69 lines
+gse237183_validation,data/metadata/gse237183_developmental_program_validation.txt,True,4241,4.1 KiB,True,PASS,68 lines
+gse237183_validation,data/metadata/gse237183_developmental_program_qc_sensitivity_validation.txt,True,2570,2.5 KiB,True,PASS,49 lines
+gse237183_figure,results/figures/gse237183_developmental_program_patient_comparison.png,True,549733,536.8 KiB,True,PASS,5027 x 2044 pixels
+gse237183_figure,results/figures/gse237183_developmental_program_spatial_summary.png,True,666525,650.9 KiB,True,PASS,5776 x 2044 pixels
+gse237183_figure,results/figures/gse237183_developmental_program_qc_sensitivity.png,True,484719,473.4 KiB,True,PASS,5369 x 2366 pixels
+gse220442_table,results/tables/gse220442_developmental_program_gene_coverage.csv,True,4375,4.3 KiB,True,PASS,14 columns; sampled 5 rows
+gse220442_table,results/tables/gse220442_developmental_program_patient_statistics.csv,True,3979,3.9 KiB,True,PASS,18 columns; sampled 5 rows
+gse220442_table,results/tables/gse220442_developmental_program_pooled_spatial_statistics.csv,True,5358,5.2 KiB,True,PASS,22 columns; sampled 5 rows
+gse220442_validation,data/metadata/gse220442_preparation_validation.txt,True,2797,2.7 KiB,True,PASS,59 lines
+gse220442_validation,data/metadata/gse220442_qc_threshold_validation.txt,True,4452,4.3 KiB,True,PASS,77 lines
+gse220442_validation,data/metadata/gse220442_filter_normalize_validation.txt,True,4137,4.0 KiB,True,PASS,74 lines
+gse220442_validation,data/metadata/gse220442_dimensionality_validation.txt,True,3734,3.6 KiB,True,PASS,77 lines
+gse220442_validation,data/metadata/gse220442_developmental_program_validation.txt,True,4672,4.6 KiB,True,PASS,78 lines
+gse220442_validation,data/metadata/gse220442_developmental_program_spatial_validation.txt,True,3859,3.8 KiB,True,PASS,67 lines
+gse220442_figure,results/figures/gse220442_compartment_qc_normalization_summary.png,True,219033,213.9 KiB,True,PASS,3579 x 2165 pixels
+gse220442_figure,results/figures/gse220442_raw_harmony_embedding_comparison.png,True,4070143,3.9 MiB,True,PASS,3580 x 2166 pixels
+gse220442_figure,results/figures/gse220442_developmental_program_disease_summary.png,True,211920,207.0 KiB,True,PASS,3567 x 1969 pixels
+gse220442_figure,results/figures/gse220442_developmental_program_spatial_statistics.png,True,414768,405.0 KiB,True,PASS,3569 x 2557 pixels
+cross_dataset_table,results/tables/glioma_alzheimer_developmental_program_cross_dataset_summary.csv,True,6486,6.3 KiB,True,PASS,40 columns; sampled 5 rows
+cross_dataset_table,results/tables/glioma_alzheimer_developmental_program_cross_dataset_metrics.csv,True,674,674.0 B,True,PASS,18 columns; sampled 1 rows
+cross_dataset_validation,data/metadata/glioma_alzheimer_developmental_program_comparison_validation.txt,True,3663,3.6 KiB,True,PASS,62 lines
+cross_dataset_figure,results/figures/glioma_alzheimer_developmental_program_comparison.png,True,884199,863.5 KiB,True,PASS,5435 x 4547 pixels

@@ -1,0 +1,8 @@
+dataset,relative_path,identifier_column,metadata_rows,unique_metadata_ids,duplicate_metadata_ids,matched_metadata_rows,matched_h5ad_cells,metadata_match_percent,h5ad_coverage_percent
+all_rna,all/rna/meta.tsv,Cell_ID,709372,709372,0,709372,709372,100.0,100.0
+excitatory_neurons,ex-neu/rna/meta.tsv,Cell_ID,374463,374463,0,374463,374463,100.0,52.787958927050965
+glia,glia/rna/meta.tsv,Cell_ID,157603,157603,0,157603,157603,100.0,22.21725695403822
+interneurons,in/rna/meta.tsv,cellId,145184,145184,0,145184,145184,100.0,20.466553514939974
+microglia,mg/meta.tsv,Cell_ID,15957,15957,0,15957,15957,100.0,2.2494544470320226
+pericytes,per/meta.tsv,Cell_ID,2933,2933,0,2933,2933,100.0,0.4134643036375837
+endothelial,end/meta.tsv,cellId,5116,5116,0,5116,5116,100.0,0.7212012878997197

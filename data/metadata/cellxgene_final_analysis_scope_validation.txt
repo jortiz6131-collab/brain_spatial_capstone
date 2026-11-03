@@ -1,0 +1,61 @@
+CELLxGENE FINAL CELL-TYPE ANALYSIS SCOPE
+========================================
+
+PURPOSE
+Freeze the fine-cell-type eligibility rules before expression modeling and marker discovery.
+
+ELIGIBILITY DEFINITIONS
+Exploratory stage eligibility: at least 3 donors with at least 20 cells each.
+Preferred stage eligibility: at least 5 donors with at least 20 cells each.
+Pairwise temporal eligibility: at least 2 exploratory-eligible developmental groups.
+Multistage temporal eligibility: at least 3 exploratory-eligible developmental groups.
+
+FINAL TIER COUNTS
+Tier 1 primary specific cell types: 21
+Tier 2 broad-label sensitivity cell types: 3
+Tier 3 exploratory temporal cell types: 2
+Tier 4 descriptive-only populations: 3
+
+TIER 1: PRIMARY CELL-TYPE ANALYSIS
+Excitatory_neuron_L2_3
+Excitatory_neuron_L4
+Excitatory_neuron_L5
+Excitatory_neuron_L6
+Interneuron_CALB2
+Interneuron_CCK
+Interneuron_NOS
+Interneuron_PV
+Interneuron_PV_MP
+Interneuron_RELN
+Interneuron_SST
+Interneuron_SST_RELN
+Interneuron_SV2C
+Interneuron_VIP
+Astrocyte_fibrous
+Astrocyte_protoplasmic
+Oligodendrocyte
+Oligodendrocyte_progenitor
+Microglia
+Endothelial
+Pericyte
+
+TIER 2: BROAD-LABEL SENSITIVITY ANALYSIS
+Excitatory_neuron_unspecified
+Interneuron_unspecified
+Vascular_unspecified
+
+TIER 3: EXPLORATORY TEMPORAL ANALYSIS
+Excitatory_neuron_L5_6_IT
+Glial_progenitor
+
+TIER 4: DESCRIPTIVE DEVELOPMENTAL POPULATIONS
+Excitatory_neuron_progenitor
+Excitatory_neuron_subplate
+Interneuron_progenitor
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_analysis_scope.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_stage_summary.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_donor_coverage_matrix.csv
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_fine_celltype_donor_coverage_heatmap.png
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_fine_celltype_donor_coverage_heatmap.pdf

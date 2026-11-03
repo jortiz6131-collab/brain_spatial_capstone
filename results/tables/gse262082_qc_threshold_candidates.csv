@@ -1,0 +1,5 @@
+rule_id,rule_label,min_total_counts,min_detected_genes,max_pct_mito,purpose
+technical_floor,Technical floor,500.0,200.0,25.0,Minimal guardrails against clearly empty or damaged spots
+robust_mad,Data-driven MAD,1835.9008086479241,1001.7905212702993,11.223299901556967,Median plus or minus three scaled MAD values
+balanced_fixed,Balanced fixed,2000.0,1000.0,15.0,Moderate fixed thresholds for sensitivity comparison
+conservative_fixed,Conservative fixed,5000.0,2000.0,10.0,Strict thresholds used only as a sensitivity analysis

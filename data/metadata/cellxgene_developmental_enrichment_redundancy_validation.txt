@@ -1,0 +1,33 @@
+CELLXGENE DEVELOPMENTAL ENRICHMENT REDUNDANCY REDUCTION
+======================================================
+
+Input file: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_enrichment_significant.csv
+Input MD5: ed1ba1ba65e7aa890acf57503057128f
+Gene-overlap coefficient threshold: 0.80
+Maximum report pathways per query: 8
+Significant GO pathways reviewed: 43
+Directional queries represented: 3
+Nonredundant gene programs retained: 13
+Pathways collapsed as redundant: 30
+Pathways displayed in report figure: 13
+
+Per-query summary:
+- neonatal_vs_prenatal__lower: original= 2, nonredundant=2, collapsed= 0, plotted=2
+- early_childhood_vs_neonatal__lower: original=18, nonredundant=3, collapsed=15, plotted=3
+- adult_vs_prenatal__lower: original=23, nonredundant=8, collapsed=15, plotted=8
+
+Validation checks passed:
+- Required input fields were present and complete
+- Parsed overlap-gene counts matched overlap_size
+- Query/pathway keys were unique
+- Every original GO pathway was retained in the audit map
+- Every redundancy cluster contained exactly one representative
+- Every nonrepresentative met the overlap-coefficient threshold
+- Every representative had the minimum FDR in its cluster
+- Nonredundant gene-program keys were unique
+- Complete results remain separate from the reduced figure
+
+Redundancy map: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_enrichment_redundancy_map.csv
+Nonredundant gene programs: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_nonredundant_gene_programs.csv
+Report pathway table: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_report_pathways.csv
+Report figure: /home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_developmental_nonredundant_gobp_dotplot.png

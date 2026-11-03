@@ -1,0 +1,7 @@
+Author annotation membership audit
+Complete metadata cells: 709,372
+Detailed annotation cells: 701,256
+Unmatched cells: 8,116
+Detailed annotation coverage: 98.86%
+Duplicate detailed memberships: 0
+Detailed IDs absent from complete metadata: 0

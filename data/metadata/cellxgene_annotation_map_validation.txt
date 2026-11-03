@@ -1,0 +1,9 @@
+CELLxGENE author annotation-map validation
+Total cells: 709,372
+Unique cell identifiers: 709,372
+Detailed annotations: 701,256
+Broad-only annotations: 2,824
+Outlier cells excluded from primary analysis: 5,292
+Flagged source-label conflicts: 305,931
+Missing analysis cell types: 0
+Missing analysis lineages: 0

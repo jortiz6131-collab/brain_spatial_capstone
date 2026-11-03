@@ -1,0 +1,71 @@
+DATASET INFORMATION
+======================================================================
+
+title:
+Single-cell analysis of prenatal and postnatal human cortical development
+
+citation:
+Publication: https://doi.org/10.1126/science.adf0834 Dataset Version: https://datasets.cellxgene.cziscience.com/9d36ce17-291d-4c5c-8476-ab8200442ab9.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/bacccb91-066d-4453-b70e-59de0b4598cd
+
+batch_condition:
+['assay_ontology_term_id']
+
+schema_version:
+7.0.0
+
+schema_reference:
+https://github.com/chanzuckerberg/single-cell-curation/blob/main/schema/7.0.0/schema.md
+
+default_embedding:
+X_umap
+
+DATASET COUNTS
+======================================================================
+dataset
+Velmeshev    358663
+Ramos        186980
+Herring      154748
+Trevino        8981
+
+REGION COUNTS
+======================================================================
+region
+Frontoparietal cortex    178580
+BA9                      131913
+PFC                       61249
+cortex                    48237
+BA24                      44908
+BA22                      41225
+BA8                       39121
+temp                      24091
+cing                      21736
+BA13                      19633
+BA46                      16598
+BA10                      11393
+BA9/46                    10466
+Primary motor cortex       8400
+FIC                        8282
+FC                         7844
+LGE                        6448
+INS                        6238
+Cing                       5853
+CGE                        4698
+GE                         4126
+MGE                        3437
+ACC                        3310
+STG                        1586
+
+TISSUE_TYPE COUNTS
+======================================================================
+tissue_type
+tissue    709372
+
+CELL_TYPE COUNTS
+======================================================================
+cell_type
+neural cell                       537452
+astrocyte                          67868
+oligodendrocyte                    40875
+oligodendrocyte precursor cell     31392
+microglial cell                    15957
+unknown                            15828

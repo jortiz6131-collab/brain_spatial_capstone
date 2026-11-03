@@ -1,0 +1,29 @@
+developmental_group,analysis_tier,total_pseudobulk_samples,unique_donors_total,pseudobulk_samples_min20,pseudobulk_samples_min50,pseudobulk_samples_min100,median_cells_min20,median_raw_counts_min20,median_detected_genes_min20
+Prenatal,Tier 1: Primary cell-type analysis,421,39,201,125,78,71.0,241269.0,11146.0
+Prenatal,Tier 2: Broad-label sensitivity analysis,106,39,87,82,79,2140.0,5646926.0,14675.0
+Prenatal,Tier 3: Exploratory temporal analysis,43,39,39,36,34,434.0,638000.0,12982.0
+Prenatal,Tier 4: Descriptive developmental population,88,38,41,31,20,92.0,442860.0,11424.0
+Neonatal and infancy,Tier 1: Primary cell-type analysis,217,11,164,120,80,98.0,418403.0,12056.0
+Neonatal and infancy,Tier 2: Broad-label sensitivity analysis,30,11,24,21,20,914.0,4235151.0,14499.5
+Neonatal and infancy,Tier 3: Exploratory temporal analysis,16,11,5,4,3,136.0,173288.0,11159.0
+Neonatal and infancy,Tier 4: Descriptive developmental population,7,6,1,0,0,21.0,45149.0,7784.0
+Early childhood,Tier 1: Primary cell-type analysis,370,18,274,196,135,96.5,350559.0,11906.0
+Early childhood,Tier 2: Broad-label sensitivity analysis,46,18,25,20,18,405.0,1507804.0,13314.0
+Early childhood,Tier 3: Exploratory temporal analysis,29,17,10,2,0,28.0,279933.5,11558.5
+Early childhood,Tier 4: Descriptive developmental population,3,3,0,0,0,,,
+Middle childhood,Tier 1: Primary cell-type analysis,163,8,126,94,61,94.0,545447.0,12254.5
+Middle childhood,Tier 2: Broad-label sensitivity analysis,23,8,11,7,7,173.0,2751263.0,14033.0
+Middle childhood,Tier 3: Exploratory temporal analysis,11,8,4,2,1,54.5,851930.5,12523.0
+Middle childhood,Tier 4: Descriptive developmental population,2,2,0,0,0,,,
+Adolescence,Tier 1: Primary cell-type analysis,271,13,197,140,98,95.0,439580.0,12387.0
+Adolescence,Tier 2: Broad-label sensitivity analysis,36,13,21,18,14,150.0,535609.0,12904.0
+Adolescence,Tier 3: Exploratory temporal analysis,19,13,4,2,1,42.0,582277.0,12375.0
+Adolescence,Tier 4: Descriptive developmental population,1,1,0,0,0,,,
+Young adulthood,Tier 1: Primary cell-type analysis,124,6,94,68,46,95.0,701678.0,12520.0
+Young adulthood,Tier 2: Broad-label sensitivity analysis,17,6,6,5,5,244.5,2958306.5,13993.0
+Young adulthood,Tier 3: Exploratory temporal analysis,6,6,4,1,0,29.0,820382.0,12305.0
+Young adulthood,Tier 4: Descriptive developmental population,0,0,0,0,0,,,
+Adult,Tier 1: Primary cell-type analysis,144,7,92,61,35,74.0,236171.0,10981.0
+Adult,Tier 2: Broad-label sensitivity analysis,19,7,7,7,6,259.0,1828210.0,13726.0
+Adult,Tier 3: Exploratory temporal analysis,8,7,3,0,0,31.0,295089.0,10998.0
+Adult,Tier 4: Descriptive developmental population,0,0,0,0,0,,,

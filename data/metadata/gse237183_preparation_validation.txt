@@ -1,0 +1,59 @@
+GSE237183 VISIUM PREPARATION VALIDATION
+========================================
+
+GEO series: GSE237183
+Samples prepared: 19
+IDH-WT glioblastoma samples: 13
+IDH-mutant glioma samples: 6
+Unique patients represented: 11
+IDH-WT glioblastoma patients: 5
+IDH-mutant glioma patients: 6
+Total source-filtered spots: 39,566
+Spot-count range per sample: 955 to 3,464
+Gene counts represented: 33,538
+
+Per-sample preparation summary:
+- GSM7596587: 2,397 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 4,644.0; median genes 2,062.0
+- GSM7596588: 1,387 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 2,033.0; median genes 1,161.0
+- GSM7596589: 2,792 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 7,499.0; median genes 3,423.0
+- GSM7596590: 2,199 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 8,043.0; median genes 3,413.0
+- GSM7596591: 1,280 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 3,332.5; median genes 1,703.5
+- GSM7596592: 2,780 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 10,424.0; median genes 4,153.5
+- GSM7596593: 1,436 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 6,061.5; median genes 2,330.5
+- GSM7596594: 955 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 15,706.0; median genes 4,424.0
+- GSM7596595: 1,726 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 6,441.5; median genes 2,534.5
+- GSM7596596: 1,112 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 13,166.0; median genes 4,099.0
+- GSM7596597: 2,486 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 9,652.0; median genes 3,737.0
+- GSM7596598: 2,595 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 10,671.0; median genes 3,922.0
+- GSM7596599: 2,343 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 6,936.0; median genes 2,790.0
+- GSM7596600: 965 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 7,080.0; median genes 2,811.0
+- GSM7596601: 3,105 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 3,402.0; median genes 1,731.0
+- GSM7596602: 2,607 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 2,442.0; median genes 1,355.0
+- GSM7596603: 2,637 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 1,633.0; median genes 933.0
+- GSM7596604: 1,300 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 1,875.0; median genes 1,004.0
+- GSM7596605: 3,464 spots x 33,538 genes; 4,992 coordinate barcodes; median counts 2,027.5; median genes 928.5
+
+Validation checks passed:
+- All 19 expected samples were represented in the design and download manifest.
+- Every sample retained all 10 inventoried GEO source files.
+- HDF5 matrices contained finite, nonnegative integer counts.
+- HDF5 dimensions agreed with the Matrix Market, barcode, and feature files.
+- HDF5 barcode and gene-identifier orders agreed with the TSV files.
+- Every matrix barcode matched a full-resolution spatial coordinate.
+- Low-resolution tissue images and Space Ranger scale factors were loaded.
+- Original gene symbols and gene identifiers were retained.
+- Raw source counts were preserved in both X and layers['counts'].
+- Initial descriptive spot-level QC metrics were calculated.
+- No additional spot filtering, gene filtering, normalization, or transformation was performed.
+- Every saved AnnData object was reopened and structurally verified.
+- Patient identifiers were retained for patient-aware downstream inference.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+h5py version: 3.16.0
+
+Prepared AnnData directory: /home/josue/projects/brain_spatial_capstone/data/processed/GSE237183/source_filtered_samples
+Sample summary table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_source_filtered_sample_summary.csv

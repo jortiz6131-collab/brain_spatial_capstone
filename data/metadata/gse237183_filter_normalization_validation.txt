@@ -1,0 +1,61 @@
+GSE237183 FILTERING AND NORMALIZATION VALIDATION
+================================================
+
+Selected QC rule: sample_adaptive_mad
+Samples processed: 19
+Source spots: 39,566
+Retained spots: 36,808
+Removed spots: 2,758
+Overall spot retention: 93.0%
+Source genes: 33,538
+Genes retained: 21,942
+Dataset-wide minimum detected spots per gene: 10
+Normalization target: 10,000 counts per spot
+Expression transformation: log1p
+Raw counts preserved in: layers['counts']
+
+Per-sample retained spots:
+- GSM7596587: retained 2,195 of 2,397 spots
+- GSM7596588: retained 1,307 of 1,387 spots
+- GSM7596589: retained 2,636 of 2,792 spots
+- GSM7596590: retained 2,035 of 2,199 spots
+- GSM7596591: retained 1,266 of 1,280 spots
+- GSM7596592: retained 2,580 of 2,780 spots
+- GSM7596593: retained 1,347 of 1,436 spots
+- GSM7596594: retained 886 of 955 spots
+- GSM7596595: retained 1,676 of 1,726 spots
+- GSM7596596: retained 1,066 of 1,112 spots
+- GSM7596597: retained 2,362 of 2,486 spots
+- GSM7596598: retained 2,488 of 2,595 spots
+- GSM7596599: retained 1,977 of 2,343 spots
+- GSM7596600: retained 894 of 965 spots
+- GSM7596601: retained 2,991 of 3,105 spots
+- GSM7596602: retained 2,443 of 2,607 spots
+- GSM7596603: retained 2,212 of 2,637 spots
+- GSM7596604: retained 1,212 of 1,300 spots
+- GSM7596605: retained 3,235 of 3,464 spots
+
+Validation checks passed:
+- All 19 source AnnData objects and their counts layers were present.
+- The selected sample-adaptive QC mask reconciled with the audit table.
+- Exactly 36,808 of 39,566 source-filtered spots were retained.
+- Gene identifier and symbol order matched across all samples.
+- A shared gene set was selected using detection across all retained spots.
+- Every normalized sample retained the same genes in the same order.
+- Raw counts remained finite, nonnegative, and integer-valued.
+- Raw counts were preserved before normalization and log transformation.
+- Normalized log1p expression values were finite and nonnegative.
+- Spatial coordinates, images, scale factors, and patient metadata were retained.
+- Every saved AnnData object was reopened and structurally verified.
+- No sample was excluded from the study.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+
+Normalized AnnData directory: /home/josue/projects/brain_spatial_capstone/data/processed/GSE237183/qc_normalized_samples
+Sample summary table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_filter_normalization_summary.csv
+Gene detection table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_gene_detection_summary.csv
+Summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_filter_normalization_summary.png

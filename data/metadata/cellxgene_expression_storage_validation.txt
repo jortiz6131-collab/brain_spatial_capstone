@@ -1,0 +1,60 @@
+CELLxGENE EXPRESSION STORAGE VALIDATION
+=======================================
+
+H5AD path: /home/josue/projects/brain_spatial_capstone/data/raw/cellxgene/1a38e762-2465-418f-b81c-6a4bce261c34.h5ad
+Cells: 709,372
+Genes: 17,631
+AnnData layers: []
+Raw object present: True
+
+FEATURE METADATA
+Variable-index name: None
+Variable metadata columns: ['feature_is_filtered', 'feature_name', 'feature_reference', 'feature_biotype', 'feature_length', 'feature_type']
+Gene-symbol column detected: feature_name
+Example gene identifiers: ['ENSG00000234661', 'ENSG00000154764', 'ENSG00000134121', 'ENSG00000227110', 'ENSG00000144635', 'ENSG00000131379', 'ENSG00000206559', 'ENSG00000227588', 'ENSG00000230830', 'ENSG00000070950']
+Example gene symbols: ['CHL1-AS1', 'WNT7A', 'CHL1', 'LMCD1-AS1', 'DYNC1LI1', 'C3orf20', 'ZCWPW2', 'CNTN4-AS2', 'ARPP21-AS1', 'RAD18']
+
+MATRIX INSPECTION RESULTS
+
+Matrix: adata.X
+Matrix object type: _CSRDataset
+Sample storage type: csr_matrix
+Data type: float32
+Shape: (709372, 17631)
+Sampled cells: 50
+Sampled nonzero values: 82,413
+Minimum nonzero value: 0.3842671513557434
+Maximum nonzero value: 7.282310485839844
+All values finite: True
+All values nonnegative: True
+Integer-like nonzero values: False
+Fractional sampled values: 82,413
+Maximum distance from integer: 0.4998652935028076
+Minimum sampled cell total: 1066.5848388671875
+Median sampled cell total: 2467.5947265625
+Maximum sampled cell total: 3872.358642578125
+
+Matrix: adata.raw.X
+Matrix object type: _CSRDataset
+Sample storage type: csr_matrix
+Data type: float32
+Shape: (709372, 17631)
+Sampled cells: 50
+Sampled nonzero values: 82,413
+Minimum nonzero value: 1.0
+Maximum nonzero value: 1776.0
+All values finite: True
+All values nonnegative: True
+Integer-like nonzero values: True
+Fractional sampled values: 0
+Maximum distance from integer: 0.0
+Minimum sampled cell total: 425.0
+Median sampled cell total: 2190.0
+Maximum sampled cell total: 20337.0
+
+RAW-COUNT CANDIDATE MATRICES
+['adata.raw.X']
+
+INTERPRETATION RULE
+A raw-count candidate must contain finite, nonnegative, integer-like expression values.
+The final source matrix must be confirmed before pseudobulk aggregation.

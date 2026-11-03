@@ -1,0 +1,7 @@
+policy,disease_group,spots_evaluated,spots_retained,spots_removed,retention_percentage
+permissive,control,12668,11614,1054,91.67982317650774
+permissive,AD,12625,12164,461,96.34851485148515
+balanced,control,12668,11214,1454,88.52226081465109
+balanced,AD,12625,11980,645,94.89108910891089
+stringent,control,12668,10977,1691,86.65140511525102
+stringent,AD,12625,11775,850,93.26732673267327

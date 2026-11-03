@@ -1,0 +1,32 @@
+GSE262082 DEVELOPMENTAL GENE INTERPRETATION AUDIT
+=================================================
+
+Individual developmental-program genes reviewed: 73
+Genes eligible before statistical and detection filtering: 32
+Genes selected for the spatial figure: 12
+Minimum detection fraction: 0.05
+Required spatial significance: Moran's I FDR < 0.05 and Moran's I > 0
+
+Interpretation-class counts:
+- ribosomal_prefix: 36
+- eligible_neurodevelopmental_candidate: 32
+- broad_expression_caution: 3
+- previous_pathway_caution: 1
+- ribosomal_fusion: 1
+
+UBA52 classification: ribosomal_fusion
+Selected spatial genes: NEUROD6; STMN1; STMN2; TUBA1A; SOX4; TUBB2B; SLIT1; HDAC2; IGF2BP2; TUBB2A; NREP; CRMP1
+
+Validation checks passed:
+- Every input gene received exactly one interpretation class.
+- RPL/RPS-prefix genes were retained in the audit but excluded from the main figure.
+- UBA52, FAU and RPS27A were recognized as ribosomal-fusion genes when present.
+- Broad-expression caution genes remained in the complete audit table.
+- MYL6 remained available but was excluded under the prior pathway-caution rule.
+- Selected genes met detection, positive-Moran and FDR requirements.
+- Program diversity was favored before remaining positions were filled by Moran's I.
+- No complete individual-gene statistical result was deleted or overwritten.
+
+Complete interpretation audit: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_gene_interpretation_audit.csv
+Selected developmental-gene table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_selected_spatial_developmental_genes.csv
+Developmental-gene spatial figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_selected_developmental_gene_spatial_maps.png

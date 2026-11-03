@@ -1,0 +1,33 @@
+GSE262082 DEVELOPMENTAL PROGRAM SPATIAL MAPPING VALIDATION
+===========================================================
+
+Programs supplied: 13
+Programs scored: 13
+Minimum matched genes required: 3
+Median gene coverage: 100.0%
+Spots scored: 1,148
+Within-section neighbors per spot requested: 6
+Section-stratified permutations per program: 499
+
+Programs with Moran's I FDR < 0.05: 13
+Programs with section-association FDR < 0.05: 13
+Highest Moran's I program: Cytoplasmic Translation
+Highest Moran's I: 0.660
+
+Validation checks passed:
+- The CELLxGENE nonredundant program table was present.
+- Program genes were matched against unique spatial gene symbols.
+- Scores used log-normalized expression and equal gene weighting.
+- Spatial neighbors were constructed only within computational sections.
+- Moran's I permutations were restricted within section.
+- Spatial and section-association p-values received separate BH correction.
+- Spot-level scores, coverage, statistics and section means were saved.
+- All program scores were retained in the output AnnData object.
+
+Scored AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_program_scores.h5ad
+Gene coverage table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_program_gene_coverage.csv
+Spot-level score table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_program_scores.csv
+Spatial-statistics table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_program_spatial_statistics.csv
+Section-means table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_developmental_program_section_means.csv
+Spatial maps: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_developmental_program_spatial_maps.png
+Statistical summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_developmental_program_spatial_summary.png

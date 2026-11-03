@@ -1,0 +1,23 @@
+CELLXGENE EDGER DEVELOPMENTAL PAIRWISE ANALYSIS
+================================================
+Saved cell-type models reviewed: 21
+Planned contrasts per cell type: 8
+Minimum unique donors required in each compared stage: 3
+Eligible cell-type contrasts: 135
+Ineligible cell-type contrasts: 33
+Gene-cell-type-contrast tests: 1,232,586
+Within-contrast FDR-significant tests: 40,358
+Candidate markers at within-contrast FDR < 0.05 and |log2FC| >= 1: 25,211
+Candidate markers after cell-type-wide pairwise correction: 20,790
+Candidate markers after global pairwise correction: 20,769
+
+Eligible contrasts by evidence scope:
+- exploratory: 37
+- primary: 80
+- secondary: 18
+
+Ineligible contrast reasons:
+- both stages have fewer than 3 donors: 2
+- comparison stage has fewer than 3 donors: 14
+- reference stage absent: 12
+- reference stage has fewer than 3 donors: 5

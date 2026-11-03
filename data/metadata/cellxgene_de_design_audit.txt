@@ -1,0 +1,20 @@
+CELLxGENE DEVELOPMENTAL DE DESIGN AUDIT
+========================================
+Input manifest: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_analysis_manifest.csv
+Manifest rows: 2,220
+Core rows: 1,388
+Core Tier 1 rows: 1,139
+Tier 1 cell types: 21
+Tier 1 donors: 100
+Cell types with all seven stages: 15
+
+Full-rank candidate models (number of Tier 1 cell types):
+- stage_only: 21/21
+- stage_plus_sex: 21/21
+- stage_plus_sex_assay: 21/21
+- stage_plus_sex_assay_region: 0/21
+
+Interpretation:
+- Full rank means all included coefficients are mathematically estimable.
+- Cramer's V describes association strength; it is not an exclusion rule.
+- This audit does not select the final edgeR formula or remove samples.

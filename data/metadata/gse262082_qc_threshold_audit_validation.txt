@@ -1,0 +1,32 @@
+GSE262082 QC THRESHOLD SENSITIVITY AUDIT
+==========================================
+
+Input object: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_raw.h5ad
+Spots evaluated: 1,162
+Candidate rules evaluated: 4
+
+Data-driven MAD cutoffs:
+- Minimum total counts: 1,835.9
+- Minimum detected genes: 1,001.8
+- Maximum mitochondrial percentage: 11.22
+
+Retention summary:
+- Technical floor: retained 1,161 of 1,162 spots (99.9%); removed 1
+- Data-driven MAD: retained 1,125 of 1,162 spots (96.8%); removed 37
+- Balanced fixed: retained 1,148 of 1,162 spots (98.8%); removed 14
+- Conservative fixed: retained 1,053 of 1,162 spots (90.6%); removed 109
+
+Validation checks passed:
+- The analysis-ready raw AnnData object was present.
+- Required QC and spatial fields were present.
+- Four candidate QC strategies were evaluated.
+- Retained and removed spot counts reconciled for every rule.
+- Per-spot pass/fail decisions were saved for auditability.
+- No spots were filtered and the input AnnData object was not modified.
+- Spatial removal maps were generated for visual review.
+
+Threshold table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_qc_threshold_candidates.csv
+Sensitivity summary: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_qc_sensitivity_summary.csv
+Per-spot audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_spot_qc_filter_audit.csv
+Distribution figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_qc_threshold_distributions.png
+Spatial audit figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_qc_threshold_spatial_audit.png

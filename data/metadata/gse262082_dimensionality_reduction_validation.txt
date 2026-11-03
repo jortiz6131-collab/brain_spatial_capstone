@@ -1,0 +1,38 @@
+GSE262082 DIMENSIONALITY REDUCTION VALIDATION
+===============================================
+
+Input spots: 1,148
+Input genes: 18,795
+Highly variable genes used for PCA: 3,000
+PCA components calculated: 50
+PCs used for expression neighbors: 30
+Expression neighbors per spot: 15
+PC1 variance explained: 5.95%
+PC2 variance explained: 2.01%
+First 10 PCs cumulative variance: 13.99%
+Maximum absolute PC1-PC10/QC Spearman correlation: 0.671
+
+Coordinate-based section labels:
+- Spatial_section_1: 336 spots
+- Spatial_section_2: 316 spots
+- Spatial_section_3: 324 spots
+- Spatial_section_4: 172 spots
+Coordinate clustering silhouette score: 0.417
+Caution: section labels are computational spatial regions and are not donor or gestational-age assignments.
+
+Validation checks passed:
+- The normalized AnnData object and HVG annotations were present.
+- PCA used only the 3,000 scaled highly variable genes.
+- Full-gene PCA loadings and spot scores were stored.
+- An expression-neighbor graph and UMAP were generated reproducibly.
+- Exactly four coordinate-based section labels were assigned.
+- PCA correlations with sequencing-depth QC measures were quantified.
+- The saved object retained PCA, UMAP and section labels.
+
+Embedding AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_embedding.h5ad
+PCA variance table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_pca_variance.csv
+PCA-QC correlation table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_pca_qc_correlations.csv
+Section assignments: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_spatial_section_assignments.csv
+Section summary: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_spatial_section_summary.csv
+Overview figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_pca_umap_overview.png
+Spatial section figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_spatial_section_labels.png

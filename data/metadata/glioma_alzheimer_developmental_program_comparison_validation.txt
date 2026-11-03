@@ -1,0 +1,62 @@
+GLIOMA-ALZHEIMER DEVELOPMENTAL-PROGRAM CROSS-DATASET VALIDATION
+================================================================
+
+Glioma patient input: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_patient_means.csv
+Glioma disease-statistics input: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_patient_group_statistics.csv
+Glioma spatial input: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_qc_sensitivity.csv
+Alzheimer donor input: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_equal_layer_patient_means.csv
+Alzheimer disease-statistics input: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_patient_statistics.csv
+Alzheimer spatial input: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_developmental_program_pooled_spatial_statistics.csv
+
+Study representation:
+- Glioma: 11 patients (5 IDH-WT and 6 IDH-mutant).
+- Alzheimer study: 6 donors (3 AD and 3 controls).
+- Shared developmental programs: 13.
+- Query labels agreed across studies: False.
+- Program labels agreed across studies: False.
+- Matched-gene counts agreed across studies: True.
+
+Disease-effect comparison:
+- Glioma orientation: IDH-WT minus IDH-mutant Hedges g.
+- Alzheimer orientation: AD minus control Hedges g.
+- Same-direction effects: 5/13.
+- Descriptive effect Spearman rho: -0.505 (nominal p = 0.0780).
+- Descriptive effect Pearson r: -0.240 (nominal p = 0.4300).
+- Glioma disease-comparison FDR < 0.05: 0/13.
+- Alzheimer disease-comparison FDR < 0.05: 0/13.
+
+Spatial comparison:
+- Glioma statistics were adjusted for within-section spot-level QC.
+- Alzheimer statistics were adjusted for cortical layer and spot-level QC.
+- Descriptive spatial Spearman rho: 0.764 (nominal p = 0.0024).
+- Descriptive spatial Pearson r: 0.961 (nominal p = 0.0000).
+- Adjusted spatial FDR < 0.05 in both studies: 7/13.
+- Positive in every evaluated section in both studies: 4/13.
+- Highest shared spatial rank: P03 — Cytoplasmic Translation.
+
+Validation checks passed:
+- All six required input tables were present and readable.
+- Every summary table contained exactly programs 1 through 13 once.
+- Programs were matched by numeric ID, preserving duplicate biological labels.
+- Saved glioma effects were reproduced from 11 patient means.
+- Saved Alzheimer effects were reproduced from 6 donor means.
+- Disease comparisons used biological replicates, not spots.
+- Prior expression matrices and result tables were not overwritten.
+
+Interpretive scope:
+- The clinical contrasts differ and were not pooled into one disease test.
+- Cross-study correlations summarize direction and rank concordance only.
+- Spatial adjustment differs between studies, so absolute Moran's I values are not exchangeable.
+- Scores are relative within each study and do not establish fetal cell identity.
+- Programs share genes and are not statistically independent mechanisms.
+- Findings are associative and require independent biological validation.
+
+Python version: 3.11.17
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+matplotlib version: 3.11.2
+
+Cross-dataset table: /home/josue/projects/brain_spatial_capstone/results/tables/glioma_alzheimer_developmental_program_cross_dataset_summary.csv
+Metrics table: /home/josue/projects/brain_spatial_capstone/results/tables/glioma_alzheimer_developmental_program_cross_dataset_metrics.csv
+Comparison figure: /home/josue/projects/brain_spatial_capstone/results/figures/glioma_alzheimer_developmental_program_comparison.png

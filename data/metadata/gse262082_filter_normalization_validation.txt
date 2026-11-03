@@ -1,0 +1,45 @@
+GSE262082 FILTERING AND NORMALIZATION VALIDATION
+=================================================
+
+Selected QC rule: balanced_fixed
+QC thresholds:
+- Minimum total counts: 2,000
+- Minimum detected genes: 1,000
+- Maximum mitochondrial percentage: 15
+
+Spots before filtering: 1,162
+Spots retained: 1,148
+Spots removed: 14
+Spot retention: 98.8%
+
+Source gene features: 58,735
+Unique gene symbols after collapsing: 57,189
+Source features merged into duplicate-symbol groups: 1,546
+Genes removed because detected in fewer than 3 spots: 38,394
+Genes retained: 18,795
+Highly variable genes selected: 3,000
+
+Normalization target: 10,000 counts per spot
+Expression transformation: log1p
+Median retained raw library size: 16,903.0
+Raw counts preserved in: layers['counts']
+
+Validation checks passed:
+- Balanced QC thresholds matched the audited threshold table.
+- All raw expression barcodes were represented in the QC audit.
+- The retained spot count matched the balanced-rule audit.
+- Original gene symbols and Ensembl IDs were recovered from the 10x file.
+- Gene identifiers were aligned between HDF5 and AnnData.
+- Features sharing a gene symbol were summed reproducibly.
+- Final gene symbols were unique.
+- Genes detected in fewer than three spots were removed.
+- Raw counts were preserved before normalization.
+- Library-size normalization and log1p transformation were completed.
+- Highly variable genes were identified using the Seurat dispersion method.
+- The saved AnnData dimensions and counts layer were verified.
+
+Analysis-ready AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE262082/gse262082_spatial_qc_normalized.h5ad
+Gene-symbol collapse map: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_gene_symbol_collapse_map.csv
+Highly variable genes: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_highly_variable_genes.csv
+Summary table: /home/josue/projects/brain_spatial_capstone/results/tables/gse262082_qc_normalization_summary.csv
+Summary figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse262082_filter_normalization_summary.png

@@ -228,3 +228,155 @@ annotations should therefore be inspected before expression testing.
 These findings will support the Methods sections describing cohort selection,
 sample eligibility, developmental-group construction, statistical units,
 covariates, sensitivity analyses, and study limitations.
+
+
+## October 22, 2026 — Major Step 4 completed: CELLxGENE annotation harmonization and pseudobulk analysis design
+
+### Work completed
+
+- Audited and integrated the original author-provided cell annotations with the standardized CELLxGENE metadata.
+- Verified that all 709,372 CELLxGENE cells matched the annotation map.
+- Obtained detailed author annotations for 701,256 cells.
+- Defined 704,080 cells as eligible before assay and cortical-region filtering.
+- Excluded 5,292 cells labeled as outliers or outside the primary analysis scope.
+- Preserved raw author labels and annotation-review flags for reproducibility.
+- Restricted the primary analysis to cortical samples generated with 10x 3' v2 or 10x 3' v3 assays.
+- Retained 676,416 cells from 102 independent donors.
+- Organized the retained cells into 5 major lineages and 29 analysis cell types across 7 developmental groups.
+- Aggregated cell counts at the donor level to prevent multiple cells from the same donor from being treated as independent biological replicates.
+- Evaluated donor eligibility using thresholds of 20, 50, and 100 cells per donor and cell type.
+- Finalized the cell-type analysis scope before expression modeling.
+- Created a report-ready heatmap showing donor coverage by cell type and developmental group.
+
+### Developmental groups
+
+The final design included the following donor distribution:
+
+- Prenatal: 39 donors
+- Neonatal and infancy: 11 donors
+- Early childhood: 18 donors
+- Middle childhood: 8 donors
+- Adolescence: 13 donors
+- Young adulthood: 6 donors
+- Adult: 7 donors
+
+### Final analysis tiers
+
+- Tier 1 — Primary cell-type analysis: 21 specifically annotated cell types with preferred donor replication.
+- Tier 2 — Broad-label sensitivity analysis: 3 well-replicated but nonspecific cell categories.
+- Tier 3 — Exploratory temporal analysis: 2 cell types that met the minimum temporal-comparison threshold but had weaker preferred-level replication.
+- Tier 4 — Descriptive developmental populations: 3 populations that lacked sufficient donor replication across multiple developmental groups.
+
+Twenty-six cell types qualified for at least one exploratory pairwise developmental comparison, and 25 qualified for multistage analysis. Twenty-four cell types met the preferred pairwise replication requirement.
+
+### Analysis decisions
+
+Tier 1 cell types will be used for the primary temporal marker and transcriptional-program analyses. Tier 2 populations will be retained for lineage-level sensitivity analyses but will not be interpreted as precise cellular subtypes. Tier 3 populations will be analyzed separately and clearly labeled exploratory. Tier 4 populations will be used only for descriptive or stage-restriction analyses and will not undergo formal temporal differential-expression testing.
+
+### Statistical rationale
+
+The donor, rather than the individual cell, was defined as the independent biological replicate. This prevents pseudoreplication, in which thousands of cells from a small number of donors could incorrectly appear to provide a large statistical sample size. Eligibility rules were fixed before marker discovery to reduce selective reporting and improve reproducibility.
+
+### Important limitations
+
+- Donor representation is uneven across developmental groups, with substantially more prenatal samples than young-adult or adult samples.
+- Several author annotations remained broad or ambiguous and were therefore assigned to sensitivity analyses.
+- Some developmentally restricted progenitor populations contained many cells but were observed in too few adequately replicated stages for formal temporal testing.
+- Sensitivity analyses using higher minimum-cell thresholds will be needed to assess whether results depend on low-count donor pseudobulks.
+
+### Reproducible outputs
+
+Scripts completed:
+
+- `scripts/04_assess_author_annotations.py`
+- `scripts/05_audit_author_annotation_membership.py`
+- `scripts/06_build_author_annotation_map.py`
+- `scripts/07_assess_fine_pseudobulk_eligibility.py`
+- `scripts/08_finalize_celltype_analysis_scope.py`
+
+Key outputs:
+
+- `data/processed/cellxgene_author_annotation_map.csv.gz`
+- `results/tables/cellxgene_fine_pseudobulk_sample_design.csv`
+- `results/tables/cellxgene_fine_pseudobulk_donor_design.csv`
+- `results/tables/cellxgene_final_analysis_scope.csv`
+- `results/tables/cellxgene_final_stage_summary.csv`
+- `results/tables/cellxgene_final_donor_coverage_matrix.csv`
+- `results/figures/cellxgene_fine_celltype_donor_coverage_heatmap.png`
+- `results/figures/cellxgene_fine_celltype_donor_coverage_heatmap.pdf`
+- `data/metadata/cellxgene_final_analysis_scope_validation.txt`
+
+### Plain-language explanation
+
+This step determined which brain cell types have enough independent human donors to support reliable comparisons across development. Although the dataset contains hundreds of thousands of cells, cells from the same person are not independent samples. The analysis therefore counted donors within each cell type and developmental stage and separated the cell types into primary, sensitivity, exploratory, and descriptive groups. This creates a defensible statistical plan before testing genes or pathways.
+
+### Report-ready methods summary
+
+Author-provided cellular annotations were reconciled with standardized CELLxGENE metadata and evaluated for completeness, uniqueness, and biological consistency. Primary analyses were restricted to cortical samples generated using 10x Genomics 3′ v2 or v3 assays. Cell counts were aggregated by donor, developmental group, and cell type to define donor-level pseudobulk eligibility. An exploratory cell-type–stage combination required at least three donors with at least 20 cells each, whereas preferred eligibility required at least five qualifying donors. Cell types were assigned prospectively to primary, sensitivity, exploratory, or descriptive analysis tiers according to their donor coverage across developmental groups.
+
+### Figure caption draft
+
+**Figure X. Donor coverage across fine cell types and developmental groups.** Each value represents the number of independent donors contributing at least 20 cells to the corresponding cell-type and developmental-group combination. Green indicates preferred coverage of at least five donors, orange indicates exploratory coverage of three to four donors, red indicates insufficient coverage of one to two donors, and gray indicates that no donors met the cell-count threshold. Horizontal lines separate major cellular lineages.
+
+### Next major step
+
+Construct donor-level pseudobulk gene-expression matrices for the finalized cell-type tiers, perform expression-level quality control and normalization, and prepare the statistical models for identifying temporally regulated genes and transcriptional programs.
+
+
+
+## October 23, 2026 — Major Step 5: Pseudobulk Construction and Quality Control
+
+**Time spent:** Approximately 2.5 hours
+
+### Work completed
+
+- Confirmed that `adata.raw.X` contained the integer raw counts required for pseudobulk analysis.
+- Aggregated 676,416 eligible CELLxGENE cells into 2,220 donor-by-cell-type pseudobulk profiles across 17,631 genes.
+- Verified exact count conservation between the single-cell input and pseudobulk output.
+- Applied the locked minimum requirement of 20 cells per donor and cell type.
+- Retained 1,440 profiles for QC and 1,398 Tier 1–3 profiles for formal analysis.
+- Normalized expression using log2 counts per million and performed global PCA using 2,000 variable genes.
+- Found that global PCA primarily represented cell-lineage differences rather than developmental-stage differences.
+- Performed separate PCA and technical diagnostics for 26 cell types.
+- Flagged 37 profiles for review without automatically removing them.
+- Identified donor 1547 as a systematic low-complexity donor across multiple cell types.
+- Created three final analysis cohorts:
+  - Core analysis: 1,388 profiles
+  - Full-retention sensitivity analysis: 1,398 profiles
+  - Strict-QC sensitivity analysis: 1,357 profiles
+- Finalized a reproducible sample manifest containing all inclusion, exclusion, tier, and sensitivity-analysis flags.
+- Preserved the original raw-count H5AD without deleting or overwriting data.
+
+### Key decision
+
+Donor 1547 was excluded from the core analysis because its expression profiles consistently ranked near the bottom of the within-cell-type distributions for sequencing depth and gene detection. The donor remains available in the full-retention sensitivity cohort so that later results can be tested for robustness.
+
+### Scripts completed
+
+- `09_inspect_expression_storage.py`
+- `10_build_cellxgene_pseudobulk_counts.py`
+- `11_qc_cellxgene_pseudobulk.py`
+- `12_run_cellxgene_global_pca.py`
+- `13_run_within_celltype_pca.py`
+- `14_finalize_cellxgene_analysis_manifest.py`
+
+### Next step
+
+Begin developmental-stage differential-expression and transcriptional-program analysis using the finalized core cohort, followed by comparison with the GEO glioma and neurodegenerative datasets.
+
+
+## October 28, 2026 — Major Step 6: Developmental marker prioritization
+
+- Installed the R.utils dependency required to read compressed edgeR result files.
+- Created and ran Script 19, `19_prioritize_developmental_markers.R`.
+- Validated 25,211 developmental marker associations from Script 18.
+- Applied high-confidence criteria: global BH FDR < 0.05, |log2FC| >= 1, and logCPM >= 3.
+- Retained 18,437 high-confidence associations representing 5,414 genes.
+- Identified 447 direction-consistent gene–contrast program candidates representing 323 genes.
+- Identified 640 conservative cell-type-specific candidates.
+- Generated a 525-row top-marker panel containing 25 markers for each of 21 cell types.
+- Produced recurrent-gene, developmental-direction, and cell-type-specific candidate figures.
+- Defined a 23-gene recurrent shared panel and a 17-gene primary cell-type-specific panel for downstream validation.
+- Confirmed that candidates remain statistical priorities and will require literature, spatial, and external-dataset validation.
+
+Time spent: [enter actual session time]

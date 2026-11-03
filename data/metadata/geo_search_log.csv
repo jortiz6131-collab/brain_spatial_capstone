@@ -1,0 +1,6 @@
+"search_date","database","analysis_domain","search_structure","screening_purpose"
+"2026-10-30","NCBI Gene Expression Omnibus","Development","(human OR Homo sapiens) AND brain AND (development OR developmental) AND (spatial transcriptomics OR Visium)","Identify spatial references covering human brain development"
+"2026-10-30","NCBI Gene Expression Omnibus","Development","(human OR Homo sapiens) AND (fetal cortex OR fetal brain) AND (spatial transcriptomics OR Visium)","Identify fetal human brain spatial datasets"
+"2026-10-30","NCBI Gene Expression Omnibus","Glioma","(glioma OR glioblastoma OR GBM) AND human AND (spatial transcriptomics OR Visium)","Identify reproducible human glioma spatial datasets"
+"2026-10-30","NCBI Gene Expression Omnibus","Neurodegeneration","(multiple sclerosis OR neurodegeneration) AND human brain AND (spatial transcriptomics OR Visium)","Identify neurodegenerative datasets with disease and control tissue"
+"2026-10-30","NCBI Gene Expression Omnibus","Neurodegeneration","(Alzheimer disease OR Alzheimer's disease) AND human brain AND (spatial transcriptomics OR Visium)","Identify an exploratory Alzheimer disease spatial dataset"

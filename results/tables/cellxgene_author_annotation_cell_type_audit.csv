@@ -1,0 +1,51 @@
+detail_group_display,broad_lineage,cell_type_display,cell_count
+endothelial,VASC,<not provided>,5116
+excitatory_neurons,ExNeu,Interneurons,298909
+excitatory_neurons,ExNeu,Progenitors,34339
+excitatory_neurons,ExNeu,L2-3,14805
+excitatory_neurons,ExNeu,L4,13883
+excitatory_neurons,ExNeu,L6,6017
+excitatory_neurons,ExNeu,L5,2708
+excitatory_neurons,ExNeu,SP,2242
+excitatory_neurons,ExNeu,L5-6-IT,1560
+glia,AST,Protoplasmic_astrocytes,42654
+glia,OL,Oligos,40837
+glia,OPC,OPC,30908
+glia,AST,Fibrous_astrocytes,12362
+glia,AST,Glial_progenitors,11866
+glia,GLIALPROG,Glial_progenitors,10536
+glia,IN,Glial_progenitors,6967
+glia,AST,OPC,925
+glia,OPC,Glial_progenitors,408
+glia,IN,Protoplasmic_astrocytes,27
+glia,OL,OPC,25
+glia,OPC,Oligos,23
+glia,IN,Fibrous_astrocytes,14
+glia,IN,OPC,14
+glia,AST,Oligos,13
+glia,OL,Protoplasmic_astrocytes,6
+glia,OPC,Protoplasmic_astrocytes,5
+glia,GLIALPROG,Fibrous_astrocytes,4
+glia,OL,Glial_progenitors,4
+glia,OL,Fibrous_astrocytes,3
+glia,GLIALPROG,Protoplasmic_astrocytes,2
+interneurons,IN,INT,70759
+interneurons,IN,Progenitors,28238
+interneurons,IN,SST,8345
+interneurons,IN,PV,7997
+interneurons,IN,CALB2,7789
+interneurons,IN,SST_RELN,5945
+interneurons,IN,VIP,4436
+interneurons,IN,CCK,3892
+interneurons,IN,SV2C,2249
+interneurons,IN,RELN,2106
+interneurons,IN,NOS,1909
+interneurons,IN,PV_MP,1519
+microglia,MG,<not provided>,15957
+pericytes,VASC,<not provided>,2933
+unmatched,OUT,<not provided>,5292
+unmatched,VASC,<not provided>,2487
+unmatched,GLIALPROG,<not provided>,146
+unmatched,ExNeu,<not provided>,95
+unmatched,AST,<not provided>,48
+unmatched,OPC,<not provided>,48

@@ -1,0 +1,77 @@
+GSE220442 ALZHEIMER VISIUM QC-THRESHOLD AUDIT
+================================================
+
+Input AnnData: /home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/gse220442_raw_combined.h5ad
+Spots evaluated: 25,293
+Genes present: 36,601
+Samples represented: 6
+Disease groups represented: 2
+Author cortical-layer labels represented: 8
+
+QC policies evaluated:
+- permissive: 4.5 MAD; minimum 300 counts and 200 genes; maximum 65% mitochondrial
+- balanced: 3.5 MAD; minimum 500 counts and 300 genes; maximum 55% mitochondrial
+- stringent: 3.0 MAD; minimum 750 counts and 500 genes; maximum 45% mitochondrial
+
+Selected policy: balanced
+Selected-policy definition: 3.5 MAD; minimum 500 counts and 300 genes; maximum 55% mitochondrial
+Threshold construction: robust sample-specific median/MAD thresholds combined with prespecified absolute safeguards
+High-count spots were not removed because genuine Visium tissue regions can contain substantially different RNA quantities.
+Author Noise labels were audited but were not used as automatic QC exclusion criteria.
+
+Spots retained: 23,194/25,293 (91.7%)
+Spots removed: 2,099
+Minimum donor retention: 80.1%
+Maximum donor retention: 97.3%
+Absolute disease-group retention difference: 6.4 percentage points
+
+Selected-policy donor results:
+- 2_3 (AD): 4,210/4,348 retained (96.8%); counts >= 2872.0, genes >= 1492.3, mitochondrial <= 48.6%
+- 2_8 (AD): 3,336/3,445 retained (96.8%); counts >= 1709.5, genes >= 1192.0, mitochondrial <= 30.8%
+- T4857 (AD): 4,434/4,832 retained (91.8%); counts >= 1259.0, genes >= 916.6, mitochondrial <= 31.3%
+- 18_64 (control): 3,809/4,225 retained (90.2%); counts >= 2633.2, genes >= 1532.2, mitochondrial <= 32.1%
+- 1_1 (control): 3,640/3,742 retained (97.3%); counts >= 1074.4, genes >= 700.6, mitochondrial <= 46.2%
+- 2_5 (control): 3,765/4,701 retained (80.1%); counts >= 500.0, genes >= 300.0, mitochondrial <= 26.2%
+
+Selected-policy disease-group results:
+- control: 11,214/12,668 retained (88.5%)
+- AD: 11,980/12,625 retained (94.9%)
+
+Review flags:
+- Donor-retention flag: passed — every donor retained at least 70%.
+- Disease-balance flag: passed — AD and control retention differed by no more than 10 percentage points.
+
+Validation checks passed:
+- The Script 41 combined raw AnnData object was present and reopened.
+- Raw count values were finite and nonnegative.
+- All six donors and both disease groups were represented.
+- Total counts, detected genes, and mitochondrial percentages were finite.
+- QC thresholds were calculated separately within every donor.
+- Three prespecified QC policies were compared.
+- The balanced policy retained spots from every donor.
+- Spot-level pass/fail decisions and failure reasons were saved.
+- Donor, disease-group, and cortical-layer retention were quantified.
+- The raw AnnData object was not filtered or overwritten.
+
+Interpretive scope:
+- These decisions identify technical outliers relative to each individual tissue section.
+- Different thresholds among donors reflect robust adaptation to donor and section-level sequencing-depth differences.
+- Mitochondrial percentage can reflect technical degradation, biological state, or both; therefore the selected rule is intentionally cautious.
+- Author cortical-layer and Noise labels remain annotations and are not treated as QC ground truth.
+- Disease comparisons must use the six donors as biological replicates rather than treating spots as independent samples.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+matplotlib version: 3.11.2
+
+Threshold table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_qc_sample_thresholds.csv
+Sample-retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_qc_candidate_sample_retention.csv
+Condition-retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_qc_candidate_condition_retention.csv
+Layer-retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_qc_selected_layer_retention.csv
+Spot audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse220442_qc_spot_audit.csv
+QC audit figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_qc_threshold_audit.png
+Spatial QC mask figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse220442_qc_selected_spatial_mask.png

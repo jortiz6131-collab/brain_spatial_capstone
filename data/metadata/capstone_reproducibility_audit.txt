@@ -1,0 +1,69 @@
+CAPSTONE REPRODUCIBILITY AND DELIVERABLES AUDIT
+===================================================
+
+Audit timestamp (UTC): 2026-11-03T05:50:51.089227+00:00
+Project root: /home/josue/projects/brain_spatial_capstone
+Overall audit status: PASS WITH WARNINGS
+
+Audit scope:
+- Biological analyses were not rerun.
+- Python and R source files were syntax checked.
+- Required deliverables were checked for presence, size, and readability.
+- AnnData files were opened only at the HDF5 structural level.
+- Raw and processed data were not hashed, copied, or modified.
+- Git status was inspected but no Git changes were made.
+
+Script syntax:
+- Python scripts discovered: 39
+- Python scripts passing syntax: 39/39
+- R scripts discovered: 9
+- R scripts passing syntax: 9/9
+
+Deliverables:
+- Required deliverables passing: 41/41
+- Validation reports discovered: 41
+- Manifest artifacts passing readability: 357/357
+
+Processed AnnData:
+- AnnData files discovered: 56
+- AnnData files passing HDF5 structure checks: 56/56
+
+Project storage:
+- data/raw: 7.8 GiB
+- data/processed: 3.6 GiB
+- data/metadata: 4.3 MiB
+- results/tables: 194.9 MiB
+- results/figures: 155.3 MiB
+- scripts: 1.8 MiB
+- docs: 24.3 KiB
+
+Git working tree:
+- Modified/tracked status entries: 1
+- Untracked status entries: 340
+- No files were staged or committed by this audit.
+
+Failures:
+- None.
+
+Warnings:
+- Git reports 340 untracked paths. Do not use 'git add .' until .gitignore is reviewed.
+
+Generated audit artifacts:
+- Script syntax audit: /home/josue/projects/brain_spatial_capstone/results/tables/capstone_script_syntax_audit.csv
+- Required-deliverables audit: /home/josue/projects/brain_spatial_capstone/results/tables/capstone_required_deliverables_audit.csv
+- AnnData structure audit: /home/josue/projects/brain_spatial_capstone/results/tables/capstone_h5ad_structure_audit.csv
+- Reproducibility manifest: /home/josue/projects/brain_spatial_capstone/results/tables/capstone_reproducibility_manifest.csv
+- SHA-256 checksums: /home/josue/projects/brain_spatial_capstone/data/metadata/capstone_reproducibility_checksums.sha256
+- Environment versions: /home/josue/projects/brain_spatial_capstone/results/tables/capstone_environment_versions.csv
+- Pip freeze: /home/josue/projects/brain_spatial_capstone/environments/brain_spatial_core_pip_freeze.txt
+- Conda history export: /home/josue/projects/brain_spatial_capstone/environments/brain_spatial_core_from_history.yml
+- Markdown summary: /home/josue/projects/brain_spatial_capstone/docs/reproducibility_audit_summary.md
+
+Interpretation:
+- PASS means that the audited artifacts were present and structurally readable.
+- PASS does not independently reproduce every biological result.
+- A full clean-room reproduction would require downloading source data and rerunning the pipeline.
+- Git warnings must be resolved before the repository is pushed to a remote host.
+
+Python version: 3.11.17
+Platform: Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39

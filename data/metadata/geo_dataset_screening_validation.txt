@@ -1,0 +1,38 @@
+GEO DATASET SCREENING AND SELECTION VALIDATION
+================================================
+
+Screening date: 2026-10-30
+Candidate GEO series reviewed: 10
+Selected primary datasets: 4
+Selected exploratory datasets: 1
+Datasets scheduled for initial download: 4
+
+Screening decisions:
+- Excluded: 1
+- Reserve: 4
+- Selected exploratory: 1
+- Selected primary: 4
+
+Primary datasets:
+- GSE262082: Fetal developmental spatial reference
+- GSE280570: Postnatal developmental spatial reference
+- GSE237183: Primary glioma spatial comparison
+- GSE174647: Primary neurodegenerative spatial comparison
+
+Exploratory datasets:
+- GSE221365: Exploratory Alzheimer disease comparison
+
+Validation checks passed:
+- GEO accession identifiers were unique and correctly formatted.
+- All expected candidate datasets were represented.
+- All primary datasets had public processed data.
+- All primary datasets had an analysis-ready data format.
+- Development, glioma and neurodegeneration were represented.
+- Only primary datasets were assigned to the initial download.
+- Alzheimer disease was retained as an exploratory analysis.
+- Inclusion, reserve and exclusion decisions were documented.
+
+Complete screening table: /home/josue/projects/brain_spatial_capstone/data/metadata/geo_dataset_screening.csv
+Selected manifest: /home/josue/projects/brain_spatial_capstone/data/metadata/geo_selected_dataset_manifest.csv
+Search log: /home/josue/projects/brain_spatial_capstone/data/metadata/geo_search_log.csv
+Search strategy: /home/josue/projects/brain_spatial_capstone/data/metadata/geo_search_strategy.md

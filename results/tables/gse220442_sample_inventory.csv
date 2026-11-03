@@ -1,0 +1,7 @@
+sample_id,source_folder,disease_group,disease_stage,spots,genes,in_tissue_spots,median_total_counts,median_detected_genes,median_pct_mito,minimum_total_counts,maximum_total_counts,annotated_layer_count,sample_h5ad
+2_3,2-3,AD,Mid-AD,4348,36601,4348,10739.5,3843.5,28.174819946289062,48.0,32693.0,8,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/2_3_raw.h5ad
+2_8,2-8,AD,Mid-AD,3445,36601,3445,8988.0,3722.0,17.746749877929688,91.0,29235.0,6,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/2_8_raw.h5ad
+T4857,T4857,AD,Mid-AD,4832,36601,4832,9095.0,3664.0,18.019804000854492,52.0,25138.0,8,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/T4857_raw.h5ad
+18_64,18-64,control,control,4225,36601,4225,8351.0,3455.0,21.17943572998047,33.0,22125.0,8,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/18_64_raw.h5ad
+1_1,1-1,control,control,3742,36601,3742,6601.0,2667.0,25.931894302368164,29.0,29354.0,8,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/1_1_raw.h5ad
+2_5,2-5,control,control,4701,36601,4701,6489.0,3020.0,12.143729209899902,3.0,44833.0,8,/home/josue/projects/brain_spatial_capstone/data/processed/GSE220442/raw_samples/2_5_raw.h5ad

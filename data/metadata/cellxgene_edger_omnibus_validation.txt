@@ -1,0 +1,20 @@
+CELLxGENE EDGER DEVELOPMENTAL OMNIBUS ANALYSIS
+================================================
+Input genes: 17,631
+Input samples: 1,139
+Cell types modeled: 21
+Model: developmental group + sex + assay where estimable
+Normalization: TMM
+Gene filtering: edgeR filterByExpr using the fitted design
+Inference: edgeR robust quasi-likelihood F test
+Within-cell-type BH FDR threshold: 0.05
+Global BH FDR threshold: 0.05
+Total gene-cell-type tests: 192,753
+Significant gene-cell-type tests at within-cell-type FDR < 0.05: 39,414
+Significant gene-cell-type tests at global FDR < 0.05: 39,646
+
+Cell types by analysis scope:
+- exploratory_full_lifespan_sparse_stage: 5
+- exploratory_postnatal_sparse_stage: 3
+- primary_full_lifespan: 10
+- secondary_postnatal: 3

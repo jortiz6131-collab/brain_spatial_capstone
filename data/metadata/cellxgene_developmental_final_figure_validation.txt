@@ -1,0 +1,24 @@
+CELLXGENE FINAL DEVELOPMENTAL ENRICHMENT FIGURE
+================================================
+
+Input file: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_report_pathways.csv
+Input MD5: 42d936a75e4812d22708c7cd80cc01b3
+Representative programs reviewed: 13
+Directional queries represented: 3
+Ribosomal annotation-caution threshold: 0.50
+Programs flagged for cautious interpretation: 1
+
+Flagged programs:
+- adult_vs_prenatal__lower / GOBP_MUSCLE_SYSTEM_PROCESS: Non-translation GO label with 66.7% ribosomal overlap genes
+
+Validation checks passed:
+- Required Script 21 columns were present and complete
+- Query/cluster keys were unique
+- Parsed overlap-gene counts matched representative_overlap_size
+- Fold enrichment and FDR values were in valid ranges
+- All representative programs were retained in the annotated table
+- Annotation cautions were assigned by a documented gene-based rule
+- Plot keys and facet labels were unique and ordered
+
+Annotated pathway table: /home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_developmental_report_pathways_annotated.csv
+Final report figure: /home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_developmental_final_gobp_dotplot.png

@@ -1,0 +1,142 @@
+analysis_lineage,analysis_cell_type,developmental_group,n_samples,n_donors,median_cells
+Excitatory_neuron,Excitatory_neuron_L2_3,Neonatal and infancy,1,1,22.0
+Excitatory_neuron,Excitatory_neuron_L2_3,Early childhood,14,14,298.5
+Excitatory_neuron,Excitatory_neuron_L2_3,Middle childhood,6,6,222.0
+Excitatory_neuron,Excitatory_neuron_L2_3,Adolescence,12,12,190.5
+Excitatory_neuron,Excitatory_neuron_L2_3,Young adulthood,6,6,132.5
+Excitatory_neuron,Excitatory_neuron_L2_3,Adult,6,6,225.5
+Excitatory_neuron,Excitatory_neuron_L4,Neonatal and infancy,4,4,50.5
+Excitatory_neuron,Excitatory_neuron_L4,Early childhood,17,17,252.0
+Excitatory_neuron,Excitatory_neuron_L4,Middle childhood,7,7,329.0
+Excitatory_neuron,Excitatory_neuron_L4,Adolescence,12,12,208.0
+Excitatory_neuron,Excitatory_neuron_L4,Young adulthood,6,6,231.0
+Excitatory_neuron,Excitatory_neuron_L4,Adult,7,7,242.0
+Excitatory_neuron,Excitatory_neuron_L5,Prenatal,5,5,54.0
+Excitatory_neuron,Excitatory_neuron_L5,Neonatal and infancy,8,8,90.0
+Excitatory_neuron,Excitatory_neuron_L5,Early childhood,11,11,37.0
+Excitatory_neuron,Excitatory_neuron_L5,Middle childhood,4,4,61.5
+Excitatory_neuron,Excitatory_neuron_L5,Adolescence,5,5,36.0
+Excitatory_neuron,Excitatory_neuron_L5,Young adulthood,4,4,27.0
+Excitatory_neuron,Excitatory_neuron_L5,Adult,2,2,37.0
+Excitatory_neuron,Excitatory_neuron_L6,Neonatal and infancy,6,6,67.5
+Excitatory_neuron,Excitatory_neuron_L6,Early childhood,12,12,127.0
+Excitatory_neuron,Excitatory_neuron_L6,Middle childhood,7,7,132.0
+Excitatory_neuron,Excitatory_neuron_L6,Adolescence,10,10,87.5
+Excitatory_neuron,Excitatory_neuron_L6,Young adulthood,5,5,111.0
+Excitatory_neuron,Excitatory_neuron_L6,Adult,7,7,76.0
+Glia,Astrocyte_fibrous,Prenatal,15,15,168.0
+Glia,Astrocyte_fibrous,Neonatal and infancy,7,7,62.0
+Glia,Astrocyte_fibrous,Early childhood,8,8,51.5
+Glia,Astrocyte_fibrous,Middle childhood,7,7,68.0
+Glia,Astrocyte_fibrous,Adolescence,7,7,120.0
+Glia,Astrocyte_fibrous,Young adulthood,5,5,127.0
+Glia,Astrocyte_fibrous,Adult,5,5,341.0
+Glia,Astrocyte_protoplasmic,Prenatal,24,24,171.5
+Glia,Astrocyte_protoplasmic,Neonatal and infancy,10,10,912.0
+Glia,Astrocyte_protoplasmic,Early childhood,17,17,442.0
+Glia,Astrocyte_protoplasmic,Middle childhood,8,8,508.0
+Glia,Astrocyte_protoplasmic,Adolescence,13,13,287.0
+Glia,Astrocyte_protoplasmic,Young adulthood,4,4,403.0
+Glia,Astrocyte_protoplasmic,Adult,5,5,63.0
+Glia,Oligodendrocyte,Neonatal and infancy,5,5,101.0
+Glia,Oligodendrocyte,Early childhood,12,12,141.0
+Glia,Oligodendrocyte,Middle childhood,8,8,877.0
+Glia,Oligodendrocyte,Adolescence,13,13,365.0
+Glia,Oligodendrocyte,Young adulthood,6,6,1179.5
+Glia,Oligodendrocyte,Adult,7,7,449.0
+Glia,Oligodendrocyte_progenitor,Prenatal,37,37,142.0
+Glia,Oligodendrocyte_progenitor,Neonatal and infancy,11,11,431.0
+Glia,Oligodendrocyte_progenitor,Early childhood,17,17,242.0
+Glia,Oligodendrocyte_progenitor,Middle childhood,8,8,443.5
+Glia,Oligodendrocyte_progenitor,Adolescence,13,13,277.0
+Glia,Oligodendrocyte_progenitor,Young adulthood,6,6,374.0
+Glia,Oligodendrocyte_progenitor,Adult,7,7,182.0
+Interneuron,Interneuron_CALB2,Prenatal,4,4,37.5
+Interneuron,Interneuron_CALB2,Neonatal and infancy,10,10,123.5
+Interneuron,Interneuron_CALB2,Early childhood,17,17,128.0
+Interneuron,Interneuron_CALB2,Middle childhood,7,7,95.0
+Interneuron,Interneuron_CALB2,Adolescence,12,12,67.0
+Interneuron,Interneuron_CALB2,Young adulthood,5,5,86.0
+Interneuron,Interneuron_CALB2,Adult,6,6,103.5
+Interneuron,Interneuron_CCK,Prenatal,6,6,67.0
+Interneuron,Interneuron_CCK,Neonatal and infancy,9,9,101.0
+Interneuron,Interneuron_CCK,Early childhood,14,14,42.5
+Interneuron,Interneuron_CCK,Middle childhood,5,5,53.0
+Interneuron,Interneuron_CCK,Adolescence,8,8,46.5
+Interneuron,Interneuron_CCK,Young adulthood,3,3,81.0
+Interneuron,Interneuron_CCK,Adult,3,3,31.0
+Interneuron,Interneuron_NOS,Prenatal,2,2,32.5
+Interneuron,Interneuron_NOS,Neonatal and infancy,8,8,42.5
+Interneuron,Interneuron_NOS,Early childhood,8,8,39.5
+Interneuron,Interneuron_NOS,Middle childhood,6,6,28.5
+Interneuron,Interneuron_NOS,Adolescence,4,4,42.0
+Interneuron,Interneuron_NOS,Young adulthood,3,3,33.0
+Interneuron,Interneuron_NOS,Adult,5,5,39.0
+Interneuron,Interneuron_PV,Prenatal,7,7,34.0
+Interneuron,Interneuron_PV,Neonatal and infancy,9,9,126.0
+Interneuron,Interneuron_PV,Early childhood,15,15,126.0
+Interneuron,Interneuron_PV,Middle childhood,7,7,103.0
+Interneuron,Interneuron_PV,Adolescence,12,12,128.5
+Interneuron,Interneuron_PV,Young adulthood,6,6,107.5
+Interneuron,Interneuron_PV,Adult,6,6,84.5
+Interneuron,Interneuron_PV_MP,Neonatal and infancy,7,7,45.0
+Interneuron,Interneuron_PV_MP,Early childhood,9,9,37.0
+Interneuron,Interneuron_PV_MP,Middle childhood,3,3,39.0
+Interneuron,Interneuron_PV_MP,Adolescence,6,6,33.5
+Interneuron,Interneuron_PV_MP,Young adulthood,3,3,31.0
+Interneuron,Interneuron_PV_MP,Adult,1,1,38.0
+Interneuron,Interneuron_RELN,Prenatal,6,6,73.0
+Interneuron,Interneuron_RELN,Neonatal and infancy,7,7,45.0
+Interneuron,Interneuron_RELN,Early childhood,7,7,43.0
+Interneuron,Interneuron_RELN,Middle childhood,3,3,44.0
+Interneuron,Interneuron_RELN,Adolescence,6,6,24.5
+Interneuron,Interneuron_RELN,Young adulthood,2,2,43.0
+Interneuron,Interneuron_RELN,Adult,1,1,96.0
+Interneuron,Interneuron_SST,Prenatal,4,4,32.5
+Interneuron,Interneuron_SST,Neonatal and infancy,11,11,155.0
+Interneuron,Interneuron_SST,Early childhood,15,15,159.0
+Interneuron,Interneuron_SST,Middle childhood,7,7,115.0
+Interneuron,Interneuron_SST,Adolescence,12,12,83.0
+Interneuron,Interneuron_SST,Young adulthood,6,6,83.0
+Interneuron,Interneuron_SST,Adult,4,4,64.5
+Interneuron,Interneuron_SST_RELN,Prenatal,14,14,59.5
+Interneuron,Interneuron_SST_RELN,Neonatal and infancy,10,10,148.5
+Interneuron,Interneuron_SST_RELN,Early childhood,14,14,85.0
+Interneuron,Interneuron_SST_RELN,Middle childhood,6,6,94.0
+Interneuron,Interneuron_SST_RELN,Adolescence,10,10,43.5
+Interneuron,Interneuron_SST_RELN,Young adulthood,6,6,61.0
+Interneuron,Interneuron_SST_RELN,Adult,6,6,37.0
+Interneuron,Interneuron_SV2C,Neonatal and infancy,8,8,62.5
+Interneuron,Interneuron_SV2C,Early childhood,12,12,48.5
+Interneuron,Interneuron_SV2C,Middle childhood,7,7,44.0
+Interneuron,Interneuron_SV2C,Adolescence,8,8,37.0
+Interneuron,Interneuron_SV2C,Young adulthood,4,4,43.5
+Interneuron,Interneuron_SV2C,Adult,2,2,43.0
+Interneuron,Interneuron_VIP,Prenatal,6,6,34.5
+Interneuron,Interneuron_VIP,Neonatal and infancy,10,10,113.0
+Interneuron,Interneuron_VIP,Early childhood,13,13,71.0
+Interneuron,Interneuron_VIP,Middle childhood,7,7,73.0
+Interneuron,Interneuron_VIP,Adolescence,11,11,53.0
+Interneuron,Interneuron_VIP,Young adulthood,5,5,59.0
+Interneuron,Interneuron_VIP,Adult,3,3,27.0
+Microglia,Microglia,Prenatal,31,31,64.0
+Microglia,Microglia,Neonatal and infancy,10,10,212.5
+Microglia,Microglia,Early childhood,13,13,162.0
+Microglia,Microglia,Middle childhood,6,6,351.0
+Microglia,Microglia,Adolescence,13,13,234.0
+Microglia,Microglia,Young adulthood,6,6,250.0
+Microglia,Microglia,Adult,4,4,53.0
+Vascular,Endothelial,Prenatal,22,22,43.5
+Vascular,Endothelial,Neonatal and infancy,7,7,76.0
+Vascular,Endothelial,Early childhood,10,10,93.0
+Vascular,Endothelial,Middle childhood,4,4,96.0
+Vascular,Endothelial,Adolescence,5,5,114.0
+Vascular,Endothelial,Young adulthood,2,2,37.5
+Vascular,Endothelial,Adult,4,4,35.5
+Vascular,Pericyte,Prenatal,18,18,36.5
+Vascular,Pericyte,Neonatal and infancy,6,6,52.5
+Vascular,Pericyte,Early childhood,10,10,41.0
+Vascular,Pericyte,Middle childhood,3,3,47.0
+Vascular,Pericyte,Adolescence,5,5,74.0
+Vascular,Pericyte,Young adulthood,1,1,26.0
+Vascular,Pericyte,Adult,1,1,31.0

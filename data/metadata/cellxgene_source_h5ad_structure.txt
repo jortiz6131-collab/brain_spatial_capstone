@@ -1,0 +1,43 @@
+SOURCE H5AD INVENTORY
+======================================================================
+Path: data/raw/cellxgene/1a38e762-2465-418f-b81c-6a4bce261c34.h5ad
+File size: 5,976,143,832 bytes
+Shape: 709,372 cells x 17,631 genes
+X storage: _CSRDataset
+Raw present: True
+Layers: []
+obsm keys: ['X_pca', 'X_umap']
+varm keys: []
+obsp keys: []
+uns keys: ['batch_condition', 'citation', 'default_embedding', 'organism', 'organism_ontology_term_id', 'schema_reference', 'schema_version', 'title']
+
+OBSERVATION METADATA
+======================================================================
+                                  column    dtype  n_unique  n_missing
+                 tissue_ontology_term_id category        10          0
+                  assay_ontology_term_id category         3          0
+                disease_ontology_term_id category         1          0
+              cell_type_ontology_term_id category         6          0
+self_reported_ethnicity_ontology_term_id category         1          0
+      development_stage_ontology_term_id category        40          0
+                    sex_ontology_term_id category         2          0
+                                donor_id category       106          0
+                         suspension_type category         1          0
+                         is_primary_data     bool         1          0
+                                  sample category       169          0
+                                 dataset category         4          0
+                                  region category        24          0
+                                     PMI    int64        32          0
+                             tissue_type category         1          0
+                               cell_type category         6          0
+                                   assay category         3          0
+                                 disease category         1          0
+                                     sex category         2          0
+                                  tissue category        10          0
+                 self_reported_ethnicity category         1          0
+                       development_stage category        40          0
+                      observation_joinid   object    709372          0
+
+GENE METADATA COLUMNS
+======================================================================
+['feature_is_filtered', 'feature_name', 'feature_reference', 'feature_biotype', 'feature_length', 'feature_type']

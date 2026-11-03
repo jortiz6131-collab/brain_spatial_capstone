@@ -1,0 +1,31 @@
+name: brain_spatial_core
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - ipykernel
+  - scanpy
+  - squidpy
+  - spatialdata
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - pyarrow
+  - openpyxl
+  - r-pheatmap
+  - bioconductor-edger
+  - r-ggrepel
+  - r-data.table
+  - r-ggplot2
+  - r-optparse
+  - r-matrix
+  - r-r.utils
+  - r-msigdbr
+prefix: /home/josue/miniforge3/envs/brain_spatial_core

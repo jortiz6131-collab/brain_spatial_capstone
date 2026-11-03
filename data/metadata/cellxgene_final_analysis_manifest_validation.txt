@@ -1,0 +1,41 @@
+CELLxGENE FINAL ANALYSIS MANIFEST VALIDATION
+===========================================
+
+INPUT ALIGNMENT
+Full pseudobulk manifest rows: 2,220
+Within-cell-type PCA rows: 1,398
+Pseudobulk IDs unique: True
+PCA diagnostics merged successfully: True
+
+FINAL QC DECISION
+Donor excluded from core analysis: 1547
+Formal pseudobulk profiles excluded: 10
+Reason: Donor 1547 showed systematic low-complexity expression profiles across multiple cell types.
+The excluded donor remains available in the full-retention sensitivity cohort.
+
+DONOR 1547 MEDIAN WITHIN-CELL-TYPE PERCENTILES
+Mean counts per cell: 1.97
+Total raw counts: 2.60
+Detected genes: 2.60
+
+FINAL COHORT SIZES
+Base formal-analysis cohort: 1,398
+Core analysis cohort: 1,388
+Full-retention sensitivity cohort: 1,398
+Strict-QC sensitivity cohort: 1,357
+Tier 1 primary marker-discovery cohort: 1,139
+Tier 2 broad-label sensitivity cohort: 180
+Tier 3 exploratory temporal cohort: 69
+Tier 4 descriptive-only cohort: 42
+
+DATA PRESERVATION
+The raw pseudobulk count H5AD was not modified.
+All inclusion and exclusion decisions are encoded as Boolean manifest columns.
+No source data were deleted.
+
+OUTPUT FILES
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_analysis_manifest.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_qc_exclusion_audit.csv
+/home/josue/projects/brain_spatial_capstone/results/tables/cellxgene_final_analysis_sample_counts.csv
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_final_qc_decision.png
+/home/josue/projects/brain_spatial_capstone/results/figures/cellxgene_final_qc_decision.pdf

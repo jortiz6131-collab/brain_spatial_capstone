@@ -1,0 +1,43 @@
+GSE237183 QC THRESHOLD SENSITIVITY AUDIT
+========================================
+
+Samples evaluated: 19
+Spots evaluated: 39,566
+Zero-count spots with undefined mitochondrial percentage: 1
+Candidate QC rules evaluated: 4
+
+Overall retention summary:
+- Technical floor: retained 37,619 of 39,566 spots (95.1%); removed 1,947
+- Sample-adaptive MAD: retained 36,808 of 39,566 spots (93.0%); removed 2,758
+- Balanced fixed: retained 35,259 of 39,566 spots (89.1%); removed 4,307
+- Conservative fixed: retained 29,332 of 39,566 spots (74.1%); removed 10,234
+
+Sample-adaptive rule definition:
+- Lower total-count and detected-gene cutoffs used median minus three normalized MADs on log1p values.
+- Minimum lower bounds were 100 counts and 100 detected genes.
+- The mitochondrial upper cutoff used median plus three normalized MADs.
+- The adaptive mitochondrial cutoff was bounded between 15% and 35%.
+- Spots with zero counts or otherwise invalid QC metrics were excluded from threshold estimation and failed every rule.
+
+Validation checks passed:
+- All 19 prepared AnnData objects were present and readable.
+- Required spot-level QC metrics and spatial coordinates were present.
+- Undefined mitochondrial percentages were limited to zero-count spots and were explicitly flagged.
+- Four candidate QC strategies were evaluated independently for every sample.
+- Retained and removed counts reconciled for every sample and rule.
+- The spot-level audit reconciled with the preparation summary.
+- Sample-specific thresholds and per-rule retention summaries were saved.
+- Spatial sensitivity maps were generated for the sample-adaptive rule.
+- No AnnData object was filtered, normalized, transformed, or overwritten.
+- Patient and disease-group identifiers were retained in all audit tables.
+
+Python version: 3.11.17
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+Threshold table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_qc_threshold_candidates.csv
+Retention table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_qc_sensitivity_summary.csv
+Spot-level audit table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_spot_qc_filter_audit.csv
+Distribution figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_qc_threshold_distributions.png
+Retention figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_qc_rule_retention.png
+Spatial sensitivity figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_qc_spatial_sensitivity.png

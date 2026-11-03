@@ -1,0 +1,49 @@
+GSE237183 DEVELOPMENTAL PROGRAM QC SENSITIVITY VALIDATION
+=========================================================
+
+Samples represented: 19
+Spots evaluated: 36,808
+Programs evaluated: 13
+Within-section spatial neighbors requested: 6
+Within-section permutations per program: 499
+QC covariates: log1p total counts, log1p detected genes, and mitochondrial percentage
+QC adjustment: separate ordinary least-squares model within each tissue section
+
+Programs with positive adjusted Moran's I: 13
+Programs with adjusted spatial FDR < 0.05: 13
+Median adjusted-to-original Moran's I ratio: 0.442
+Maximum variance explained by within-section QC: 55.5%
+Maximum absolute residual score/QC Spearman correlation: 0.141
+Top adjusted spatial program: Neonatal and infancy-enriched (vs Early childhood): Cytoplasmic Translation
+Top adjusted pooled Moran's I: 0.335
+
+Validation checks passed:
+- The scored AnnData object and both Script 37 audit tables were present.
+- All 19 samples and all 13 developmental programs were represented.
+- Program-score, QC, and spatial-coordinate values were finite.
+- Spatial neighbor graphs were restricted within individual tissue sections.
+- Original pooled Moran's I values reproduced the Script 37 results.
+- QC models were fitted separately within each tissue section.
+- QC-adjusted permutations shuffled residuals only within tissue sections.
+- Adjusted spatial p-values received BH multiple-testing correction.
+- Original Script 37 tables and scored AnnData were not overwritten.
+- Complete program-level and sample-level sensitivity tables were saved.
+
+Interpretive scope:
+- Persistence after adjustment supports spatial organization beyond measured spot-level QC.
+- Reduced adjusted Moran's I indicates partial sensitivity, not necessarily biological absence.
+- Residual spatial patterns remain associative and require biological validation.
+- Developmental-program scores do not establish fetal cell identity.
+
+Python version: 3.11.17
+Scanpy version: 1.11.5
+AnnData version: 0.12.19
+pandas version: 2.3.3
+NumPy version: 2.4.6
+SciPy version: 1.17.1
+scikit-learn version: 1.9.1
+matplotlib version: 3.11.2
+
+Program-level sensitivity table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_qc_sensitivity.csv
+Per-sample sensitivity table: /home/josue/projects/brain_spatial_capstone/results/tables/gse237183_developmental_program_qc_adjusted_sample_spatial_statistics.csv
+Sensitivity figure: /home/josue/projects/brain_spatial_capstone/results/figures/gse237183_developmental_program_qc_sensitivity.png

@@ -1,0 +1,3 @@
+representation,neighbors_evaluated_per_spot,mean_same_donor_neighbor_fraction,mean_same_disease_neighbor_fraction,mean_same_layer_neighbor_fraction,mean_normalized_donor_entropy
+uncorrected_pca,15,0.9711354941774919,0.98206303162792,0.5520158069533779,0.033748969571785026
+harmony_pca,15,0.36977901094435334,0.6327265593251216,0.4457168481383389,0.6129499838622436
